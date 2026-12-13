@@ -18,6 +18,66 @@
     W11: "B3 wk3/4 · Endocrine"
   };
 
+  // Specific per-week topics for reader-facing titles (internal ids stay W01…)
+  const WEEK_SPECIFIC = {
+    W01: "Fluid compartments, sodium, potassium, calcium & acid–base",
+    W02: "Potassium, calcium–phosphate–magnesium, metabolic alkalosis & mixed disorders",
+    W03: "Chemistry panel, anaemia, leukogram, proteins, liver enzymes & urinalysis",
+    W04: "REVIEW · Fluids, electrolytes, acid–base & clinical pathology",
+    W05: "Azotaemia, AKI vs CKD, IRIS staging & proteinuria",
+    W06: "CKD management, hypertension & glomerular disease",
+    W07: "Uroliths, feline lower urinary tract disease & canine incontinence",
+    W08: "REVIEW · Renal & urinary",
+    W09: "Diabetes mellitus in dogs and cats",
+    W10: "Hyperadrenocorticism & hypoadrenocorticism",
+    W11: "Thyroid, calcium & PTH, and feline hypersomatotropism"
+  };
+
+  // One theme hue per study block; shades used inside the block (CSS .theme-B*)
+  const BLOCK_THEMES = {
+    B1:  { name: "Fluids, electrolytes, acid–base & clinical pathology", hue: "blue" },
+    B2:  { name: "Renal & urinary", hue: "teal" },
+    B3:  { name: "Endocrine", hue: "violet" },
+    B4:  { name: "GI & pancreas", hue: "amber" },
+    B5:  { name: "Liver & biliary", hue: "green" },
+    B6:  { name: "Haematology, haemostasis & transfusion", hue: "rose" },
+    B7:  { name: "Immune-mediated disease", hue: "indigo" },
+    B8:  { name: "Cardiovascular", hue: "crimson" },
+    B9:  { name: "Respiratory", hue: "sky" },
+    B10: { name: "Infectious disease & vaccines", hue: "lime" },
+    B11: { name: "Neurology", hue: "purple" },
+    B12: { name: "Nutrition, feeding tubes & joint disease", hue: "sand" },
+    B13: { name: "Oncology & reproduction", hue: "fuchsia" },
+    Other: { name: "Light final review", hue: "slate" }
+  };
+  const BLOCK_SHADE_KEYS = ["s1", "s2", "s3", "s4", "s5", "s6"];
+
+  function weekBlockId(weekId) {
+    const id = String(weekId || "").toUpperCase();
+    const fromPlan = (PLAN_TOPICS.__blocks && PLAN_TOPICS.__blocks[id]) || null;
+    if (fromPlan) return fromPlan;
+    const topic = planTopic(id);
+    const m = String(topic || "").match(/\bB(\d+)\b/i);
+    if (m) return "B" + Number(m[1]);
+    // Fallbacks by week number while plan loads
+    const n = weekNum(id);
+    if (n == null) return "Other";
+    if (n <= 4) return "B1";
+    if (n <= 8) return "B2";
+    if (n <= 12) return "B3";
+    if (n <= 16) return "B4";
+    if (n <= 20) return "B5";
+    if (n <= 24) return "B6";
+    if (n <= 28) return "B7";
+    if (n <= 32) return "B8";
+    if (n <= 36) return "B9";
+    if (n <= 40) return "B10";
+    if (n <= 44) return "B11";
+    if (n <= 48) return "B12";
+    if (n <= 52) return "B13";
+    return "Other";
+  }
+
   function weekTitle(weekId) {
     const id = String(weekId || "").toUpperCase();
     return WEEK_TITLES[id] || id || "Unknown week";
@@ -26,8 +86,15 @@
 
   /* ---------- Display clean-up (presentation only; source data unchanged) ---------- */
   const PLAN_TOPICS = {};
-  function rememberPlanTopics(plan) {
-    ((plan && plan.weeks) || []).forEach((w) => { if (w.id && w.topic) PLAN_TOPICS[w.id] = w.topic; });
+    function rememberPlanTopics(plan) {
+    PLAN_TOPICS.__blocks = PLAN_TOPICS.__blocks || {};
+    ((plan && plan.weeks) || []).forEach((w) => {
+      if (!w || !w.id) return;
+      const id = String(w.id).toUpperCase();
+      if (w.topic) PLAN_TOPICS[id] = w.topic;
+      const bm = String(w.block || w.topic || "").match(/\bB(\d+)\b/i);
+      PLAN_TOPICS.__blocks[id] = bm ? ("B" + Number(bm[1])) : "Other";
+    });
   }
   function weekNum(weekId) {
     const m = String(weekId || "").match(/W0*(\d+)/i);
@@ -43,11 +110,13 @@
     const id = String(weekId || "").toUpperCase();
     return PLAN_TOPICS[id] || WEEK_TITLES[id] || "";
   }
-  // "Week 4 - REVIEW · Fluids, electrolytes, acid–base & clinical pathology"
+  // "Week 1 - Fluid compartments, sodium, potassium, calcium & acid–base"
   function weekName(weekId) {
     const id = String(weekId || "").toUpperCase();
     const n = weekNum(id);
     if (n == null) return id || "Unknown week";
+    const specific = WEEK_SPECIFIC[id];
+    if (specific) return "Week " + n + " - " + specific;
     const t = cleanTopic(planTopic(id));
     return "Week " + n + (t && t !== id ? " - " + t : "");
   }
@@ -330,7 +399,7 @@
     Object.keys(byBlock).forEach((b) => {
       const ids = byBlock[b];
       const btn = el(
-        '<button type="button" class="card-link ready"><div class="kicker">' + escapeHtml(blockName(b)) + '</div>' +
+        '<button type="button" class="card-link ready theme-' + escapeHtml(b) + '" data-block="' + escapeHtml(b) + '"><div class="kicker">' + escapeHtml(blockName(b)) + '</div>' +
         '<ul class="block-weeks">' + ids.map((id) => '<li>' + escapeHtml(weekName(id)) + '</li>').join('') + '</ul></button>'
       );
       btn.onclick = () => setHash({ top: "weeks", week: ids[0], tab: "notes" });
@@ -356,7 +425,9 @@
       const open = ready
         ? '<button type="button" class="btn secondary" data-week="' + escapeHtml(w.id) + '" style="padding:.35rem .7rem;font-size:.8rem">Open</button>'
         : "—";
-      return "<tr class='" + cls + "'><td class='plan-week'>" + escapeHtml(weekShort(w.id)) + "</td><td>" + escapeHtml(cleanTopic(w.topic || "")) +
+      const planLabel = WEEK_SPECIFIC[String(w.id || "").toUpperCase()] || cleanTopic(w.topic || "");
+      const bId = weekBlockId(w.id);
+      return "<tr class='" + cls + " theme-" + bId + "' data-block='" + bId + "'><td class='plan-week'>" + escapeHtml(weekShort(w.id)) + "</td><td>" + escapeHtml(planLabel) +
         "</td><td>" + escapeHtml((w.start || "") + (w.end ? " → " + w.end : "")) + "</td><td>" + badge + "</td><td>" + open + "</td></tr>";
     }).join("");
     root.innerHTML =
@@ -382,19 +453,20 @@
 
     let navHtml = "";
     Object.keys(byBlock).forEach((b) => {
-      navHtml += '<div class="block-label">' + escapeHtml(blockName(b)) + "</div>";
+      navHtml += '<div class="block-label theme-' + escapeHtml(b) + '" data-block="' + escapeHtml(b) + '">' + escapeHtml(blockName(b)) + "</div>";
       byBlock[b].forEach((w) => {
-        navHtml += '<button type="button" data-week="' + escapeHtml(w.id) + '"' +
+        navHtml += '<button type="button" class="theme-' + escapeHtml(b) + '" data-block="' + escapeHtml(b) + '" data-week="' + escapeHtml(w.id) + '"' +
           (w.id === weekId ? ' aria-current="true"' : "") + ' title="' + escapeHtml(weekName(w.id)) + '"><span class="nav-week">' + escapeHtml(weekShort(w.id)) + "</span>" +
           (/REVIEW/i.test(w.topic || "") ? '<span class="nav-review">REVIEW</span>' : "") +
           '<div class="muted nav-topic">' +
-          escapeHtml(cleanTopic(w.topic || "").replace(/^REVIEW\s*·\s*/i, "")) +
+          escapeHtml((WEEK_SPECIFIC[w.id] || cleanTopic(w.topic || "")).replace(/^REVIEW\s*·\s*/i, "")) +
           "</div></button>";
       });
     });
 
+    const activeBlock = weekBlockId(weekId);
     root.innerHTML =
-      '<div class="layout-weeks"><aside class="week-nav"><h3>Weeks</h3>' + navHtml +
+      '<div class="layout-weeks theme-' + escapeHtml(activeBlock) + '" data-block="' + escapeHtml(activeBlock) + '"><aside class="week-nav"><h3>Weeks</h3>' + navHtml +
       '</aside><div><div id="week-main"><p class="muted">Loading…</p></div></div></div>';
 
     root.querySelectorAll("button[data-week]").forEach((b) => {
@@ -405,9 +477,10 @@
     const main = root.querySelector("#week-main");
     const tabs = ["notes","diagrams","videos","practice","quiz"];
     const labels = { notes: "Notes", diagrams: "Diagrams", videos: "Videos", practice: "Practice", quiz: "Quiz" };
-    let sub = '<div class="week-header"><h1>' + escapeHtml(weekName(weekId)) +
+    const bId = weekBlockId(weekId);
+    let sub = '<div class="week-header theme-' + escapeHtml(bId) + '" data-block="' + escapeHtml(bId) + '"><h1>' + escapeHtml(weekName(weekId)) +
       "</h1><div class='meta'>" + escapeHtml((data.start || "") + (data.end ? " → " + data.end : "")) +
-      " · " + (data.mcqCount || 0) + " MCQs</div></div><div class='subtabs'>";
+      " · " + (data.mcqCount || 0) + " MCQs</div></div><div class='subtabs theme-" + escapeHtml(bId) + "'>";
     tabs.forEach((t) => {
       sub += '<button type="button" class="subtab" data-tab="' + t + '" aria-selected="' + (t === tab) + '">' + labels[t] + "</button>";
     });
@@ -466,8 +539,9 @@
     const grid = root.querySelector("#quiz-grid");
     weekCounts(bank).forEach((w) => {
       const review = /REVIEW/i.test(w.title || "");
+      const bId = weekBlockId(w.id);
       const b = el(
-        '<button type="button" class="card-link ' + (review ? "review" : "ready") + '">' +
+        '<button type="button" class="card-link ' + (review ? "review" : "ready") + ' theme-' + bId + '" data-block="' + bId + '">' +
         '<div class="kicker">' + escapeHtml(weekShort(w.id)) + (review ? " · review" : "") + "</div>" +
         "<strong>" + escapeHtml(weekName(w.id)) + '</strong><div class="muted" style="margin-top:.35rem">' +
         w.count + " questions</div></button>"
@@ -503,7 +577,8 @@
 
   async function renderQuiz(week) {
     const root = $("#panel-quiz");
-    root.innerHTML = '<div class="card" id="quiz-panel"><p class="muted">Starting…</p></div>';
+    const qb = weekBlockId(week);
+    root.innerHTML = '<div class="card theme-' + qb + '" data-block="' + qb + '" id="quiz-panel"><p class="muted">Starting…</p></div>';
     const bank = await loadBank();
     await loadPlan();
     quizState = createAttempt(bank, week);
@@ -599,7 +674,7 @@
 
   /* ---------- Interactive notes ---------- */
   const READ_KEY = "manzcvs-notes-read";
-  const NOTE_COLOURS = ["blue", "teal", "violet", "amber", "rose", "green"];
+  const NOTE_COLOURS = BLOCK_SHADE_KEYS.slice(); // shades of the active block theme
 
   function loadRead() {
     try {
@@ -678,9 +753,111 @@
     return grid;
   }
 
+
+  /* Map each diagram to the note section title it illustrates (regex on heading text). */
+  const DIAGRAM_PLACEMENT = {
+    W01: [
+      { src: "assets/W01/01-fluid-compartments.png", match: /body-fluid compartments|matching the fluid/i },
+      { src: "assets/W01/02-hyponatraemia.png", match: /hyponatraemia/i },
+      { src: "assets/W01/water-balance.png", match: /hypernatraemia|free-water/i },
+      { src: "assets/W01/03-acid-base.png", match: /acid.?base.*simple read|^acid.?base/i },
+      { src: "assets/W01/anion-gap.png", match: /anion gap/i },
+      { src: "assets/W01/04-azotaemia-usg.png", match: /azotaemia|usg/i }
+    ],
+    W02: [
+      { src: "assets/W02/01-hyperkalemia-priorities.png", match: /potassium/i },
+      { src: "assets/W02/02-hypercalcemia-workup.png", match: /calcium|phosphate|magnesium/i },
+      { src: "assets/W02/03-metabolic-alkalosis.png", match: /metabolic alkalosis|mixed disorder/i }
+    ],
+    W03: [
+      { src: "assets/W03/02-chem-panel-map.png", match: /chemistry panel|systematic approach/i },
+      { src: "assets/W03/01-anaemia-regen-vs-nonregen.png", match: /anaemia/i },
+      { src: "assets/W03/03-protein-ag-grid.png", match: /protein|a:g|a\/g/i },
+      { src: "assets/W03/04-leukogram-patterns.png", match: /leukogram/i }
+    ],
+    W04: [
+      { src: "assets/W04/01-block1-integration.jpg", match: /how to use this review/i },
+      { src: "assets/W04/02-sodium-framework.jpg", match: /sodium|free water/i },
+      { src: "assets/W04/04-darrow-yannet.png", match: /fluids|volume/i },
+      { src: "assets/W04/03-acidbase-steps.jpg", match: /acid.?base/i },
+      { src: "assets/W04/05-acidbase-nomogram.png", match: /acid.?base/i }
+    ],
+    W05: [
+      { src: "assets/W05/04-nephron-wikimedia.png", match: /functional anatomy/i },
+      { src: "assets/W05/01-azotaemia-fork.jpg", match: /azotaemia fork/i },
+      { src: "assets/W05/02-aki-vs-ckd.jpg", match: /aki vs ckd/i },
+      { src: "assets/W05/03-iris-axes.jpg", match: /iris ckd staging|iris/i }
+    ],
+    W06: [
+      { src: "assets/W06/01-ckd-management.jpg", match: /ckd management/i },
+      { src: "assets/W06/03-hypertension.jpg", match: /hypertension/i },
+      { src: "assets/W06/02-pln-workup.jpg", match: /glomerular|pln|nephrotic/i }
+    ],
+    W07: [
+      { src: "assets/W07/01-urolith-decision.jpg", match: /urolith/i },
+      { src: "assets/W07/02-feline-luts.jpg", match: /feline lut|fic|urethral obstruction/i },
+      { src: "assets/W07/03-incontinence-storage-voiding.jpg", match: /incontinence/i }
+    ],
+    W08: [
+      { src: "assets/W08/01-block2-map.jpg", match: /how to use this review/i },
+      { src: "assets/W08/02-emergencies.jpg", match: /aki vs ckd|azotaemia fork/i },
+      { src: "assets/W08/03-exam-traps.jpg", match: /exam traps/i }
+    ],
+    W09: [
+      { src: "assets/W09/01-dog-vs-cat-fork.jpg", match: /pathophysiology|do not treat the cat/i },
+      { src: "assets/W09/03-insulin-start.jpg", match: /insulin/i },
+      { src: "assets/W09/02-sglt2-edka.jpg", match: /treatment fork|sglt2|dka/i }
+    ],
+    W10: [
+      { src: "assets/W10/01-hac-testing.jpg", match: /screening|lddst|when to test/i },
+      { src: "assets/W10/02-trilostane.jpg", match: /treatment of canine hac/i },
+      { src: "assets/W10/03-addison.jpg", match: /hypoadrenocorticism|addison/i }
+    ],
+    W11: [
+      { src: "assets/W11/01-thyroid.png", match: /hypothyroid|hyperthyroid/i },
+      { src: "assets/W11/02-calcium-pth.png", match: /calcium and pth/i },
+      { src: "assets/W11/03-hst-pituitary.png", match: /hypersomatotropism|pituitary/i }
+    ]
+  };
+
+  function figuresForSection(weekId, title, used) {
+    const rules = DIAGRAM_PLACEMENT[weekId] || [];
+    const out = [];
+    rules.forEach((rule, idx) => {
+      const key = rule.src;
+      if (used.has(key)) return;
+      if (rule.match.test(title)) {
+        used.add(key);
+        out.push(rule.src);
+      }
+    });
+    return out;
+  }
+
+  function appendInlineFigures(bodyEl, weekId, title, data, used) {
+    const srcs = figuresForSection(weekId, title, used);
+    if (!srcs.length) return;
+    const bySrc = {};
+    (data.diagrams || []).forEach((d) => { bySrc[d.src] = d; });
+    srcs.forEach((src) => {
+      const d = bySrc[src];
+      if (!d) return;
+      const fig = document.createElement("figure");
+      fig.className = "figure figure-inline";
+      fig.innerHTML = '<img src="' + escapeHtml(d.src) + '" alt="' + escapeHtml(displayHtml(d.caption || d.name || "")) +
+        '" loading="lazy"/><figcaption>' + escapeHtml(displayHtml(d.caption || d.name || "")) + "</figcaption>";
+      // insert after any leading intro paragraph, before the foot
+      const foot = bodyEl.querySelector(".note-card-foot");
+      if (foot) bodyEl.insertBefore(fig, foot);
+      else bodyEl.appendChild(fig);
+    });
+  }
+
   function buildNotes(weekId, data) {
     const wrap = document.createElement("div");
-    wrap.className = "notes notes-interactive";
+    const notesBlock = weekBlockId(weekId);
+    wrap.className = "notes notes-interactive theme-" + notesBlock;
+    wrap.dataset.block = notesBlock;
     const brief = document.createElement("div");
     if (data.briefHtml) {
       brief.className = "brief-block";
@@ -747,6 +924,7 @@
 
     const read = readSet(weekId);
     const cards = [];
+    const usedFigures = new Set();
     let teachingOpened = false;
     let colourIdx = 0;
 
@@ -793,6 +971,8 @@
         box.appendChild(buildTrapGrid(parts));
         c.replaceWith(box);
       });
+
+      appendInlineFigures(bodyEl, weekId, s.title, data, usedFigures);
 
       const foot = document.createElement("div");
       foot.className = "note-card-foot";
@@ -902,7 +1082,7 @@
   }
 
   global.ManzQuiz = {
-    STORAGE_KEY, WEEKS, WEEK_TITLES, weekTitle, weekLabel, weekName, weekShort, escapeHtml,
+    STORAGE_KEY, WEEKS, WEEK_TITLES, WEEK_SPECIFIC, BLOCK_THEMES, weekBlockId, weekTitle, weekLabel, weekName, weekShort, escapeHtml,
     fisherYates, shuffleOptions, nowHktIso, loadAttempts, saveAttempts, appendAttempt,
     loadBank, loadPlan, loadWeek, weekCounts, createAttempt, publicQuestion, gradeAnswer, finishAttempt,
     renderApp, bindChrome, setHash, parseHash,
