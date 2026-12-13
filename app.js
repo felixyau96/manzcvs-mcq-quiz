@@ -243,7 +243,7 @@
     root.appendChild(el(
       '<section class="hero">' +
         "<h1>MANZCVS Small Animal Medicine</h1>" +
-        "<p>Membership-level study notes, diagrams, practice questions and a shuffled MCQ bank — built for a busy GP week, readable enough to hand to a fresh graduate.</p>" +
+        "<p>Membership-level study notes, diagrams, practice questions and shuffled MCQ quizzes, organised by week.</p>" +
         '<div class="hero-meta">' +
           '<span class="chip accent">' + escapeHtml(plan.overview.sitting) + "</span>" +
           '<span class="chip teal">' + ready + " weeks ready</span>" +
@@ -291,7 +291,7 @@
     } else {
       root.appendChild(el('<div class="card" style="margin-top:1rem"><h2>Weak topics</h2><p class="muted">None tracked yet — misses from quizzes can feed spaced review later.</p></div>'));
     }
-    root.appendChild(el('<p class="footer-note">' + escapeHtml(plan.overview.note) + " · Study material mirrored from Notion for reading; Notion itself was not changed.</p>"));
+    root.appendChild(el('<p class="footer-note">' + escapeHtml(plan.overview.note) + "</p>"));
   }
 
   async function renderPlan() {
@@ -403,7 +403,7 @@
     const bank = await loadBank();
     await loadPlan();
     const root = $("#panel-quizzes");
-    root.innerHTML = '<div class="hero"><h1>MCQ quizzes</h1><p>30 single-best-answer questions per week. Question order and option order shuffle every attempt. Instant feedback. Scores stay in this browser only (<code>localStorage</code> key <code>manzcvs-quiz-attempts</code>).</p></div><div class="grid-cards" id="quiz-grid"></div>';
+    root.innerHTML = '<div class="hero"><h1>MCQ quizzes</h1><p>30 single-best-answer questions per week. Question order and option order shuffle every attempt. Instant feedback. Scores stay in this browser only.</p></div><div class="grid-cards" id="quiz-grid"></div>';
     const grid = root.querySelector("#quiz-grid");
     weekCounts(bank).forEach((w) => {
       const review = /REVIEW/i.test(w.title || "");

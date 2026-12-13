@@ -82,7 +82,7 @@
         "E": "No limit if the patient is eating"
       },
       "answer": "B",
-      "explanation": "Chronic/unknown-duration hyponatraemia: keep the rise around \\~10–12 mmol/L per 24 h to reduce osmotic demyelination risk. Acute symptomatic seizures need urgent but controlled rise, then slow down."
+      "explanation": "Chronic/unknown-duration hyponatraemia: keep the rise around ~10–12 mmol/L per 24 h to reduce osmotic demyelination risk. Acute symptomatic seizures need urgent but controlled rise, then slow down."
     },
     {
       "id": "W01-Q7",
@@ -110,7 +110,7 @@
         "E": "FW deficit = USG × BW × 0.1"
       },
       "answer": "B",
-      "explanation": "FW deficit ≈ TBW × (\\[Na\\]patient/\\[Na\\]desired − 1). TBW is a fraction of body weight (\\~0.6 × BW often used in adult dogs; lower fractions often for cats/obese). Recheck Na — formulas are a start, not autopilot."
+      "explanation": "FW deficit ≈ TBW × (\\[Na\\]patient/\\[Na\\]desired − 1). TBW is a fraction of body weight (~0.6 × BW often used in adult dogs; lower fractions often for cats/obese). Recheck Na — formulas are a start, not autopilot."
     },
     {
       "id": "W01-Q9",
@@ -118,13 +118,13 @@
       "stem": "Target rate for lowering Na in chronic hypernatraemia is approximately:",
       "options": {
         "A": "25–30 mmol/L fall in the first 12 h",
-        "B": "\\~10–12 mmol/L fall per 24 h",
+        "B": "~10–12 mmol/L fall per 24 h",
         "C": "Normalise Na in under 4 hours",
         "D": "No monitoring needed if using D5W",
         "E": "Fall of 1 mmol/L per minute until Na 140"
       },
       "answer": "B",
-      "explanation": "After volume is restored, replace free water slowly, targeting a similar chronic ceiling (\\~10–12 mmol/L fall / 24 h) with frequent Na checks."
+      "explanation": "After volume is restored, replace free water slowly, targeting a similar chronic ceiling (~10–12 mmol/L fall / 24 h) with frequent Na checks."
     },
     {
       "id": "W01-Q10",
@@ -227,7 +227,7 @@
     {
       "id": "W01-Q17",
       "week": "W01",
-      "stem": "A dog blood gas: pH 7.25, PCO₂ 28 mmHg, HCO₃⁻ 12 mmol/L. Best single interpretation using the dog compensation rule of thumb (\\~0.7 mmHg PCO₂ per 1 mmol/L HCO₃⁻)?",
+      "stem": "A dog blood gas: pH 7.25, PCO₂ 28 mmHg, HCO₃⁻ 12 mmol/L. Best single interpretation using the dog compensation rule of thumb (~0.7 mmHg PCO₂ per 1 mmol/L HCO₃⁻)?",
       "options": {
         "A": "Primary respiratory acidosis, uncompensated",
         "B": "Metabolic acidosis with roughly appropriate respiratory compensation",
@@ -236,7 +236,7 @@
         "E": "Normal acid–base status"
       },
       "answer": "B",
-      "explanation": "Low pH + low HCO₃⁻ = metabolic acidosis. Fall in HCO₃⁻ \\~12 mmol/L from \\~24 → expected PCO₂ fall \\~0.7×12 ≈ 8–9 mmHg from \\~40 → \\~31–32; measured 28 is in a plausible compensated range (exact baselines vary). Do not use Winter’s formula in dogs."
+      "explanation": "Low pH + low HCO₃⁻ = metabolic acidosis. Fall in HCO₃⁻ ~12 mmol/L from ~24 → expected PCO₂ fall ~0.7×12 ≈ 8–9 mmHg from ~40 → ~31–32; measured 28 is in a plausible compensated range (exact baselines vary). Do not use Winter’s formula in dogs."
     },
     {
       "id": "W01-Q18",
@@ -250,7 +250,7 @@
         "E": "Mixed disorders are excluded if pH is abnormal"
       },
       "answer": "B",
-      "explanation": "Dog rule of thumb \\~0.7 mmHg PCO₂ per 1 mmol/L HCO₃⁻ for metabolic disorders. Cat rules are less established. Winter’s formula is a human equation — not for dogs. Far-off compensation suggests a mixed disorder."
+      "explanation": "Dog rule of thumb ~0.7 mmHg PCO₂ per 1 mmol/L HCO₃⁻ for metabolic disorders. Cat rules are less established. Winter’s formula is a human equation — not for dogs. Far-off compensation suggests a mixed disorder."
     },
     {
       "id": "W01-Q19",
@@ -390,7 +390,7 @@
         "E": "Insulin + dextrose doses may be invented freely in answers"
       },
       "answer": "C",
-      "explanation": "Classic traps: Ca gluconate does not lower K⁺; do not apply Winter’s to dogs; correct chronic Na slowly (\\~10–12 mmol/L/day); do not invent insulin doses (off-label — know species/route/frequency from a trusted source)."
+      "explanation": "Classic traps: Ca gluconate does not lower K⁺; do not apply Winter’s to dogs; correct chronic Na slowly (~10–12 mmol/L/day); do not invent insulin doses (off-label — know species/route/frequency from a trusted source)."
     },
     {
       "id": "W01-Q29",
@@ -906,13 +906,13 @@
       "stem": "Anaemia detected 24 hours after acute haemoperitoneum, low absolute reticulocytes. Best statement?",
       "options": {
         "A": "Proves irreversible marrow failure",
-        "B": "May be pre-regenerative; marrow often needs \\~3–5 days",
+        "B": "May be pre-regenerative; marrow often needs ~3–5 days",
         "C": "Proves iron deficiency",
         "D": "Proves IMHA",
         "E": "Rules out haemorrhage"
       },
       "answer": "B",
-      "explanation": "Early haemorrhage/haemolysis can appear non-regenerative until the marrow responds (\\~3–5 days)."
+      "explanation": "Early haemorrhage/haemolysis can appear non-regenerative until the marrow responds (~3–5 days)."
     },
     {
       "id": "W03-Q6",
@@ -1678,7 +1678,7 @@
       "stem": "Anaemia noted 24 h after acute haemoperitoneum; absolute reticulocytes still low. Best statement?",
       "options": {
         "A": "Proves irreversible marrow failure",
-        "B": "May be pre-regenerative; marrow often needs \\~3–5 days",
+        "B": "May be pre-regenerative; marrow often needs ~3–5 days",
         "C": "Proves iron deficiency",
         "D": "Proves IMHA",
         "E": "Rules out haemorrhage"
@@ -1763,14 +1763,14 @@
       "week": "W05",
       "stem": "Cornell-style teaching often cites which approximate “adequate” USG cue in an azotaemic dog (example only — literature varies)?",
       "options": {
-        "A": "> \\~1.008",
-        "B": "> \\~1.015",
-        "C": "> \\~1.030",
-        "D": "> \\~1.060 always required",
+        "A": "> ~1.008",
+        "B": "> ~1.015",
+        "C": "> ~1.030",
+        "D": "> ~1.060 always required",
         "E": "Exactly 1.000"
       },
       "answer": "C",
-      "explanation": "Common teaching example for dogs is > \\~1.030 as “adequate” in azotaemia; cats often taught > \\~1.040. Prefer lab/context over rigid memorisation."
+      "explanation": "Common teaching example for dogs is > ~1.030 as “adequate” in azotaemia; cats often taught > ~1.040. Prefer lab/context over rigid memorisation."
     },
     {
       "id": "W05-Q7",
@@ -2782,7 +2782,7 @@
         "E": "Invalid, because PVRV must be measured by catheterisation only"
       },
       "answer": "C",
-      "explanation": "Kendall et al., ACVIM 2024 (opened 15 Nov 2026). Measure within 10 minutes; prefer ultrasound over catheterisation when available (catheter-associated UTI 8–32% in the cited work). A large post-void bladder / raised PVRV suggests a voiding disorder; a small post-void bladder / normal PVRV suggests a storage disorder. Approximate bladder capacity is \\~10 mL/kg — that is capacity, not residual volume."
+      "explanation": "Kendall et al., ACVIM 2024 (opened 15 Nov 2026). Measure within 10 minutes; prefer ultrasound over catheterisation when available (catheter-associated UTI 8–32% in the cited work). A large post-void bladder / raised PVRV suggests a voiding disorder; a small post-void bladder / normal PVRV suggests a storage disorder. Approximate bladder capacity is ~10 mL/kg — that is capacity, not residual volume."
     },
     {
       "id": "W07-Q19",
@@ -3036,7 +3036,7 @@
         "E": "That SDMA should be ignored in future"
       },
       "answer": "B",
-      "explanation": "A prompt fall after volume replacement, with a concentrated admission USG, is the classic pre-renal response (often within \\~24–48 h if purely pre-renal). You still think about mixed causes, but A (staging from the crisis peak) is the exam trap."
+      "explanation": "A prompt fall after volume replacement, with a concentrated admission USG, is the classic pre-renal response (often within ~24–48 h if purely pre-renal). You still think about mixed causes, but A (staging from the crisis peak) is the exam trap."
     },
     {
       "id": "W08-Q7",
@@ -3416,7 +3416,7 @@
         "E": "The feline threshold is lower than the canine threshold, which is why cats are harder to diagnose"
       },
       "answer": "B",
-      "explanation": "Directly from AAHA 2026 dogs (average canine threshold 160–200 mg/dL) and AAHA 2026 cats (preclinical BG may stay below the threshold for glucosuria, given as \\~250–300 mg/dL). 126 mg/dL (7 mmol/L) is an ALIVE diagnostic branch point in cats, not the renal threshold."
+      "explanation": "Directly from AAHA 2026 dogs (average canine threshold 160–200 mg/dL) and AAHA 2026 cats (preclinical BG may stay below the threshold for glucosuria, given as ~250–300 mg/dL). 126 mg/dL (7 mmol/L) is an ALIVE diagnostic branch point in cats, not the renal threshold."
     },
     {
       "id": "W09-Q4",
@@ -3444,7 +3444,7 @@
         "E": "Cats with HST usually remiss once a diabetic diet is started"
       },
       "answer": "B",
-      "explanation": "Quoted from iCatCare 2025 (the same guideline also gives \\~20–25% of feline DM as secondary to HST, and 75–80% as type 2–like). About 75% of HST cats have no phenotypic change in the section that states this. IGF-1 is more reliable after 6–8 weeks of treatment. AAHA 2026 cats: remission is not expected without definitive treatment of HST. iCatCare 2025 notes that some HST cats may enter temporary remission early in the disease process."
+      "explanation": "Quoted from iCatCare 2025 (the same guideline also gives ~20–25% of feline DM as secondary to HST, and 75–80% as type 2–like). About 75% of HST cats have no phenotypic change in the section that states this. IGF-1 is more reliable after 6–8 weeks of treatment. AAHA 2026 cats: remission is not expected without definitive treatment of HST. iCatCare 2025 notes that some HST cats may enter temporary remission early in the disease process."
     },
     {
       "id": "W09-Q6",
@@ -3458,7 +3458,7 @@
         "E": "Start cabergoline immediately, without further discussion of imaging or definitive options"
       },
       "answer": "C",
-      "explanation": "iCatCare 2025: 1000 ng/mL had 95% PPV and 900 ng/mL 94%; 700–1000 ng/mL is a grey zone that should prompt reassessment (e.g. \\~2 months later). Measurement after 6–8 weeks of treatment is the more reliable window — this sample is appropriately timed, just not decisive."
+      "explanation": "iCatCare 2025: 1000 ng/mL had 95% PPV and 900 ng/mL 94%; 700–1000 ng/mL is a grey zone that should prompt reassessment (e.g. ~2 months later). Measurement after 6–8 weeks of treatment is the more reliable window — this sample is appropriately timed, just not decisive."
     },
     {
       "id": "W09-Q7",
@@ -3703,7 +3703,7 @@
       "week": "W09",
       "stem": "The AAHA 2026 cats “ideal diet for most diabetic cats” is closest to:",
       "options": {
-        "A": "High protein (>40–45% ME, >10 g/100 kcal) and reduced carbohydrate (\\<12–15% ME, \\<3 g/100 kcal), with canned food preferred; the task force recommends \\~12% ME carbohydrate",
+        "A": "High protein (>40–45% ME, >10 g/100 kcal) and reduced carbohydrate (\\<12–15% ME, \\<3 g/100 kcal), with canned food preferred; the task force recommends ~12% ME carbohydrate",
         "B": "High carbohydrate (>50% ME) to prevent ketosis",
         "C": "Protein restriction to \\<20% ME in every diabetic cat, regardless of kidney status",
         "D": "Dry food only, because canned food is too variable",
@@ -3746,13 +3746,13 @@
       "stem": "A cat with historic DKA 3 months ago is now well controlled on insulin. The owner asks whether remission is still possible. The best evidence-based reply is:",
       "options": {
         "A": "Remission is impossible after DKA",
-        "B": "Remission can still occur; a 2024 study cited by AAHA 2026 reported similar remission rates in cats with historic DKA (9.8%) and in those with neuropathy (8.5%) at diagnosis — lower than the \\~30% average the task force quotes, but not zero",
+        "B": "Remission can still occur; a 2024 study cited by AAHA 2026 reported similar remission rates in cats with historic DKA (9.8%) and in those with neuropathy (8.5%) at diagnosis — lower than the ~30% average the task force quotes, but not zero",
         "C": "Remission occurs in 100% of canned-diet cats, including after DKA",
         "D": "Only SGLT2 inhibitors can induce remission after DKA",
         "E": "Remission after DKA only happens in dogs"
       },
       "answer": "B",
-      "explanation": "AAHA 2026 cats Section 9. Historic DKA or neuropathy does not make remission impossible, and those published rates are lower than the overall US average the task force uses (\\~30%). Dogs rarely remiss except in special circumstances (e.g. diestrus diabetes after OVH)."
+      "explanation": "AAHA 2026 cats Section 9. Historic DKA or neuropathy does not make remission impossible, and those published rates are lower than the overall US average the task force uses (~30%). Dogs rarely remiss except in special circumstances (e.g. diestrus diabetes after OVH)."
     },
     {
       "id": "W09-Q28",
@@ -3894,7 +3894,7 @@
         "E": "HAC is excluded because a diagnostic LDDST always suppresses in PDH"
       },
       "answer": "C",
-      "explanation": "AAHA: up to 35% of PDH dogs do not fulfil partial-suppression criteria; failure to suppress does not confirm ADH. ACVIM: about 25% of PDH dogs fail to suppress; if no suppression, measure cACTH or perform abdominal ultrasound. Do not take a dog to adrenalectomy without imaging confirmation of an adrenal tumour. HDDST (0.1 mg/kg) is a differentiating, not screening, test and only helps a further \\~12% of PDH cases."
+      "explanation": "AAHA: up to 35% of PDH dogs do not fulfil partial-suppression criteria; failure to suppress does not confirm ADH. ACVIM: about 25% of PDH dogs fail to suppress; if no suppression, measure cACTH or perform abdominal ultrasound. Do not take a dog to adrenalectomy without imaging confirmation of an adrenal tumour. HDDST (0.1 mg/kg) is a differentiating, not screening, test and only helps a further ~12% of PDH cases."
     },
     {
       "id": "W10-Q8",
