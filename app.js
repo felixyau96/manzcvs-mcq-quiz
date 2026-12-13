@@ -365,7 +365,7 @@
     root.appendChild(el(
       '<section class="hero">' +
         "<h1>MANZCVS Small Animal Medicine</h1>" +
-        "<p>Membership-level study notes, diagrams, practice questions and shuffled MCQ quizzes, organised by week.</p>" +
+        "<p>Membership-level study notes with inline diagrams and videos, practice questions and shuffled MCQ quizzes, organised by week.</p>" +
         '<div class="hero-meta">' +
           '<span class="chip accent">' + escapeHtml(plan.overview.sitting) + "</span>" +
           '<span class="chip teal">' + ready + " weeks ready</span>" +
@@ -475,8 +475,10 @@
 
     const data = await loadWeek(weekId);
     const main = root.querySelector("#week-main");
-    const tabs = ["notes","diagrams","videos","practice","quiz"];
-    const labels = { notes: "Notes", diagrams: "Diagrams", videos: "Videos", practice: "Practice", quiz: "Quiz" };
+    const tabs = ["notes","practice","quiz"];
+    const labels = { notes: "Notes", practice: "Practice", quiz: "Quiz" };
+    // Legacy hashes #…/diagrams and #…/videos open Notes
+    if (tab === "diagrams" || tab === "videos") tab = "notes";
     const bId = weekBlockId(weekId);
     let sub = '<div class="week-header theme-' + escapeHtml(bId) + '" data-block="' + escapeHtml(bId) + '"><h1>' + escapeHtml(weekName(weekId)) +
       "</h1><div class='meta'>" + escapeHtml((data.start || "") + (data.end ? " → " + data.end : "")) +
@@ -497,26 +499,6 @@
     if (tab === "notes") {
       body.innerHTML = "";
       body.appendChild(buildNotes(weekId, data));
-    } else if (tab === "diagrams") {
-      if (!(data.diagrams || []).length) {
-        body.innerHTML = '<p class="muted">No diagrams for this week.</p>';
-      } else {
-        body.innerHTML = data.diagrams.map((d) =>
-          '<figure class="figure"><img src="' + escapeHtml(d.src) + '" alt="' + escapeHtml(displayHtml(d.caption || d.name)) +
-          '" loading="lazy"/><figcaption>' + escapeHtml(displayHtml(d.caption || d.name)) + "</figcaption></figure>"
-        ).join("");
-      }
-    } else if (tab === "videos") {
-      if (!(data.videos || []).length) {
-        body.innerHTML = '<p class="muted">No videos listed for this week.</p>';
-      } else {
-        body.innerHTML = '<div class="video-list">' + data.videos.map((v) =>
-          '<div class="video-card"><div class="video-badge ' + (v.kind === "link" ? "link" : "") + '">' +
-          (v.kind === "link" ? "↗" : "▶") + '</div><div><h3>' + escapeHtml(displayHtml(v.title)) +
-          '</h3><p><a href="' + escapeHtml(v.url) + '" target="_blank" rel="noopener">' +
-          escapeHtml(v.url) + "</a></p></div></div>"
-        ).join("") + "</div>";
-      }
     } else if (tab === "practice") {
       if (data.practiceHtml) {
         const pc = el('<div class="notes practice-notes">' + displayHtml(data.practiceHtml) + "</div>");
@@ -820,6 +802,106 @@
     ]
   };
 
+
+  const VIDEO_PLACEMENT = {
+    W01: [
+      { match: /acid.?base|anion gap/i, pick: /acid-base|stewart|quantitative/i },
+      { match: /hypernatraemia|free-water/i, pick: /hypernatrem/i },
+      { match: /hypokalaemia|hyperkalaemia|potassium/i, pick: /potassium/i }
+    ],
+    W02: [
+      { match: /potassium/i, pick: /potassium|congestive/i },
+      { match: /calcium|phosphate|magnesium/i, pick: /hypercalcaem|hypercalcem/i },
+      { match: /metabolic alkalosis|mixed|clin path/i, pick: /insulin CRI|ketoacidosis|dka/i }
+    ],
+    W03: [
+      { match: /chemistry panel|systematic approach/i, pick: /biochemical|chemistry/i },
+      { match: /anaemia|leukogram/i, pick: /hemogram|haemogram|hematology|haematology/i },
+      { match: /anaemia|rbc|morpholog/i, pick: /rbc|morpholog/i }
+    ],
+    W04: [
+      { match: /acid.?base/i, pick: /acid-base|acid base/i },
+      { match: /how to use this review|fluids|volume/i, pick: /principles/i },
+      { match: /clin path|integration/i, pick: /disturbance|diagnosis/i }
+    ],
+    W05: [
+      { match: /ua for kidney|urinalysis/i, pick: /urinalysis|urine/i },
+      { match: /iris|ckd staging/i, pick: /iris|ckd/i },
+      { match: /aki vs ckd|aki recognition/i, pick: /iris staging|grading of aki/i }
+    ],
+    W06: [
+      { match: /hypertension/i, pick: /hypertension|blood pressure/i }
+    ],
+    W07: [
+      { match: /feline lut|fic|urethral/i, pick: /fic|flutd|cats with fic/i },
+      { match: /urolith/i, pick: /urolith/i },
+      { match: /incontinence/i, pick: /incontinence/i }
+    ],
+    W08: [
+      { match: /aki vs ckd|azotaemia/i, pick: /acute kidney|aki/i },
+      { match: /proteinuria|pln|glomerular/i, pick: /proteinuria/i },
+      { match: /hypertension/i, pick: /hypertension|treatment of hypertension/i }
+    ],
+    W09: [
+      { match: /pathophysiology|treatment fork|insulin|sglt2|dka|remission/i, pick: /feline diabetes|diabetes/i }
+    ],
+    W10: [
+      { match: /hac|cushing|screening|trilostane|when to test/i, pick: /cushing|hac|trilostane|hypercortisol/i }
+    ],
+    W11: [
+      { match: /hypothyroid|hyperthyroid|thyroid/i, pick: /thyroid|hypothyroid|hyperthyroid/i },
+      { match: /hypersomatotropism|pituitary|acromegaly/i, pick: /acromegaly|hst|hypersomat/i }
+    ]
+  };
+
+  function isRealYoutubeId(id) {
+    return typeof id === "string" && /^[A-Za-z0-9_-]{11}$/.test(id);
+  }
+
+  function videosForSection(weekId, title, data, used) {
+    const rules = VIDEO_PLACEMENT[weekId] || [];
+    const vids = data.videos || [];
+    const out = [];
+    rules.forEach((rule) => {
+      if (!rule.match.test(title)) return;
+      vids.forEach((v, idx) => {
+        const key = "v:" + (v.id || v.url || idx);
+        if (used.has(key)) return;
+        const blob = ((v.title || "") + " " + (v.url || "")).toLowerCase();
+        if (rule.pick.test(blob)) {
+          used.add(key);
+          out.push(v);
+        }
+      });
+    });
+    return out;
+  }
+
+  function appendInlineVideos(bodyEl, weekId, title, data, used) {
+    const vids = videosForSection(weekId, title, data, used);
+    if (!vids.length) return;
+    const foot = bodyEl.querySelector(".note-card-foot");
+    vids.forEach((v) => {
+      const wrap = document.createElement("div");
+      wrap.className = "media-embed";
+      const titleHtml = escapeHtml(displayHtml(v.title || "Video"));
+      if (v.kind !== "link" && isRealYoutubeId(v.id)) {
+        wrap.innerHTML =
+          '<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/' + escapeHtml(v.id) +
+          '" title="' + titleHtml + '" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>' +
+          '<p class="media-caption">' + titleHtml + "</p>";
+      } else {
+        const badge = v.kind === "link" ? "Resource" : "Video link";
+        wrap.innerHTML =
+          '<div class="media-link-card"><span class="media-badge">' + badge + "</span><div><strong>" + titleHtml +
+          '</strong><p><a href="' + escapeHtml(v.url || "#") + '" target="_blank" rel="noopener">' +
+          escapeHtml(v.url || "") + "</a></p></div></div>";
+      }
+      if (foot) bodyEl.insertBefore(wrap, foot);
+      else bodyEl.appendChild(wrap);
+    });
+  }
+
   function figuresForSection(weekId, title, used) {
     const rules = DIAGRAM_PLACEMENT[weekId] || [];
     const out = [];
@@ -925,6 +1007,7 @@
     const read = readSet(weekId);
     const cards = [];
     const usedFigures = new Set();
+    const usedVideos = new Set();
     let teachingOpened = false;
     let colourIdx = 0;
 
@@ -973,6 +1056,7 @@
       });
 
       appendInlineFigures(bodyEl, weekId, s.title, data, usedFigures);
+      appendInlineVideos(bodyEl, weekId, s.title, data, usedVideos);
 
       const foot = document.createElement("div");
       foot.className = "note-card-foot";
@@ -1054,6 +1138,37 @@
       const nx = cards[idx + 1];
       if (nx) { nx.open = true; scrollToCard(nx); }
     });
+    // Leftover videos not matched to a section — still show in Notes
+    const leftoverVids = (data.videos || []).filter((v, idx) => !usedVideos.has("v:" + (v.id || v.url || idx)));
+    if (leftoverVids.length) {
+      const box = document.createElement("details");
+      box.className = "note-card kind-howto";
+      box.open = false;
+      box.innerHTML = '<summary><span class="sec-badge">▶</span><span class="sec-title">More videos & links</span><span class="sec-chev" aria-hidden="true"></span></summary>';
+      const bodyEl = document.createElement("div");
+      bodyEl.className = "note-card-body";
+      leftoverVids.forEach((v) => {
+        usedVideos.add("v:" + (v.id || v.url));
+        const tmp = document.createElement("div");
+        appendInlineVideos(tmp, weekId, "__leftover__", { videos: [v] }, new Set());
+        // force-add by direct render
+        const titleHtml = escapeHtml(displayHtml(v.title || "Video"));
+        const wrap = document.createElement("div");
+        wrap.className = "media-embed";
+        if (v.kind !== "link" && isRealYoutubeId(v.id)) {
+          wrap.innerHTML = '<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/' + escapeHtml(v.id) +
+            '" title="' + titleHtml + '" loading="lazy" allowfullscreen></iframe></div><p class="media-caption">' + titleHtml + "</p>";
+        } else {
+          wrap.innerHTML = '<div class="media-link-card"><span class="media-badge">' + (v.kind === "link" ? "Resource" : "Video link") +
+            '</span><div><strong>' + titleHtml + '</strong><p><a href="' + escapeHtml(v.url || "#") + '" target="_blank" rel="noopener">' +
+            escapeHtml(v.url || "") + "</a></p></div></div>";
+        }
+        bodyEl.appendChild(wrap);
+      });
+      box.appendChild(bodyEl);
+      wrap.appendChild(box);
+    }
+    /* leftover media */
     refreshProgress();
     return wrap;
   }
