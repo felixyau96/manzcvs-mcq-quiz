@@ -33,7 +33,7 @@
       "week": "W01",
       "stem": "First step in working up hyponatraemia at membership level is:",
       "options": {
-        "A": "Immediately give hypertonic saline to all dogs with Na <130 mmol/L",
+        "A": "Immediately give hypertonic saline to all dogs with Na \\<130 mmol/L",
         "B": "Assess tonicity / osmolality (or clinical osmoles) before volume status",
         "C": "Restrict free water in every hypovolaemic patient",
         "D": "Calculate Winter’s formula",
@@ -82,7 +82,7 @@
         "E": "No limit if the patient is eating"
       },
       "answer": "B",
-      "explanation": "Chronic/unknown-duration hyponatraemia: keep the rise around ~10–12 mmol/L per 24 h to reduce osmotic demyelination risk. Acute symptomatic seizures need urgent but controlled rise, then slow down."
+      "explanation": "Chronic/unknown-duration hyponatraemia: keep the rise around \\~10–12 mmol/L per 24 h to reduce osmotic demyelination risk. Acute symptomatic seizures need urgent but controlled rise, then slow down."
     },
     {
       "id": "W01-Q7",
@@ -103,14 +103,14 @@
       "week": "W01",
       "stem": "Conceptual free-water deficit uses which relationship?",
       "options": {
-        "A": "FW deficit = BW × ([Na]patient − [Na]desired)",
-        "B": "FW deficit = TBW × ([Na]patient / [Na]desired − 1)",
-        "C": "FW deficit = ECF × ([Na]desired / [Na]patient)",
+        "A": "FW deficit = BW × (\\[Na\\]patient − \\[Na\\]desired)",
+        "B": "FW deficit = TBW × (\\[Na\\]patient / \\[Na\\]desired − 1)",
+        "C": "FW deficit = ECF × (\\[Na\\]desired / \\[Na\\]patient)",
         "D": "FW deficit = PCV × (Na patient − 140)",
         "E": "FW deficit = USG × BW × 0.1"
       },
       "answer": "B",
-      "explanation": "FW deficit ≈ TBW × ([Na]patient/[Na]desired − 1). TBW is a fraction of body weight (~0.6 × BW often used in adult dogs; lower fractions often for cats/obese). Recheck Na — formulas are a start, not autopilot."
+      "explanation": "FW deficit ≈ TBW × (\\[Na\\]patient/\\[Na\\]desired − 1). TBW is a fraction of body weight (\\~0.6 × BW often used in adult dogs; lower fractions often for cats/obese). Recheck Na — formulas are a start, not autopilot."
     },
     {
       "id": "W01-Q9",
@@ -118,13 +118,13 @@
       "stem": "Target rate for lowering Na in chronic hypernatraemia is approximately:",
       "options": {
         "A": "25–30 mmol/L fall in the first 12 h",
-        "B": "~10–12 mmol/L fall per 24 h",
+        "B": "\\~10–12 mmol/L fall per 24 h",
         "C": "Normalise Na in under 4 hours",
         "D": "No monitoring needed if using D5W",
         "E": "Fall of 1 mmol/L per minute until Na 140"
       },
       "answer": "B",
-      "explanation": "After volume is restored, replace free water slowly, targeting a similar chronic ceiling (~10–12 mmol/L fall / 24 h) with frequent Na checks."
+      "explanation": "After volume is restored, replace free water slowly, targeting a similar chronic ceiling (\\~10–12 mmol/L fall / 24 h) with frequent Na checks."
     },
     {
       "id": "W01-Q10",
@@ -227,7 +227,7 @@
     {
       "id": "W01-Q17",
       "week": "W01",
-      "stem": "A dog blood gas: pH 7.25, PCO₂ 28 mmHg, HCO₃⁻ 12 mmol/L. Best single interpretation using the dog compensation rule of thumb (~0.7 mmHg PCO₂ per 1 mmol/L HCO₃⁻)?",
+      "stem": "A dog blood gas: pH 7.25, PCO₂ 28 mmHg, HCO₃⁻ 12 mmol/L. Best single interpretation using the dog compensation rule of thumb (\\~0.7 mmHg PCO₂ per 1 mmol/L HCO₃⁻)?",
       "options": {
         "A": "Primary respiratory acidosis, uncompensated",
         "B": "Metabolic acidosis with roughly appropriate respiratory compensation",
@@ -236,7 +236,7 @@
         "E": "Normal acid–base status"
       },
       "answer": "B",
-      "explanation": "Low pH + low HCO₃⁻ = metabolic acidosis. Fall in HCO₃⁻ ~12 mmol/L from ~24 → expected PCO₂ fall ~0.7×12 ≈ 8–9 mmHg from ~40 → ~31–32; measured 28 is in a plausible compensated range (exact baselines vary). Do not use Winter’s formula in dogs."
+      "explanation": "Low pH + low HCO₃⁻ = metabolic acidosis. Fall in HCO₃⁻ \\~12 mmol/L from \\~24 → expected PCO₂ fall \\~0.7×12 ≈ 8–9 mmHg from \\~40 → \\~31–32; measured 28 is in a plausible compensated range (exact baselines vary). Do not use Winter’s formula in dogs."
     },
     {
       "id": "W01-Q18",
@@ -250,7 +250,7 @@
         "E": "Mixed disorders are excluded if pH is abnormal"
       },
       "answer": "B",
-      "explanation": "Dog rule of thumb ~0.7 mmHg PCO₂ per 1 mmol/L HCO₃⁻ for metabolic disorders. Cat rules are less established. Winter’s formula is a human equation — not for dogs. Far-off compensation suggests a mixed disorder."
+      "explanation": "Dog rule of thumb \\~0.7 mmHg PCO₂ per 1 mmol/L HCO₃⁻ for metabolic disorders. Cat rules are less established. Winter’s formula is a human equation — not for dogs. Far-off compensation suggests a mixed disorder."
     },
     {
       "id": "W01-Q19",
@@ -386,11 +386,11 @@
         "A": "Calcium gluconate lowers serum K⁺ as its primary effect",
         "B": "Winter’s formula is validated for dogs and should be used in every metabolic acidosis",
         "C": "Calcium gluconate ≠ K⁺-lowering therapy; Winter’s formula is not for dogs",
-        "D": "Chronic Na disorders should always be corrected in <6 hours",
+        "D": "Chronic Na disorders should always be corrected in \\<6 hours",
         "E": "Insulin + dextrose doses may be invented freely in answers"
       },
       "answer": "C",
-      "explanation": "Classic traps: Ca gluconate does not lower K⁺; do not apply Winter’s to dogs; correct chronic Na slowly (~10–12 mmol/L/day); do not invent insulin doses (off-label — know species/route/frequency from a trusted source)."
+      "explanation": "Classic traps: Ca gluconate does not lower K⁺; do not apply Winter’s to dogs; correct chronic Na slowly (\\~10–12 mmol/L/day); do not invent insulin doses (off-label — know species/route/frequency from a trusted source)."
     },
     {
       "id": "W01-Q29",
@@ -906,13 +906,13 @@
       "stem": "Anaemia detected 24 hours after acute haemoperitoneum, low absolute reticulocytes. Best statement?",
       "options": {
         "A": "Proves irreversible marrow failure",
-        "B": "May be pre-regenerative; marrow often needs ~3–5 days",
+        "B": "May be pre-regenerative; marrow often needs \\~3–5 days",
         "C": "Proves iron deficiency",
         "D": "Proves IMHA",
         "E": "Rules out haemorrhage"
       },
       "answer": "B",
-      "explanation": "Early haemorrhage/haemolysis can appear non-regenerative until the marrow responds (~3–5 days)."
+      "explanation": "Early haemorrhage/haemolysis can appear non-regenerative until the marrow responds (\\~3–5 days)."
     },
     {
       "id": "W03-Q6",
@@ -1400,7 +1400,7 @@
         "A": "Raise Na as fast as possible to prevent seizures forever",
         "B": "Calculate carefully and avoid rapid overcorrection because of osmotic demyelination risk",
         "C": "One blood gas fixes the plan for 48 h with no rechecks",
-        "D": "Volume status never matters once Na &lt; 130 mEq/L (130 mmol/L)",
+        "D": "Volume status never matters once Na \\< 130 mEq/L (130 mmol/L)",
         "E": "Only oral water restriction is ever used in hypovolaemic shock"
       },
       "answer": "B",
@@ -1678,7 +1678,7 @@
       "stem": "Anaemia noted 24 h after acute haemoperitoneum; absolute reticulocytes still low. Best statement?",
       "options": {
         "A": "Proves irreversible marrow failure",
-        "B": "May be pre-regenerative; marrow often needs ~3–5 days",
+        "B": "May be pre-regenerative; marrow often needs \\~3–5 days",
         "C": "Proves iron deficiency",
         "D": "Proves IMHA",
         "E": "Rules out haemorrhage"
@@ -1723,7 +1723,7 @@
       "options": {
         "A": "Cats never concentrate urine if creatinine is above the lab RI",
         "B": "Cats may have renal azotaemia while still producing concentrated urine in some glomerular disease",
-        "C": "USG &gt; 1.060 always excludes kidney disease in cats",
+        "C": "USG > 1.060 always excludes kidney disease in cats",
         "D": "Isosthenuria is required to diagnose any feline AKI",
         "E": "Feline USG is irrelevant once SDMA is measured"
       },
@@ -1733,7 +1733,7 @@
     {
       "id": "W05-Q4",
       "week": "W05",
-      "stem": "Hyposthenuria (USG &lt; 1.008) most specifically indicates that the kidney can:",
+      "stem": "Hyposthenuria (USG \\< 1.008) most specifically indicates that the kidney can:",
       "options": {
         "A": "Neither dilute nor concentrate",
         "B": "Dilute urine but not concentrate it (ADH lack/resistance pattern)",
@@ -1742,7 +1742,7 @@
         "E": "Exclude central diabetes insipidus"
       },
       "answer": "B",
-      "explanation": "USG &lt; 1.008 means dilution occurred; concentrating failure points to ADH deficiency or resistance (among other considerations), not automatic CKD."
+      "explanation": "USG \\< 1.008 means dilution occurred; concentrating failure points to ADH deficiency or resistance (among other considerations), not automatic CKD."
     },
     {
       "id": "W05-Q5",
@@ -1763,14 +1763,14 @@
       "week": "W05",
       "stem": "Cornell-style teaching often cites which approximate “adequate” USG cue in an azotaemic dog (example only — literature varies)?",
       "options": {
-        "A": "&gt; ~1.008",
-        "B": "&gt; ~1.015",
-        "C": "&gt; ~1.030",
-        "D": "&gt; ~1.060 always required",
+        "A": "> \\~1.008",
+        "B": "> \\~1.015",
+        "C": "> \\~1.030",
+        "D": "> \\~1.060 always required",
         "E": "Exactly 1.000"
       },
       "answer": "C",
-      "explanation": "Common teaching example for dogs is &gt; ~1.030 as “adequate” in azotaemia; cats often taught &gt; ~1.040. Prefer lab/context over rigid memorisation."
+      "explanation": "Common teaching example for dogs is > \\~1.030 as “adequate” in azotaemia; cats often taught > \\~1.040. Prefer lab/context over rigid memorisation."
     },
     {
       "id": "W05-Q7",
@@ -2107,6 +2107,2538 @@
       },
       "answer": "B",
       "explanation": "Principles + published sources beat invented cut-offs and doses — especially for IRIS staging and emergency drug rates."
+    }
+  ],
+  "W06": [
+    {
+      "id": "W06-Q1",
+      "week": "W06",
+      "stem": "IRIS 2026 frames CKD treatment as two broad jobs. Which pairing is most accurate?",
+      "options": {
+        "A": "Early stages: mainly ESA therapy; later stages: only phosphate binders",
+        "B": "Early stages: emphasis on slowing progression; later stages: quality-of-life treatments become increasingly important",
+        "C": "Every stage: the only goal is to normalise creatinine",
+        "D": "Stage 1: dialysis planning; Stage 4: watchful waiting",
+        "E": "Dogs: treat only proteinuria; cats: treat only hypokalaemia"
+      },
+      "answer": "B",
+      "explanation": "IRIS 2026 dog and cat treatment PDFs: few extra-renal signs in Stages 1–2 so the emphasis is slowing progression; from Stage 3 extra-renal signs increase and by Stage 4 quality-of-life treatments often outweigh progression-slowing as the dominant priority."
+    },
+    {
+      "id": "W06-Q2",
+      "week": "W06",
+      "stem": "A stable CKD cat has plasma phosphate 1.80 mmol/L (≈5.6 mg/dL) after several weeks of a clinical renal diet. Using the IRIS 2026 sequence, the most appropriate next phosphate step is:",
+      "options": {
+        "A": "Start calcitriol immediately to drive phosphate down",
+        "B": "Add an enteric phosphate binder mixed with each meal and titrate to effect",
+        "C": "Switch to an unrestricted maintenance diet because binders are contraindicated with food",
+        "D": "Give a single weekly aluminium injection",
+        "E": "Ignore phosphate until the cat is Stage 4"
+      },
+      "answer": "B",
+      "explanation": "IRIS sequence: diet first, then an enteric binder mixed with meals, titrated to effect, if phosphate remains above the stage target. 1.80 mmol/L (≈5.6 mg/dL) exceeds the Stage 2 cat target (\\<1.5 mmol/L / 4.5 mg/dL) and the Stage 3 target (\\<1.6 mmol/L / 5.0 mg/dL). Calcitriol is not a 2026 numbered IRIS step and should not be started while phosphate is high."
+    },
+    {
+      "id": "W06-Q3",
+      "week": "W06",
+      "stem": "Which IRIS 2026 plasma phosphate target set is correct (and phosphate should not be pushed below 0.9 mmol/L / 2.7 mg/dL)?",
+      "options": {
+        "A": "Every stage: \\<0.5 mmol/L (1.5 mg/dL)",
+        "B": "Stage 2 \\<1.5 mmol/L (dog 4.6 / cat 4.5 mg/dL); Stage 3 \\<1.6 mmol/L (5.0 mg/dL); Stage 4 \\<1.9 mmol/L (6.0 mg/dL)",
+        "C": "Stage 2 \\<3.0 mmol/L; Stage 4 \\<0.5 mmol/L",
+        "D": "Targets exist only for dogs, never for cats",
+        "E": "Phosphate should be driven as low as the analyser can report"
+      },
+      "answer": "B",
+      "explanation": "Taken from the IRIS 2026 dog and cat treatment PDFs (opened 8 Nov 2026). There is an explicit floor: not less than 0.9 mmol/L (2.7 mg/dL)."
+    },
+    {
+      "id": "W06-Q4",
+      "week": "W06",
+      "stem": "A CKD cat on a phosphate-restricted renal diet develops total calcium 12.6 mg/dL (3.15 mmol/L). IRIS 2026 cat guidance is to:",
+      "options": {
+        "A": "Add calcitriol to “use up” the calcium",
+        "B": "Switch the cat to a less phosphate-restricted diet",
+        "C": "Double the calcium-containing binder",
+        "D": "Diagnose hyperparathyroidism and start parathyroidectomy today",
+        "E": "Stop all water to concentrate calcium less"
+      },
+      "answer": "B",
+      "explanation": "IRIS 2026 cat PDF: if total calcium exceeds 12 mg/dL (3 mmol/L), switch to a less phosphate-restricted diet. Renal diets can unmask or worsen hypercalcaemia in some cats."
+    },
+    {
+      "id": "W06-Q5",
+      "week": "W06",
+      "stem": "A euhydrated CKD cat has K 2.7 mEq/L (2.7 mmol/L) and total CO₂ 16 mmol/L. The most IRIS-aligned single supplement choice is:",
+      "options": {
+        "A": "Sodium bicarbonate only, because potassium never matters in cats",
+        "B": "Potassium citrate (can address both hypokalaemia and acidosis)",
+        "C": "Spironolactone as first-line potassium replacement",
+        "D": "A loop diuretic to “reset” tubular potassium handling",
+        "E": "No supplementation until K is \\<1.5 mmol/L"
+      },
+      "answer": "B",
+      "explanation": "IRIS cat 2026: if hypokalaemic, supplement potassium citrate or potassium gluconate to effect (typically 1–2 mmol/kg/day). If also acidotic, potassium citrate covers potassium and alkali. Treat acidosis once diet-stable if HCO₃⁻/TCO₂ \\<18 mmol/L, aiming for 18–24 mmol/L."
+    },
+    {
+      "id": "W06-Q6",
+      "week": "W06",
+      "stem": "IRIS 2026 says to consider treating metabolic acidosis in a diet-stable CKD patient when blood bicarbonate or total CO₂ is:",
+      "options": {
+        "A": "\\<12 mmol/L only",
+        "B": "\\<18 mmol/L, aiming to maintain 18–24 mmol/L",
+        "C": "Any value below 30 mmol/L",
+        "D": "Only if the anion gap is zero",
+        "E": "Never — acidosis is protective in CKD"
+      },
+      "answer": "B",
+      "explanation": "Dog and cat 2026 treatment PDFs: if HCO₃⁻ or total CO₂ \\<18 mmol/L once stable on the clinical kidney diet, supplement sodium bicarbonate (or potassium citrate if hypokalaemic) to keep 18–24 mmol/L."
+    },
+    {
+      "id": "W06-Q7",
+      "week": "W06",
+      "stem": "Which statement about IRIS 2026 renal-anaemia treatment triggers is correct?",
+      "options": {
+        "A": "Treat dogs at HCT \\<30%, or persistent anaemia at 30–35%; treat cats at HCT \\<25%, or persistent anaemia at 25–28%",
+        "B": "Treat any HCT below 45% in both species",
+        "C": "ESAs are indicated for every Stage 1 patient regardless of HCT",
+        "D": "Transfusion is the only listed option; darbepoetin is obsolete",
+        "E": "Anaemia of CKD is always regenerative"
+      },
+      "answer": "A",
+      "explanation": "These HCT triggers were formalised in the 2026 IRIS update (guidelines page and both treatment PDFs, checked 8 Nov 2026). Listed options include darbepoetin, HIF-PH inhibitors such as molidustat, and transfusion. Anaemia of CKD is typically non-regenerative and multifactorial."
+    },
+    {
+      "id": "W06-Q8",
+      "week": "W06",
+      "stem": "In a euhydrated dog whose CKD is IRIS Stage 2 based on creatinine, HCT is 26%. The most accurate IRIS-aligned interpretation is:",
+      "options": {
+        "A": "This is expected Stage 2 renal anaemia — start an ESA today without further thought",
+        "B": "Anaemia this marked is less likely to be attributable to CKD alone at Stage 2; look for other causes first",
+        "C": "HCT 26% is above every IRIS treatment trigger",
+        "D": "The dog must have iron overload",
+        "E": "Stage 2 dogs never become anaemic, so the HCT is a laboratory error"
+      },
+      "answer": "B",
+      "explanation": "IRIS 2026 dog PDF: in a euhydrated Stage 2 dog, anaemia \\<30% is less likely attributable to CKD; assess for other disease. If nothing else is found, then treat it as CKD-associated (HCT \\<30% is a treat trigger)."
+    },
+    {
+      "id": "W06-Q9",
+      "week": "W06",
+      "stem": "Why must you measure blood pressure before and during ESA therapy?",
+      "options": {
+        "A": "ESAs have no vascular effects",
+        "B": "ACVIM 2018 notes that worsening or new systemic hypertension is common with ESAs, including darbepoetin",
+        "C": "Hypertension precludes a diagnosis of CKD",
+        "D": "Low BP is the expected ESA effect, so you are looking for hypotension only",
+        "E": "BP measurement is irrelevant once HCT rises"
+      },
+      "answer": "B",
+      "explanation": "ACVIM 2018 (PMC6271319, opened 8 Nov 2026) lists ESAs/darbepoetin among agents associated with secondary hypertension and cites high rates of BP increase during darbepoetin treatment."
+    },
+    {
+      "id": "W06-Q10",
+      "week": "W06",
+      "stem": "A vomiting, dehydrated CKD dog needs an ACEI for proteinuria and amlodipine for hypertension. The safest immediate plan is:",
+      "options": {
+        "A": "Give both drugs now so GFR “resets”",
+        "B": "Correct dehydration first; introducing ACEI/ARB/CCB to an unstable dehydrated patient can drop GFR precipitously",
+        "C": "Give a double dose of each drug because vomiting reduces absorption",
+        "D": "Withhold water so the drugs concentrate better",
+        "E": "Replace both drugs with a loop diuretic"
+      },
+      "answer": "B",
+      "explanation": "IRIS 2026 (dogs and cats) and standard RAAS teaching: do not start ACEI, ARB or CCB until the patient is adequately hydrated. The same documents accept that a small persistent creatinine rise after BP reduction can occur (\\<45 µmol/L or 0.5 mg/dL); a marked rise is an adverse effect."
+    },
+    {
+      "id": "W06-Q11",
+      "week": "W06",
+      "stem": "Which set best matches ACVIM 2018 standardised BP technique?",
+      "options": {
+        "A": "Measure immediately on arrival, any cuff, keep the first reading only",
+        "B": "Quiet room, 5–10 min acclimation, cuff width 30–40% of limb/tail circumference at heart level, discard the first reading, average 5–7 consistent values",
+        "C": "Always sedate heavily with acepromazine before every measurement",
+        "D": "Use a human thigh cuff on the neck and record a single value",
+        "E": "Only diastolic pressure is used for veterinary treatment decisions"
+      },
+      "answer": "B",
+      "explanation": "Fetched from the ACVIM 2018 statement (PMC6271319, 8 Nov 2026). Treatment decisions are typically based on SBP. No indirect device has met human validation standards in conscious dogs or cats."
+    },
+    {
+      "id": "W06-Q12",
+      "week": "W06",
+      "stem": "Situational (“white-coat”) hypertension should be:",
+      "options": {
+        "A": "Treated with amlodipine whenever any clinic SBP exceeds 140 mmHg",
+        "B": "Recognised as an anxiety- or excitement-induced change that you do not treat; confirm persistence or TOD before diagnosing pathologic hypertension",
+        "C": "Diagnosed only by 24-hour Holter monitoring",
+        "D": "Ignored even when the cat is blind from retinal detachment",
+        "E": "Identical to idiopathic hypertension"
+      },
+      "answer": "B",
+      "explanation": "ACVIM 2018: no justification to treat situational hypertension, but it can cause a false diagnosis. Distinguish it with technique, a search for TOD, and confirmation of persistence. Idiopathic hypertension means no cause is found after that search. TOD (e.g. retinopathy) allows treatment after one reliable session."
+    },
+    {
+      "id": "W06-Q13",
+      "week": "W06",
+      "stem": "ACVIM 2018 / IRIS 2026 classify SBP 160–179 mmHg as:",
+      "options": {
+        "A": "Normotensive (minimal TOD risk)",
+        "B": "Prehypertensive (low TOD risk)",
+        "C": "Hypertensive (moderate TOD risk)",
+        "D": "Incompatible with life",
+        "E": "A reason to start dialysis"
+      },
+      "answer": "C",
+      "explanation": "Normotensive \\180). Same bands in ACVIM 2018 Table 6 and IRIS 2026 Appendix 1 (checked 8 Nov 2026)."
+    },
+    {
+      "id": "W06-Q14",
+      "week": "W06",
+      "stem": "A cat has SBP 192 mmHg on a careful session and exudative retinal detachment. The most appropriate decision is:",
+      "options": {
+        "A": "Recheck in 8 weeks before considering treatment",
+        "B": "Treat now — ocular TOD plus severe hypertension justifies therapy after a single reliable session",
+        "C": "Diagnose situational hypertension and send the cat home untreated",
+        "D": "Start a CCB as monotherapy only after you have documented persistence over 2 months",
+        "E": "Enucleate both eyes before measuring BP again"
+      },
+      "answer": "B",
+      "explanation": "ACVIM 2018: TOD (retinopathy, CKD) justifies initiating treatment after one measurement session. Severe hypertension (≥180 mmHg) otherwise has a 1–2 week persistence window if TOD is absent. Goal: reduce TOD risk (IRIS \\<160 mmHg; ACVIM ideally \\<140, adjust if ≥160, minimal goal ≤160)."
+    },
+    {
+      "id": "W06-Q15",
+      "week": "W06",
+      "stem": "Which tissue is not a classic ACVIM target organ for systemic hypertension?",
+      "options": {
+        "A": "Kidney (progression, rising creatinine/SDMA, proteinuria)",
+        "B": "Eye (retinopathy/choroidopathy, detachment, haemorrhage)",
+        "C": "Brain (encephalopathy, stroke)",
+        "D": "Heart and vessels (LV concentric hypertrophy, gallop, uncommon left-sided CHF)",
+        "E": "Exocrine pancreas (pathognomonic hypertensive pancreatitis)"
+      },
+      "answer": "E",
+      "explanation": "ACVIM Table 5 TOD tissues are kidney, eye, brain, and heart/vessels. Pancreatitis is not a listed hypertensive TOD."
+    },
+    {
+      "id": "W06-Q16",
+      "week": "W06",
+      "stem": "Why is calcium-channel-blocker monotherapy discouraged in hypertensive dogs?",
+      "options": {
+        "A": "CCBs have no effect on canine arterioles",
+        "B": "CCBs preferentially dilate the afferent arteriole and can expose the glomerulus to higher hydrostatic pressure",
+        "C": "CCBs always cause hypocalcaemia at antihypertensive doses",
+        "D": "Dogs cannot absorb amlodipine",
+        "E": "ACVIM recommends CCB monotherapy as first-line in every dog"
+      },
+      "answer": "B",
+      "explanation": "ACVIM 2018: avoid CCB monotherapy in dogs for this glomerular-pressure reason. Combine a CCB with a RAAS inhibitor (which preferentially dilates the efferent arteriole) when a CCB is needed. ACEI (or an ARB) is the usual canine starting class; add amlodipine if control is poor or hypertension is severe."
+    },
+    {
+      "id": "W06-Q17",
+      "week": "W06",
+      "stem": "IRIS 2026 first-step antihypertensive approach that differs most clearly between species is:",
+      "options": {
+        "A": "Dogs: RAAS inhibitor first (then add CCB if needed). Cats: amlodipine or telmisartan first (combine if either alone fails)",
+        "B": "Dogs: amlodipine only. Cats: ACEI only",
+        "C": "Both species: dietary sodium restriction alone is proven to normalise BP",
+        "D": "Both species: hydralazine monotherapy first",
+        "E": "Neither species should ever receive telmisartan"
+      },
+      "answer": "A",
+      "explanation": "IRIS 2026 stepwise algorithms and ACVIM 2018 species notes (checked 8 Nov 2026). IRIS: no evidence that lowering dietary sodium alone reduces BP. Telmisartan is an IRIS option in both species (and is discussed by ACVIM for feline proteinuria and hypertension)."
+    },
+    {
+      "id": "W06-Q18",
+      "week": "W06",
+      "stem": "After starting antihypertensive therapy, SBP is 108 mmHg and the cat is weak and tachycardic. This most likely indicates:",
+      "options": {
+        "A": "Ideal control — continue the same doses indefinitely",
+        "B": "Hypotension — SBP \\<120 mmHg plus compatible clinical signs; adjust treatment",
+        "C": "Target-organ damage of the pancreas",
+        "D": "That the original diagnosis of CKD was wrong",
+        "E": "A need to double every antihypertensive"
+      },
+      "answer": "B",
+      "explanation": "Both ACVIM 2018 and IRIS 2026: SBP \\<120 mmHg with weakness, syncope or tachycardia indicates systemic hypotension and treatment should be adjusted. Aim for a gradual, sustained reduction, not a sudden crash."
+    },
+    {
+      "id": "W06-Q19",
+      "week": "W06",
+      "stem": "A dog has dipstick protein 3+, USG 1.018, pyuria and intracellular bacteria. The best next step for the “proteinuria” is:",
+      "options": {
+        "A": "Start immunosuppression for glomerulonephritis today",
+        "B": "Treat this as post-renal/inflammatory protein: culture (cystocentesis preferred) and do not interpret UPC as renal proteinuria until the sediment is quiet",
+        "C": "Diagnose nephrotic syndrome from the dipstick alone",
+        "D": "Start an ARB while the dog is febrile and dehydrated",
+        "E": "Ignore the UA because SDMA is normal"
+      },
+      "answer": "B",
+      "explanation": "Localise first. Active infectious sediment explains protein until it is cleared. UPC for renal/glomerular decisions comes after the sediment is inactive (or after the UTI has resolved) and persistence is shown."
+    },
+    {
+      "id": "W06-Q20",
+      "week": "W06",
+      "stem": "IRIS 2026 thresholds to investigate and treat confirmed renal proteinuria are:",
+      "options": {
+        "A": "Any dipstick trace in either species",
+        "B": "Persistent UPC >0.5 in dogs and >0.4 in cats (borderline: dog 0.2–0.5; cat 0.2–0.4)",
+        "C": "UPC >10 in both species only",
+        "D": "Dogs 0.1; cats 5.0",
+        "E": "There are no published thresholds — invent them in the exam"
+      },
+      "answer": "B",
+      "explanation": "Restated in the IRIS 2026 dog and cat treatment PDFs (checked 8 Nov 2026), which also point to the 2013 JVIM glomerular consensus series. Borderline cases need close monitoring; IRIS notes no current evidence that treating borderline feline proteinuria slows progression."
+    },
+    {
+      "id": "W06-Q21",
+      "week": "W06",
+      "stem": "A dog with primary glomerular disease starts an ARB and a clinical kidney diet. UPC falls from 5.0 to 2.2 and creatinine is stable. The best interpretation is:",
+      "options": {
+        "A": "Treatment has failed because UPC is not zero",
+        "B": "This meets the IRIS “good response” idea if UPC \\<0.5 is not achievable: a ≥50% reduction from baseline with stable creatinine",
+        "C": "The dog now needs empirical immunosuppression",
+        "D": "You should stop all therapy because any remaining protein is harmless",
+        "E": "Creatinine stability means the UPC result is an artefact"
+      },
+      "answer": "B",
+      "explanation": "IRIS 2026: goal is the lowest UPC without harm; for many dogs with primary glomerular disease UPC \\<0.5 is not achievable, and a 50% reduction from baseline is then the goal. Good response = stable creatinine, falling UPC, and rising albumin if it was low. 5.0 → 2.2 is a 56% fall."
+    },
+    {
+      "id": "W06-Q22",
+      "week": "W06",
+      "stem": "Which set is the nephrotic tetrad?",
+      "options": {
+        "A": "Azotaemia, isosthenuria, hyperkalaemia, hypertension",
+        "B": "Proteinuria, hypoalbuminaemia, hypercholesterolaemia, oedema/effusion",
+        "C": "Glucosuria, ketonuria, hyperglycaemia, acidosis",
+        "D": "Pyuria, fever, struvite crystals, pollakiuria",
+        "E": "Hypocalcaemia, hyperphosphataemia, anaemia, seizures"
+      },
+      "answer": "B",
+      "explanation": "Standard nephrotic tetrad. Not every PLN patient is nephrotic. Report albumin with both units (g/dL and g/L)."
+    },
+    {
+      "id": "W06-Q23",
+      "week": "W06",
+      "stem": "In canine PLN, which statement about thrombosis risk is most consistent with IRIS 2026?",
+      "options": {
+        "A": "Thrombosis occurs only if albumin is \\<1.0 g/dL (10 g/L)",
+        "B": "Albumin, antithrombin and UPC are poorly associated with thrombotic risk in the individual dog; PT/PTT also do not predict it",
+        "C": "A normal PT/PTT proves the dog will not clot",
+        "D": "Cats and dogs have identical, well-proven risk scores",
+        "E": "Antithrombotic drugs are contraindicated in all PLN dogs"
+      },
+      "answer": "B",
+      "explanation": "Directly from the IRIS 2026 dog treatment PDF (checked 8 Nov 2026). IRIS discusses clopidogrel as preferred if an antithrombotic is used (aspirin as alternative if clopidogrel is unavailable) and cites CURATIVE. Do not invent a personal albumin cut-off as if it were a law."
+    },
+    {
+      "id": "W06-Q24",
+      "week": "W06",
+      "stem": "When is renal biopsy most justified in a proteinuric dog?",
+      "options": {
+        "A": "Every Stage 4 dog, because histology always changes the fluid rate",
+        "B": "When experienced sampling and interpretation (light ± EM ± IF) are available AND the result is likely to change therapy (e.g. immune-complex disease vs other patterns), typically IRIS Stages 1–3 rather than Stage 4",
+        "C": "Before any infectious work-up, to save time",
+        "D": "Only if the UPC is \\<0.2",
+        "E": "Never, because biopsy has no role in glomerular disease"
+      },
+      "answer": "B",
+      "explanation": "IRIS 2026 dog PDF: consider biopsy in Stages 1–3, not Stage 4. Appendix 2 lists renomegaly, young CKD, persistent severe proteinuria (UPC >2.0) in a non-azotaemic patient, worsening proteinuria in CKD, and selected AKI for prognosis. The 2013 diagnostic-investigation consensus emphasises experienced procurement and interpretation. Do not biopsy if it will not change what you do, and do not skip the infectious hunt."
+    },
+    {
+      "id": "W06-Q25",
+      "week": "W06",
+      "stem": "IRIS 2026 first antiproteinuric drug step in a hydrated dog with persistent renal proteinuria is:",
+      "options": {
+        "A": "Empirical multi-agent immunosuppression",
+        "B": "An angiotensin-receptor blocker plus a clinical kidney diet (combine an ACEI only judiciously if needed)",
+        "C": "Amlodipine monotherapy",
+        "D": "High-dose glucocorticoids for every case",
+        "E": "No diet change until Stage 4"
+      },
+      "answer": "B",
+      "explanation": "IRIS 2026 dog treatment PDF leads with an ARB plus a clinical kidney diet; ACEI + ARB combination is cautious and ideally discussed with a nephrologist. Older teaching often started with an ACEI — cite the current document. Never start RAAS blockade dehydrated. Immunosuppression is a separate pathway after infection is addressed and histology (or a specific no-biopsy consensus situation) supports immune-mediated disease."
+    },
+    {
+      "id": "W06-Q26",
+      "week": "W06",
+      "stem": "Which comparison of canine vs feline proteinuria is most accurate?",
+      "options": {
+        "A": "Every proteinuric cat has immune-complex glomerulonephritis until proven otherwise",
+        "B": "Dogs more often present with higher-magnitude glomerular / PLN disease; cats more often have tubulointerstitial CKD with milder UPC values, and true nephrotic syndrome is less common",
+        "C": "Cats never have UPC values above 0.2",
+        "D": "RAAS inhibitors are contraindicated in all cats",
+        "E": "Breed-associated glomerulopathies occur only in cats"
+      },
+      "answer": "B",
+      "explanation": "Membership-level pattern recognition. IRIS still investigates/treats cats with persistent UPC >0.4 (borderline 0.2–0.4: monitor). Cats do receive RAAS inhibition (ACEI or ARB) when indicated, once hydrated."
+    },
+    {
+      "id": "W06-Q27",
+      "week": "W06",
+      "stem": "Which cluster most strongly supports pyelonephritis rather than an uncomplicated lower UTI?",
+      "options": {
+        "A": "Bright, afebrile cat with pollakiuria only and a normal appetite",
+        "B": "Fever, lumbar pain, a CKD flare (creatinine rising from 2.2 mg/dL ≈194 µmol/L to 3.6 mg/dL ≈318 µmol/L), pyuria, and ultrasound pyelectasia with perinephric fluid",
+        "C": "Isolated struvite crystals without inflammation or signs",
+        "D": "A single episode of periuria in an otherwise well kitten",
+        "E": "Incontinence without sediment changes"
+      },
+      "answer": "B",
+      "explanation": "Systemic signs, pain, azotaemic flare, inflammatory sediment and supportive imaging push you up the tract. Culture a cystocentesis sample, look for obstruction as well as infection (pyelectasia is not pathognomonic), and treat as upper UTI — typically longer than uncomplicated cystitis (see current ISCAID/formulary; do not invent a day-count). IRIS: rule out pyelonephritis and ureteral obstruction at every CKD stage."
+    },
+    {
+      "id": "W06-Q28",
+      "week": "W06",
+      "stem": "In an IRIS Stage 4 dog, a documented UTI should be:",
+      "options": {
+        "A": "Ignored because these dogs cannot get upper-tract infection",
+        "B": "Regarded as potential pyelonephritis and treated accordingly (IRIS 2026 dog PDF)",
+        "C": "Treated with a 24-hour dose of any convenient antibiotic, without culture",
+        "D": "Taken as proof that the dog has prostatic carcinoma",
+        "E": "Managed only by increasing dietary sodium"
+      },
+      "answer": "B",
+      "explanation": "IRIS 2026 Stage 4 dog recommendations state that any urinary tract infection should be regarded as a potential pyelonephritis and treated appropriately, alongside imaging to look for pyelonephritis and ureteral obstruction."
+    },
+    {
+      "id": "W06-Q29",
+      "week": "W06",
+      "stem": "A Basenji has persistent glucosuria. Blood glucose is 95 mg/dL (≈5.3 mmol/L). The best interpretation is:",
+      "options": {
+        "A": "Diabetes mellitus, because glucosuria always means hyperglycaemia",
+        "B": "Proximal tubular wasting (Fanconi-like pattern) until proven otherwise — glucosuria without hyperglycaemia",
+        "C": "Proof of IRIS Stage 4 CKD",
+        "D": "Simple lower UTI",
+        "E": "An indication to start insulin at an invented dose"
+      },
+      "answer": "B",
+      "explanation": "Hallmark of Fanconi-like proximal tubular dysfunction: glucosuria without hyperglycaemia (95 mg/dL ≈ 5.3 mmol/L). Hereditary forms are classically discussed in the Basenji; acquired forms exist. Look for wasting of other solutes and support electrolytes/acid–base; do not invent insulin or replacement recipes."
+    },
+    {
+      "id": "W06-Q30",
+      "week": "W06",
+      "stem": "Which calcitriol statement is safest for a membership answer in 2026?",
+      "options": {
+        "A": "Give every CKD patient calcitriol from the first raised creatinine, at any phosphate",
+        "B": "Calcitriol is not a numbered recommendation in the 2026 IRIS dog or cat treatment PDFs; think of it only after phosphate is controlled, in selected patients (historically some dogs) as part of CKD-MBD/PTH thinking — do not invent a dose",
+        "C": "Calcitriol replaces the need for a renal diet",
+        "D": "Calcitriol is first-line treatment for feline hypokalaemia",
+        "E": "Calcitriol is interchangeable with cholecalciferol at high doses"
+      },
+      "answer": "B",
+      "explanation": "The 2026 IRIS treatment PDFs opened on 8 Nov 2026 do not list calcitriol as a numbered step. Starting it while phosphate is high risks raising the calcium–phosphate product. Use Nelson & Couto / Ettinger by topic and current specialist advice rather than inventing µg/kg figures."
+    }
+  ],
+  "W07": [
+    {
+      "id": "W07-Q1",
+      "week": "W07",
+      "stem": "Which situation is an ACVIM 2016 contraindication to attempting medical dissolution of a stone thought to be struvite?",
+      "options": {
+        "A": "The stone is moderately radiopaque in a dog with alkaline urine and a Staphylococcus UTI",
+        "B": "The owner would prefer to avoid a cystotomy if dissolution is feasible",
+        "C": "The stone is in a cat with approximately neutral urine pH and no UTI",
+        "D": "A large solitary urocystolith occupying almost all of the bladder, so the stone cannot be adequately bathed in modified urine",
+        "E": "Sterile struvite urocystoliths that have been present for two weeks"
+      },
+      "answer": "D",
+      "explanation": "Lulich et al., ACVIM 2016 (opened 15 Nov 2026), Rec 1.1: dissolve unless medications or dissolution foods cannot be given or are contraindicated, the urolith cannot be adequately bathed in modified urine (urinary obstruction, or a large solitary urocystolith occupying almost all of the bladder), or infection is uncontrollable. A, C and E are classic dissolution candidates; sterile struvite urocystoliths usually dissolve in less than 2–5 weeks. Owner preference for avoiding surgery (B) is a reason to dissolve, not a contraindication."
+    },
+    {
+      "id": "W07-Q2",
+      "week": "W07",
+      "stem": "An asymptomatic dog has a single smooth urocystolith whose diameter approximates the urethral lumen. The ACVIM 2016 recommendation is:",
+      "options": {
+        "A": "Watchful waiting only, because nonclinical stones never obstruct",
+        "B": "Immediate urethrostomy to enlarge the outflow tract",
+        "C": "Removal or dissolution, preferably by a minimally invasive method, as a planned procedure (Rec 1.4)",
+        "D": "A 12-week course of empirical enrofloxacin",
+        "E": "Acidifying dry food alone, without imaging follow-up"
+      },
+      "answer": "C",
+      "explanation": "Rec 1.4: nonclinical urocystoliths likely to cause obstruction (smooth stones approximating urethral diameter) should be removed or dissolved, preferably with minimally invasive methods, rather than waiting for an emergency. Rec 1.3 (watchful waiting) applies to nonclinical stones that are unlikely to obstruct (too large to enter the urethra, or too irregular). Urethral surgery is discouraged (Rec 1.6). Antibiotics and acidifying food do not address a lumen-sized stone of unknown composition."
+    },
+    {
+      "id": "W07-Q3",
+      "week": "W07",
+      "stem": "For urethroliths in a dog whose urethra can accommodate a cystoscope, ACVIM 2016 first-line management is:",
+      "options": {
+        "A": "Urethrotomy over the stone as the standard of care",
+        "B": "Permanent urethrostomy in every first-time stone former",
+        "C": "Medical dissolution in the urethra without repositioning or fragmenting the stone",
+        "D": "Watchful waiting, because urethroliths cannot cause obstruction",
+        "E": "Intracorporeal lithotripsy and basket retrieval (Rec 1.5); urethral surgery is discouraged (Rec 1.6)"
+      },
+      "answer": "E",
+      "explanation": "Rec 1.5: urethroliths, whether or not they are currently obstructive, should be managed by intracorporeal lithotripsy and basket retrieval when feasible. Rec 1.6 discourages urethrotomy/urethrostomy as first-line because of stricture, leakage, recurrent UTI and haemorrhage. If the urethra is too narrow, retrograde urohydropropulsion into the bladder then percutaneous cystolithotomy or cystotomy is described. Dissolution requires the stone to be bathed in modified urine, which a lodged urethrolith may not be."
+    },
+    {
+      "id": "W07-Q4",
+      "week": "W07",
+      "stem": "A cat has an obstructive ureterolith, progressive azotaemia (creatinine 5.2 mg/dL ≈ 460 µmol/L) and hydronephrosis. The ACVIM 2016 statement says:",
+      "options": {
+        "A": "Attempt medical dissolution first, because most feline ureteroliths are struvite",
+        "B": "Do not attempt dissolution; over 90% of feline nephroliths and ureteroliths are primarily calcium oxalate, which will not dissolve, and delay can irreversibly reduce kidney function (Rec 2.3)",
+        "C": "Wait for a differential GFR study before any decompression",
+        "D": "High-dose allopurinol will dissolve the stone in 4 weeks",
+        "E": "Urethrostomy is first-line for a ureteral stone"
+      },
+      "answer": "B",
+      "explanation": "Rec 2.3 is explicit. First-line decompression in cats is a SUB or ureteral stent (Rec 2.8), by a trained operator. Rec 2.6: do not use differential GFR studies to withhold decompression. Allopurinol is a urate-prevention/dissolution drug, not a treatment for typical feline calcium oxalate ureteroliths. Creatinine 5.2 mg/dL (≈460 µmol/L) is a crisis value, not a CKD stage."
+    },
+    {
+      "id": "W07-Q5",
+      "week": "W07",
+      "stem": "Which finding is sufficient to diagnose ureteral obstruction in the ACVIM 2016 statement?",
+      "options": {
+        "A": "Hydronephrosis and hydroureter proximal to an obstructive lesion, regardless of the degree of pelvic dilatation (Rec 2.5)",
+        "B": "Any renal pelvis >3 mm, even without hydroureter or a distal lesion",
+        "C": "A normal ultrasound, because radiographs never add information",
+        "D": "Crystalluria alone",
+        "E": "A single USG of 1.040"
+      },
+      "answer": "A",
+      "explanation": "Rec 2.5. If pelvic dilatation is \\<5 mm, image carefully unless hydroureter already ends at an obstructive urolith. If ultrasound shows no lesion, add radiographs (strictures are common; ultrasonography alone missed the cause in up to 25% of cats in the cited rationale). A pelvis \\<7 mm does not rule out obstruction."
+    },
+    {
+      "id": "W07-Q6",
+      "week": "W07",
+      "stem": "Preferred first-line decompression of an obstructive ureterolith, when a trained operator and equipment are available, is:",
+      "options": {
+        "A": "The same in both species: routine ureterotomy in every first-opinion clinic",
+        "B": "Cats — shock-wave lithotripsy as first-line; dogs — SUB only",
+        "C": "Medical therapy for 3 weeks in all stable and unstable patients",
+        "D": "Cats — subcutaneous ureteral bypass or ureteral stenting (Rec 2.8); dogs — ureteral stenting (Rec 2.9)",
+        "E": "Nephrectomy in every unilateral case, because the kidney never recovers"
+      },
+      "answer": "D",
+      "explanation": "Directly from Recs 2.8 and 2.9 (ACVIM 2016, opened 15 Nov 2026). Medical management can be considered for only 24–72 h in stable patients and is rarely effective (8–13% in cats). Shock-wave lithotripsy is discussed for dogs (sometimes with a stent), not as first-line feline ureteral decompression. Intervention should not be withheld on the assumption that the kidney cannot recover."
+    },
+    {
+      "id": "W07-Q7",
+      "week": "W07",
+      "stem": "To minimise calcium oxalate recurrence, ACVIM 2016 recommends all of the following except:",
+      "options": {
+        "A": "Decrease urine concentration (high-moisture foods; strive for USG ≤1.020 in dogs and \\<1.030 in cats)",
+        "B": "Avoid urine acidification (avoid diets/medications designed to promote urine pH \\<6.5)",
+        "C": "Use a high-sodium dry food (>375 mg/100 kcal) as a routine substitute for high-moisture food",
+        "D": "Investigate intrinsic causes such as hypercalcaemia",
+        "E": "Consider potassium citrate if urine remains persistently acidic, recognising that 150 mg/kg/d is a study finding with variable results, not a universal mandated dose"
+      },
+      "answer": "C",
+      "explanation": "Rec 3.3a: high-sodium dry foods should not be recommended as a substitute for high-moisture foods (any effect on water excretion appears short-lived, 3–6 months). They can be considered only if the owner declines wet food. A, B, D and E follow Recs 3.3 and 3.3b."
+    },
+    {
+      "id": "W07-Q8",
+      "week": "W07",
+      "stem": "Which allopurinol statement matches the ACVIM 2016 rationale?",
+      "options": {
+        "A": "The dissolution dose cited for dogs is 15 mg/kg PO q12h, with a prevention recommendation of 5–7 mg/kg q12–24h; doses in excess of 9–38 mg/kg/d were associated with xanthine uroliths, and the drug should be paired with a decreased-purine diet",
+        "B": "Allopurinol 30 mg/kg PO q8h is required in every Dalmatian from first diagnosis, with or without diet change",
+        "C": "Allopurinol reliably dissolves urate stones in dogs with uncorrected porto-vascular shunts",
+        "D": "Allopurinol is first-line prevention for calcium oxalate",
+        "E": "Formal feline allopurinol dosing is well established in the 2016 statement and should be used in every urate-forming cat"
+      },
+      "answer": "A",
+      "explanation": "Rec 1.2a (dissolution: allopurinol 15 mg/kg PO q12h plus diet) and Rec 3.4.A (prevention: 5–7 mg/kg q12–24h; xanthine uroliths with excess 9–38 mg/kg/d; always with a decreased-purine diet). Dissolution has not been possible with uncorrected liver disease; the role of xanthine oxidase inhibitors in shunts is unknown; they have not been formally investigated in cats."
+    },
+    {
+      "id": "W07-Q9",
+      "week": "W07",
+      "stem": "Tiopronin (2-mercaptopropionylglycine) in the ACVIM 2016 cystine section is described as:",
+      "options": {
+        "A": "50 mg/kg PO q24h in all cystinuric cats as first-line, with no dietary change",
+        "B": "A drug that replaces the need to alkalinise urine or consider neutering",
+        "C": "Contraindicated in every dog, because thiols have no veterinary evidence",
+        "D": "Interchangeable with allopurinol for calcium oxalate prevention",
+        "E": "15–20 mg/kg PO q12h for dissolution (18/18 episodes in one canine study) and 15 mg/kg PO q12h for prevention in recurrent formers; attempt dissolution cautiously in cats because of perceived intolerance"
+      },
+      "answer": "E",
+      "explanation": "Recs 1.2b and 3.5.A (opened 15 Nov 2026). Alkalinise toward a urine pH of approximately 7.5 when urine is persistently acidic (in vitro thiol efficacy increased at pH >7.5). Neutering helps some, but not all, androgen-dependent forms. Thiols have adverse effects (fever, anaemia, lymphadenopathy) and are reserved for more severe or recurrent disease."
+    },
+    {
+      "id": "W07-Q10",
+      "week": "W07",
+      "stem": "In the 2025 iCatCare LUT guidelines, urethral obstruction and urethral plugs are:",
+      "options": {
+        "A": "Standalone diagnoses that replace the need to look for FIC, uroliths or other LUT diseases",
+        "B": "Proof of bacterial cystitis in every young cat",
+        "C": "Sequelae or manifestations of an underlying LUT disease, not standalone diagnoses; FIC is the most common cause of LUTS",
+        "D": "Best managed with empirical cefovecin and no analgesia",
+        "E": "Outdated terms that should be replaced with “FLUTD” as the diagnosis"
+      },
+      "answer": "C",
+      "explanation": "Taylor et al., iCatCare 2025 (opened 15 Nov 2026), Box 3 and the summary points. LUTS are signs, not diagnoses; FLUTD is described as an outdated umbrella term, not a diagnosis. UTI is an uncommon cause of LUTS in otherwise healthy adult cats. Analgesia is a priority in UO; long-acting cefovecin should not be used empirically without culture."
+    },
+    {
+      "id": "W07-Q11",
+      "week": "W07",
+      "stem": "A bright, otherwise healthy adult cat has no LUTS. A screening cystocentesis culture grows bacteria. The most appropriate iCatCare / ISCAID-aligned plan is:",
+      "options": {
+        "A": "Treat all subclinical bacteriuria for 4–6 weeks with a fluoroquinolone",
+        "B": "Treat because any positive culture in a cat is pyelonephritis",
+        "C": "Start empirical carbapenems",
+        "D": "Generally do not treat subclinical bacteriuria; a multidrug-resistant isolate is not, by itself, an indication to treat",
+        "E": "Interpret the culture as FIC and start prednisolone"
+      },
+      "answer": "D",
+      "explanation": "Both iCatCare 2025 and ISCAID 2019: antimicrobial treatment of subclinical bacteriuria is generally not recommended. iCatCare lists possible exceptions (diabetes if bacteriuria is thought to worsen control; suspected pyelonephritis; urinary tract surgery or endoscopy) — none is described here. Carbapenems should not be used to treat feline patients in the iCatCare wording. Prednisolone has not shown significant benefit in FIC and is irrelevant to an asymptomatic culture."
+    },
+    {
+      "id": "W07-Q12",
+      "week": "W07",
+      "stem": "In a hypotensive blocked cat, the 2025 iCatCare fluid principle is:",
+      "options": {
+        "A": "Start IV fluids before catheter placement; use 0.9% NaCl or a balanced isotonic fluid containing 4–5 mmol/L (4–5 mEq/L) potassium; avoid outdated high “shock rates”; a tailored 10 mL/kg IV bolus over 10 minutes is the guideline’s example, with reassessment and POCUS monitoring for overload",
+        "B": "Delay all fluids until the urethral catheter is in place",
+        "C": "Give a 90 mL/kg/h “shock rate” of any hypotonic fluid",
+        "D": "Use only 0.9% NaCl, because balanced fluids prevent potassium from falling",
+        "E": "Subcutaneous water only, because IV fluids worsen hyperkalaemia"
+      },
+      "answer": "A",
+      "explanation": "iCatCare 2025 (opened 15 Nov 2026): initiation of fluid therapy should not be delayed until a catheter is placed; fluids restore perfusion and reduce serum potassium. Fluid type did not influence potassium normalisation; balanced isotonic fluids may correct acidosis more rapidly. High shock rates are no longer recommended because of overload risk. Figure 18 also shows a 10–15 mL/kg isotonic bolus in the hyperkalaemia pathway — attribute it as a figure value, not a third invented rate."
+    },
+    {
+      "id": "W07-Q13",
+      "week": "W07",
+      "stem": "First-line cardioprotection for life-threatening hyperkalaemia with bradycardia in a blocked cat, per iCatCare 2025, is:",
+      "options": {
+        "A": "Sodium bicarbonate as the first drug in every case",
+        "B": "Regular insulin alone, without glucose monitoring",
+        "C": "Calcium gluconate 10%, with the figure and table ranges quoted separately: Figure 18 uses 0.5 mL/kg IV over 10–20 min; Table 2 uses 5 mg/kg elemental calcium (approximately 0.5–1.5 mL/kg) IV over 10–20 min",
+        "D": "A single memorised dose of 5 mL/kg calcium gluconate as a fast IV bolus",
+        "E": "Spironolactone"
+      },
+      "answer": "C",
+      "explanation": "Calcium gluconate is first-line. The document gives overlapping but not identical figure and table numbers — do not collapse them. Bicarbonate is a later / caution option (1–2 mEq/kg / 1–2 mmol/kg IV over 15 min, dilute). If insulin is used, monitor glucose for up to 24 h. In the absence of ECG monitoring, the text says therapy is generally indicated when the heart rate is below 160 bpm."
+    },
+    {
+      "id": "W07-Q14",
+      "week": "W07",
+      "stem": "Which analgesia statement matches the 2025 iCatCare UO guidance?",
+      "options": {
+        "A": "Meloxicam is recommended in every azotaemic, hypovolaemic blocked cat at presentation",
+        "B": "Butorphanol alone is described as adequate sole analgesia",
+        "C": "No analgesic is needed once the bladder is empty",
+        "D": "Gabapentin 50 mg/kg q24h is the first-line UO analgesic in the guideline",
+        "E": "Analgesia is a priority; methadone 0.2 mg/kg IV is a listed option, and buprenorphine 0.02–0.04 mg/kg IV may be used for less severe cases; NSAIDs are generally not recommended in the initial UO management period, but may be useful post-obstruction if azotaemia and fluid deficits have resolved"
+      },
+      "answer": "E",
+      "explanation": "iCatCare 2025. The addition of meloxicam has not been shown to benefit cats with UO and is generally not recommended initially. Butorphanol is listed in a sedation combination with the explicit caveat that it will not provide adequate analgesia as a sole agent. Gabapentin 5–10 mg/kg q8–12h appears later, for hospitalised catheter tolerance / anxiolysis, and has not been studied for that indication — not as a 50 mg/kg UO protocol."
+    },
+    {
+      "id": "W07-Q15",
+      "week": "W07",
+      "stem": "Recommended indwelling urethral catheter time in the 2025 iCatCare guideline is typically:",
+      "options": {
+        "A": "24–36 h, although azotaemic cats often need longer (often >48 h), with ins/outs monitored in mL/kg/h",
+        "B": "7 days in every cat, to prevent all recurrence",
+        "C": "Immediate removal in every azotaemic cat",
+        "D": "No catheter, because outpatient shock-rate fluids are sufficient",
+        "E": "Lifelong catheterisation"
+      },
+      "answer": "A",
+      "explanation": "Leaving a catheter in situ is described as optimal to minimise recurrence. Immediate removal and discharge can be considered if placement was easy, the cat is not azotaemic, and other factors support it (one study: 31% recurrence vs 11% with an indwelling catheter). Empty the collection bag every 4 h and calculate urine volume (mL/kg/h)."
+    },
+    {
+      "id": "W07-Q16",
+      "week": "W07",
+      "stem": "A 3-year-old cat has recurrent LUTS, a negative cystocentesis culture, and no uroliths on imaging. The best membership plan is:",
+      "options": {
+        "A": "Empirical antibiotics for sterile FIC, because recurrence always means infection",
+        "B": "FIC is a diagnosis of exclusion; start MEMO and prioritise analgesia; antibiotics are not treatment for sterile FIC; signs often resolve in 2–7 days but recurrence is common",
+        "C": "Prednisolone as proven monotherapy that outperforms MEMO",
+        "D": "Permanent urethrostomy at the first episode of non-obstructive FIC",
+        "E": "Ignore the environment, because FIC is only a bladder-stone disease"
+      },
+      "answer": "B",
+      "explanation": "iCatCare 2025: FIC is the most common cause of LUTS, a systemic disorder in susceptible cats in provocative environments, and is optimally managed with MEMO. Prednisolone, pentosan and glycosaminoglycans have not shown significant benefit. Look “beyond the bladder.”"
+    },
+    {
+      "id": "W07-Q17",
+      "week": "W07",
+      "stem": "If empiric antimicrobials are needed in a cat with clinical UTI while culture is pending, iCatCare 2025 (aligned with ISCAID) first-line agents, and the iCatCare duration wording, are:",
+      "options": {
+        "A": "A fluoroquinolone for 4 weeks in every cat",
+        "B": "Long-acting cefovecin without culture, because it is convenient",
+        "C": "Carbapenems as routine first-line feline therapy",
+        "D": "Amoxicillin or trimethoprim–sulfonamide (TMS can be difficult to give to cats); 3–5 days may be adequate for a ‘simple’ UTI (uncommon in cats), and for the more typical ‘complicated’ feline UTI the recommended duration is 3–5 days for a first infection or reinfection and 7–14 days for persistent or relapsing infection",
+        "E": "Three months of nitrofurantoin for every first episode"
+      },
+      "answer": "D",
+      "explanation": "Do not mix this up with ISCAID’s 3–5-day duration for sporadic cystitis in dogs and cats — both documents should be attributed correctly. iCatCare: do not use cefovecin empirically without culture; do not use critically important human antibiotics (e.g. carbapenems) in cats."
+    },
+    {
+      "id": "W07-Q18",
+      "week": "W07",
+      "stem": "In the ACVIM 2024 canine incontinence statement, a post-void residual volume of 3.5 mL/kg, measured 8 minutes after observed voiding, is:",
+      "options": {
+        "A": "Normal, because any PVRV \\<10 mL/kg is acceptable",
+        "B": "Diagnostic of USMI, because residual volume is irrelevant",
+        "C": "Abnormal and signifies urine retention, supporting a voiding disorder; 0.2–1.0 mL/kg can be considered normal, and 1–3 mL/kg is interpreted from signalment and other signs",
+        "D": "An indication to start PPA without further thought",
+        "E": "Invalid, because PVRV must be measured by catheterisation only"
+      },
+      "answer": "C",
+      "explanation": "Kendall et al., ACVIM 2024 (opened 15 Nov 2026). Measure within 10 minutes; prefer ultrasound over catheterisation when available (catheter-associated UTI 8–32% in the cited work). A large post-void bladder / raised PVRV suggests a voiding disorder; a small post-void bladder / normal PVRV suggests a storage disorder. Approximate bladder capacity is \\~10 mL/kg — that is capacity, not residual volume."
+    },
+    {
+      "id": "W07-Q19",
+      "week": "W07",
+      "stem": "An 8-month-old dog has been incontinent since birth. The first diagnostic priority is:",
+      "options": {
+        "A": "A 28-day PPA trial, because USMI is always the cause of juvenile incontinence",
+        "B": "Investigation for ectopic ureter (cystoscopy preferred) before starting the acquired-USMI medical pathway",
+        "C": "Immediate placement of an artificial urethral sphincter, with no imaging",
+        "D": "Empirical testosterone, regardless of sex",
+        "E": "A high-dose estrogen course in a prepubertal intact female as first-line"
+      },
+      "answer": "B",
+      "explanation": "Do not start the USMI pathway first in a dog incontinent since birth. Cystoscopy is more sensitive/definitive than CT and allows ablation of intramural EU in the same procedure. The panel advises against estrogen in prepubertal intact females."
+    },
+    {
+      "id": "W07-Q20",
+      "week": "W07",
+      "stem": "For acquired USMI in a female dog without documented hypertension, the ACVIM 2024 panel’s practice pattern and PPA assessment window are:",
+      "options": {
+        "A": "All panelists must start DES first; assess in 48 hours",
+        "B": "PPA 20 mg/kg PO q24h is the table dose",
+        "C": "Surgery is required before any medical trial",
+        "D": "Oxybutynin is first-line USMI therapy in Table 2",
+        "E": "Either PPA or an estrogen may be first-line, but 8/8 SAIM panelists choose PPA first; assess the PPA response for a minimum of 28 days; Table 2 dose is 2 mg/kg PO q8–12h (confirm local licence)"
+      },
+      "answer": "E",
+      "explanation": "10/10 panelists agreed that PPA or an estrogen is appropriate initial treatment in females (PPA in males). If PPA fails, 6/8 SAIM panelists choose estriol next and 2/8 choose DES. Oxybutynin is listed for detrusor instability, not first-line USMI."
+    },
+    {
+      "id": "W07-Q21",
+      "week": "W07",
+      "stem": "The estriol regimen transcribed from ACVIM 2024 Table 2 is:",
+      "options": {
+        "A": "2 mg/dog PO q24h for 14 days, then reduce to 1 mg q24h (females with USMI)",
+        "B": "0.1–1 mg/dog PO q24h for 3–5 days then weekly (that is the DES row)",
+        "C": "2.2 mg/kg IM q4–8 weeks",
+        "D": "0.5 mg/kg PO q24h",
+        "E": "15–20 mg/kg PO q12h"
+      },
+      "answer": "A",
+      "explanation": "Table 2 (Kendall et al., 2024, opened 15 Nov 2026). B is DES; C is testosterone cypionate; D is methyltestosterone; E is the ACVIM 2016 tiopronin dissolution dose. Bone marrow suppression has been associated mainly with estradiol cypionate or high-dose DES, not as a common effect at these estriol doses. Confirm local licence/label."
+    },
+    {
+      "id": "W07-Q22",
+      "week": "W07",
+      "stem": "Systolic blood pressure should be measured before and during PPA because:",
+      "options": {
+        "A": "Hypertension is inevitable and PPA is therefore contraindicated in every dog",
+        "B": "PPA lowers blood pressure, so hypotension is the expected effect",
+        "C": "Hypertension is a potential, albeit uncommon, adverse effect; estrogen may be preferred first-line if hypertension is documented or comorbidities predispose to it",
+        "D": "Blood pressure measurement is unnecessary if the dose is 2 mg/kg",
+        "E": "Only diastolic pressure matters, and only after 12 months of therapy"
+      },
+      "answer": "C",
+      "explanation": "10/10 panelists (ACVIM 2024). In a 7-day beagle study, 2 and 4 mg/kg significantly increased blood pressure (average systolic rise 8.0 mmHg at 2 hours after 2 mg/kg); 1 mg/kg did not in that short study. If an alpha-agonist is still used in a hypertensive dog, monitor blood pressure more often."
+    },
+    {
+      "id": "W07-Q23",
+      "week": "W07",
+      "stem": "For medically refractory USMI after cystoscopy, the ACVIM 2024 panel (10/10) considers urethral bulking or an artificial urethral sphincter. Which age-related preference is stated?",
+      "options": {
+        "A": "Bulking is reserved for puppies only",
+        "B": "An AUS is contraindicated in every young dog",
+        "C": "Interventional options are never appropriate after cystoscopy",
+        "D": "Bulking is often preferred in older female dogs; an AUS may be considered more often in young dogs with refractory USMI",
+        "E": "All refractory females should receive empirical testosterone first"
+      },
+      "answer": "D",
+      "explanation": "Panelists were divided on which to try first; age was the main decider. Bulking can have a limited duration (continence often recurs within a year) but may still suit older females. It is less successful with a short or dilated urethra or EU. Testosterone is a male USMI option after PPA failure, not a female refractory protocol."
+    },
+    {
+      "id": "W07-Q24",
+      "week": "W07",
+      "stem": "Initial medical treatment of canine functional outflow obstruction (FOO), once mechanical obstruction has been excluded, is:",
+      "options": {
+        "A": "High-dose glucocorticoids in every case",
+        "B": "An alpha-antagonist with or without a skeletal muscle relaxant (e.g. Table 3: tamsulosin 0.4–0.8 mg/dog PO q24h, or prazosin 0.5–3 mg/dog PO q8–12h — confirm local licence)",
+        "C": "PPA 2 mg/kg PO q8–12h, because FOO is a storage disorder",
+        "D": "Immediate urethrostomy before any drug trial",
+        "E": "Amoxicillin for 3–5 days as sole therapy"
+      },
+      "answer": "B",
+      "explanation": "ACVIM 2024 (10/10). Judge response by client reports, an improving stream and a falling PVRV. The working group does not recommend anti-inflammatories or glucocorticoids for FOO unless secondary urethral inflammation or catheter- or posture-associated pain is present. PPA is a storage-disorder (USMI) drug and would be the wrong direction for a voiding disorder."
+    },
+    {
+      "id": "W07-Q25",
+      "week": "W07",
+      "stem": "An intact male dog has a first episode of pollakiuria and a positive cystocentesis culture. ISCAID 2019 says:",
+      "options": {
+        "A": "An investigation for underlying bacterial prostatitis should be performed in every intact male dog diagnosed with bacteriuria or bacterial cystitis",
+        "B": "Treat as sporadic cystitis with amoxicillin for 3–5 days and do not examine the prostate",
+        "C": "Prostatitis is so rare that culture can be skipped",
+        "D": "Ciprofloxacin is the preferred fluoroquinolone for the canine prostate",
+        "E": "Penicillin is first-line for chronic prostatitis because urine breakpoints predict prostatic efficacy"
+      },
+      "answer": "A",
+      "explanation": "Weese et al., ISCAID 2019 (opened 15 Nov 2026). Sporadic cystitis appears rare in intact males. If prostatitis has been excluded, treatment can then be approached as for sporadic cystitis. Ciprofloxacin should not be used (unpredictable bioavailability and poorer prostatic penetration than enrofloxacin). Penicillins, cephalosporins, aminoglycosides and tetracyclines should be avoided, especially in chronic disease, regardless of in vitro susceptibility."
+    },
+    {
+      "id": "W07-Q26",
+      "week": "W07",
+      "stem": "Empiric first-line treatment for sporadic bacterial cystitis in most regions, per ISCAID 2019, is:",
+      "options": {
+        "A": "A veterinary fluoroquinolone for 4 weeks",
+        "B": "Cefovecin in every dog, without culture",
+        "C": "Amoxicillin 11–15 mg/kg PO every 8–12 h, or TMS 15–30 mg/kg PO every 12 h of total product, for 3–5 days; do not use a fluoroquinolone first-line when other options exist",
+        "D": "Nitrofurantoin as routine first-line for pyelonephritis",
+        "E": "Intravesicular antiseptics instead of systemic antimicrobials"
+      },
+      "answer": "C",
+      "explanation": "ISCAID 2019 Table 3 and the sporadic-cystitis treatment points (opened 15 Nov 2026). Culture (cystocentesis) is preferred and should be obtained in every cat with LUTS. Intravesicular antimicrobials or biocides are not recommended. Nitrofurantoin must not be used for pyelonephritis."
+    },
+    {
+      "id": "W07-Q27",
+      "week": "W07",
+      "stem": "If amoxicillin without clavulanate is not available, ISCAID 2019 says amoxicillin–clavulanate may be used at:",
+      "options": {
+        "A": "12.5–25 mg/kg of the clavulanate component only",
+        "B": "12.5–25 mg/kg PO every 12 h of total product (amoxicillin + clavulanic acid); evidence of a need for clavulanate is lacking, because urine amoxicillin concentrations are high",
+        "C": "Any convenient dose, because the clavulanate is the active urinary drug",
+        "D": "5–20 mg/kg every 24 h, as for enrofloxacin",
+        "E": "A dose that is also recommended in Table 3 for pyelonephritis and prostatitis"
+      },
+      "answer": "B",
+      "explanation": "Table 3 footnote is explicit: dose of total product. Amoxicillin–clavulanate is not recommended for pyelonephritis or prostatitis in that table. Enrofloxacin 5–20 mg/kg q24h (dogs) is a different row."
+    },
+    {
+      "id": "W07-Q28",
+      "week": "W07",
+      "stem": "The ISCAID 2019 trimethoprim–sulfonamide dose is:",
+      "options": {
+        "A": "15–30 mg/kg of the trimethoprim component only",
+        "B": "1 mg/kg PO once weekly",
+        "C": "Not an acceptable empiric option for sporadic cystitis",
+        "D": "Contraindicated for all prostate infections in Table 3",
+        "E": "15–30 mg/kg PO every 12 h of total product (trimethoprim + sulfadiazine)"
+      },
+      "answer": "E",
+      "explanation": "Table 3 note: “dose of total product (trimethoprim + sulfadiazine).” It is an appropriate initial or empirical option for sporadic cystitis and “can be considered a treatment choice for prostate infections.” If therapy will exceed 7 days, baseline Schirmer tear testing is recommended. Activity against Enterococcus in urine is described as controversial and should be avoided."
+    },
+    {
+      "id": "W07-Q29",
+      "week": "W07",
+      "stem": "Which enrofloxacin / ciprofloxacin statement is accurate from ISCAID 2019 Table 3 and the prostatitis section?",
+      "options": {
+        "A": "Ciprofloxacin is preferred for canine prostatitis because bioavailability is predictable",
+        "B": "Enrofloxacin 20 mg/kg/day is the recommended feline empiric dose",
+        "C": "Fluoroquinolones are first-line for sporadic cystitis in every region",
+        "D": "Enrofloxacin 5–20 mg/kg every 24 h in dogs, higher end for pyelonephritis and prostatitis; it is recommended to avoid enrofloxacin in cats, and if it must be used the dose is 5 mg/kg PO every 24 h and should not be exceeded (retinopathy risk)",
+        "E": "Penicillins penetrate the chronic prostate better than enrofloxacin"
+      },
+      "answer": "D",
+      "explanation": "Ciprofloxacin should not be used for prostatitis (unpredictable bioavailability in dogs and relatively poor prostate penetration compared with enrofloxacin). Fluoroquinolones are reserved for sporadic cystitis when first-line options are unsuitable. Penicillins should be avoided for chronic prostatitis regardless of in vitro susceptibility."
+    },
+    {
+      "id": "W07-Q30",
+      "week": "W07",
+      "stem": "Which duration pairing is the one actually written in ISCAID 2019?",
+      "options": {
+        "A": "Sporadic cystitis 4–6 weeks; prostatitis 3–5 days; pyelonephritis 48 hours",
+        "B": "All urinary infections require 12 weeks of a fluoroquinolone",
+        "C": "Sporadic cystitis 3–5 days; bacterial prostatitis typically 4 weeks (acute) and 4–6 weeks (chronic), with limited supporting data; pyelonephritis — the Working Group recommends 10–14 days (previous veterinary advice was 4–6 weeks; human data are 7–14 days), with a recheck 1–2 weeks after stopping",
+        "D": "Recurrent cystitis always requires 8 weeks, even when it is clearly reinfection",
+        "E": "Pyelonephritis duration was not discussed, so any invented day-count is acceptable"
+      },
+      "answer": "C",
+      "explanation": "Transcribed from ISCAID 2019 (opened 15 Nov 2026). Recurrent cystitis: short 3–5 day courses are still often appropriate for reinfection; 7–14 days may be reasonable for persistent or potentially relapsing infections — do not automatically jump to weeks of antibiotics. Recheck after pyelonephritis includes examination, creatinine, urinalysis and culture; persistent bacteriuria after clinical recovery is managed as subclinical bacteriuria, not automatically as a cue to restart antibiotics."
+    }
+  ],
+  "W08": [
+    {
+      "id": "W08-Q1",
+      "week": "W08",
+      "stem": "A vomiting dog has creatinine 2.4 mg/dL (≈212 µmol/L) and USG 1.048. The bladder is large and the owner reports unproductive straining. The most accurate interpretation is:",
+      "options": {
+        "A": "Pure pre-renal azotaemia, because USG is concentrated",
+        "B": "IRIS CKD Stage 2 — stage tonight from this single result",
+        "C": "Concentrated USG supports a pre-renal component if tubules are intact, but does not exclude post-renal obstruction",
+        "D": "Hyposthenuria, which proves primary renal failure",
+        "E": "Post-renal disease is excluded once USG exceeds 1.030"
+      },
+      "answer": "C",
+      "explanation": "The fork often overlaps. A concentrated USG can support a pre-renal lean, but post-renal obstruction is a clinical and imaging diagnosis — USG is variable and a large, strained bladder is a red flag. A is incomplete; B stages CKD on a crisis/obstruction sample; D is the wrong USG term (1.048 is concentrated, not hyposthenuric)."
+    },
+    {
+      "id": "W08-Q2",
+      "week": "W08",
+      "stem": "A euhydrated cat with months of PU/PD and small irregular kidneys has creatinine 2.8 mg/dL (≈247 µmol/L) and USG 1.045 on a quiet sediment. Which statement is most accurate?",
+      "options": {
+        "A": "Concentrated urine excludes renal azotaemia in cats",
+        "B": "Cats may still concentrate despite renal azotaemia, so this can still be CKD and should be staged only if the patient is stable",
+        "C": "USG 1.045 proves the azotaemia is purely pre-renal",
+        "D": "This must be assigned IRIS AKI Grade V tonight",
+        "E": "Isosthenuria is required before you may diagnose feline CKD"
+      },
+      "answer": "B",
+      "explanation": "A classic feline trap from W05: glomerular or other renal disease can coexist with concentrated urine. Stage only when stable and hydrated on ≥2 assessments. A, C and E over-read USG; D confuses AKI grading with a chronic, euhydrated picture and invents a grade."
+    },
+    {
+      "id": "W08-Q3",
+      "week": "W08",
+      "stem": "An azotaemic dog receiving furosemide for CHF also has ionised hypercalcaemia. USG is 1.018. The most appropriate comment is:",
+      "options": {
+        "A": "This USG proves irreversible renal failure",
+        "B": "Mid-range USG cannot be read as “renal forever” while concentrating inhibitors are present",
+        "C": "USG 1.018 is hyposthenuria",
+        "D": "The azotaemia must be post-renal",
+        "E": "Start calcitriol today because the dog is hypercalcaemic"
+      },
+      "answer": "B",
+      "explanation": "Loop diuretics and hyperCa are concentrating inhibitors. Interpret the fork in that light; the number may improve if the inhibitors and perfusion are addressed. C is wrong (hyposthenuria is \\<1.008; 1.018 is closer to the isosthenuric band). E is unsafe and not indicated for this reason."
+    },
+    {
+      "id": "W08-Q4",
+      "week": "W08",
+      "stem": "A polyuric dog has USG 1.006 and a normal creatinine. This finding most specifically indicates that:",
+      "options": {
+        "A": "CKD is proven",
+        "B": "The tubules can dilute but are not concentrating — think ADH lack or resistance, not automatic CKD",
+        "C": "The urine is isosthenuric (osmolality ≈ plasma)",
+        "D": "Pre-renal azotaemia is present",
+        "E": "A clinical renal diet must be started today"
+      },
+      "answer": "B",
+      "explanation": "Hyposthenuria (\\<1.008) means diluting ability is intact. It does not prove CKD (A) and is not isosthenuria (C; ≈1.008–1.012). There is no azotaemia in the stem (D)."
+    },
+    {
+      "id": "W08-Q5",
+      "week": "W08",
+      "stem": "A male cat is just decompressed after urethral obstruction. He is still dehydrated; creatinine is 7.0 mg/dL (≈619 µmol/L). Tonight you should:",
+      "options": {
+        "A": "Assign IRIS CKD Stage 4 from this single creatinine",
+        "B": "Grade the episode as AKI (or AKI-on-CKD), support the patient, and stage CKD only once he is stable and hydrated on ≥2 assessments",
+        "C": "Substage proteinuria on this haemorrhagic, post-obstructive urine",
+        "D": "Start an ESA because any HCT below 35% in this setting is renal anaemia",
+        "E": "Start an ACEI immediately to “protect the kidneys”"
+      },
+      "answer": "B",
+      "explanation": "This is a post-renal crisis, often with a pre-renal component; it may be AKI-on-CKD, but you do not stage CKD on tonight’s number. C uses an active/haemorrhagic sediment; D and E start chronic drugs in an unstable, dehydrated patient."
+    },
+    {
+      "id": "W08-Q6",
+      "week": "W08",
+      "stem": "After thoughtful isotonic volume resuscitation, a previously azotaemic dog’s creatinine falls from 2.2 mg/dL (≈194 µmol/L) to 1.1 mg/dL (≈97 µmol/L) within 36 hours. Admission USG was 1.050 and the sediment was quiet. This course most strongly supports:",
+      "options": {
+        "A": "End-stage CKD that should be staged from the admission value",
+        "B": "A substantial pre-renal component that responded to restoration of perfusion",
+        "C": "Hyposthenuric CKD",
+        "D": "That obstruction is now excluded for good",
+        "E": "That SDMA should be ignored in future"
+      },
+      "answer": "B",
+      "explanation": "A prompt fall after volume replacement, with a concentrated admission USG, is the classic pre-renal response (often within \\~24–48 h if purely pre-renal). You still think about mixed causes, but A (staging from the crisis peak) is the exam trap."
+    },
+    {
+      "id": "W08-Q7",
+      "week": "W08",
+      "stem": "A dehydrated dog has dipstick protein “trace” in urine with USG 1.050 and a quiet sediment. The best next step is:",
+      "options": {
+        "A": "Diagnose PLN and start an ARB tonight",
+        "B": "Interpret the dipstick in the light of USG; if proteinuria remains a concern once the patient is hydrated, quantify with UPC on a quiet sediment and confirm persistence",
+        "C": "Start immunosuppression for glomerulonephritis",
+        "D": "Treat as pyelonephritis for 3–5 days without culture",
+        "E": "Ignore protein entirely, because a dipstick can never be useful"
+      },
+      "answer": "B",
+      "explanation": "Dipstick protein is screening only and must be read with USG (trace in very concentrated urine is not the same as trace in dilute urine). Then UPC, persistence, and localisation — not a leap to RAAS blockade or immunosuppression (A, C)."
+    },
+    {
+      "id": "W08-Q8",
+      "week": "W08",
+      "stem": "Which monitoring plan is the most important addition when you hospitalise an anuric AKI patient for fluid therapy?",
+      "options": {
+        "A": "A urine-output and volume-overload plan (weight, respiratory rate/effort, serial electrolytes including K, and a defined stop-point for fluids)",
+        "B": "Daily UPC substaging",
+        "C": "Starting calcitriol once a single phosphate is above the RI",
+        "D": "A single HCT, with an ESA if it is below a “normal” canine value",
+        "E": "Routine high-rate potassium-containing boluses until urine flows"
+      },
+      "answer": "A",
+      "explanation": "The W05 trap is drowning an anuric patient with blind large volumes. B–D are not the acute priority; E is dangerous in hyperkalaemia/anuria."
+    },
+    {
+      "id": "W08-Q9",
+      "week": "W08",
+      "stem": "A trauma dog has abdominal effusion. Serum creatinine is 1.6 mg/dL (≈141 µmol/L); the fluid creatinine is clearly higher than the serum value. Sodium and chloride are low and potassium is high relative to the serum. This pattern most strongly supports:",
+      "options": {
+        "A": "Bile peritonitis as the first diagnosis",
+        "B": "Uroabdomen",
+        "C": "Pure transudate from hypoalbuminaemia of 3.4 g/dL (34 g/L)",
+        "D": "That the kidneys are concentrating adequately, so post-renal disease is excluded",
+        "E": "IRIS CKD Stage 1, which should be assigned today"
+      },
+      "answer": "B",
+      "explanation": "Fluid creatinine higher than blood, often with ↓Na/Cl ± ↑K, is the uroabdomen teaching pattern. It is post-renal (or “post-and-pre”) until the leak is addressed — not a CKD stage (E)."
+    },
+    {
+      "id": "W08-Q10",
+      "week": "W08",
+      "stem": "Which statement about IRIS AKI grading (2026 document) is correct?",
+      "options": {
+        "A": "Grade I cannot be used until creatinine exceeds the laboratory reference interval",
+        "B": "Grade I can be non-azotaemic; a creatinine rise >0.3 mg/dL (>26.4 µmol/L) within 48 h, or measured oliguria \\<1 mL/kg/h (or anuria over 6 h), can still define Grade I, and the grade can go up or down",
+        "C": "AKI grades and CKD stages use the same names and can be used interchangeably",
+        "D": "You should wait until the patient is stable and hydrated on ≥2 visits before assigning any AKI grade",
+        "E": "Oliguria is defined in that table as urine output \\<2 mL/kg/h"
+      },
+      "answer": "B",
+      "explanation": "The 2026 table prints Grade I as non-azotaemic (\\2 mL/kg/h is the iCatCare post-obstructive diuresis definition)."
+    },
+    {
+      "id": "W08-Q11",
+      "week": "W08",
+      "stem": "A diet-stable IRIS Stage 3 CKD dog has plasma phosphate 1.75 mmol/L (≈5.4 mg/dL). Using the IRIS 2026 sequence, the most appropriate next phosphate step is:",
+      "options": {
+        "A": "Start an enteric phosphate binder mixed with each meal (IRIS starting range 30–60 mg/kg/day in divided doses with food) and titrate, keeping phosphate not less than 0.9 mmol/L (2.7 mg/dL)",
+        "B": "Start calcitriol today, because any phosphate above the RI is an indication",
+        "C": "Stop the renal diet and rely on a binder alone",
+        "D": "Aim for a phosphate of 0.5 mmol/L (1.5 mg/dL)",
+        "E": "Add a binder as a separate capsule, given on an empty stomach between meals"
+      },
+      "answer": "A",
+      "explanation": "Diet first, then a binder mixed with food if the stage target is missed (Stage 3: below 1.6 mmol/L / 5.0 mg/dL). B starts calcitriol while phosphate is still high (not a 2026 IRIS numbered step). D breaks the floor. E forgets that binders must meet the meal."
+    },
+    {
+      "id": "W08-Q12",
+      "week": "W08",
+      "stem": "A Stage 2 CKD cat already has plasma phosphate in the IRIS target range. FGF23 is 850 pg/mL; there is no hypercalcaemia, anaemia or marked inflammation. IRIS 2026 cat guidance is:",
+      "options": {
+        "A": "Ignore FGF23 once phosphate is in target",
+        "B": "After diet, FGF23 >700 pg/mL supports further phosphate restriction (for example more binder), if those confounders are absent",
+        "C": "FGF23 >400 pg/mL is a reason to stop all phosphate restriction",
+        "D": "Switch immediately to a less phosphate-restricted diet, regardless of calcium",
+        "E": "Start calcitriol at an invented µg/kg dose"
+      },
+      "answer": "B",
+      "explanation": "IRIS uses FGF23 in this exact setting: >400 pg/mL can justify starting dietary restriction when phosphate is already in target; after diet, >700 pg/mL supports further restriction; \\<500 pg/mL suggests excellent control. D applies only if total calcium exceeds 12 mg/dL (3 mmol/L)."
+    },
+    {
+      "id": "W08-Q13",
+      "week": "W08",
+      "stem": "A euhydrated CKD cat is stable on a renal diet. Total CO₂ is 15 mmol/L and K is 3.6 mEq/L (3.6 mmol/L). The most IRIS-aligned next step for the acid–base problem is:",
+      "options": {
+        "A": "Ignore it, because acidosis is only treated below 12 mmol/L",
+        "B": "Supplement oral sodium bicarbonate (the cat is not hypokalaemic) to keep HCO₃⁻ / total CO₂ in the range 16–24 mmol/L",
+        "C": "Give a once-only IV bicarbonate bolus and restage never",
+        "D": "Start calcitriol to buffer the acidosis",
+        "E": "Stop the renal diet, which is the cause of the low TCO₂"
+      },
+      "answer": "B",
+      "explanation": "IRIS 2026 cats, Stages 3–4, once diet-stable: treat if HCO₃⁻ or TCO₂ is \\<16 mmol/L, aiming for 16–24 mmol/L. Dogs use \\<18 / 18–24 — do not apply the dog numbers to cats. Potassium citrate would be preferred if the cat were also hypokalaemic; this K is not low, so bicarbonate is the listed alternative. Do not chase a single gas in an unstable patient — this cat is diet-stable and euhydrated."
+    },
+    {
+      "id": "W08-Q14",
+      "week": "W08",
+      "stem": "A euhydrated dog whose CKD is IRIS Stage 2 on creatinine has HCT 26%, no obvious GI bleeding, and iron studies still pending. Blood pressure has not been measured. The most accurate IRIS-aligned plan is:",
+      "options": {
+        "A": "This is typical “just CKD” anaemia in Stage 2 — start an ESA today without further work-up",
+        "B": "Anaemia below the IRIS treatment trigger (dog HCT \\<30%) in a euhydrated Stage 2 patient is less likely to be “just CKD”; look for other causes, measure BP and iron status, and do not invent an ESA dose",
+        "C": "Transfuse to an HCT of 45% and then start calcitriol",
+        "D": "The canine trigger is HCT \\<25%, so no action is needed",
+        "E": "Start darbepoetin and defer blood pressure until the HCT is normal"
+      },
+      "answer": "B",
+      "explanation": "IRIS 2026 formalised dog triggers of HCT \\<30% (treat) and 30–35% (treat if persistent), but also warned that Stage 2 anaemia below threshold should prompt a hunt for other causes. ESAs need BP (and iron) first — ACVIM notes new or worsening hypertension is common. D quotes the feline, not canine, trigger."
+    },
+    {
+      "id": "W08-Q15",
+      "week": "W08",
+      "stem": "A dog with known CKD has SBP 185 mmHg on a careful first session. The fundus is normal and there are no neurologic, cardiac or proteinuric TOD signs beyond the already-staged CKD. The most appropriate decision is:",
+      "options": {
+        "A": "Treat immediately, because any SBP >160 mmHg on one reading must be treated",
+        "B": "CKD itself is TOD, so ACVIM/IRIS allow treatment after a single reliable session — but you should still use a standardised technique and search for other causes; if you were treating only on the number without regarding CKD as TOD, severe hypertension is confirmed over 1–2 weeks",
+        "C": "This is definitely situational hypertension and must never be treated",
+        "D": "Start amlodipine monotherapy, which is first-line in dogs",
+        "E": "Dietary sodium restriction alone is the evidence-based first step"
+      },
+      "answer": "B",
+      "explanation": "The stem is deliberately close: CKD is listed as kidney TOD, which can justify treatment after one reliable session, but you still measure properly and look for other causes. If you were acting on the number alone without TOD, ACVIM/IRIS complete severe-hypertension sessions in 1–2 weeks. D is the dog CCB-monotherapy trap. E has no evidence that sodium restriction alone lowers BP (IRIS)."
+    },
+    {
+      "id": "W08-Q16",
+      "week": "W08",
+      "stem": "For a dog with SBP 165 mmHg, a normal fundus and no other extra-renal TOD, the persistence window you use should be:",
+      "options": {
+        "A": "Always 24 hours, regardless of document",
+        "B": "Taken from the document in front of you — ACVIM 2018 uses 4–8 weeks for moderate hypertension; IRIS 2026 dogs use 2–4 weeks for 160–179 mmHg",
+        "C": "The same 1–2 week window that both documents use for severe hypertension (≥180 or >180 mmHg)",
+        "D": "Ignored; a single 165 mmHg reading is an indication for emergency hydralazine",
+        "E": "Irrelevant, because 165 mmHg is classified as normotensive"
+      },
+      "answer": "B",
+      "explanation": "This is a flagged source tension, not a number to invent a compromise for. 165 mmHg is the hypertensive (moderate) band, not severe (C) and not normotensive (E)."
+    },
+    {
+      "id": "W08-Q17",
+      "week": "W08",
+      "stem": "A hydrated, proteinuric, hypertensive dog needs an antihypertensive plan. Which statement is most consistent with ACVIM 2018 / IRIS 2026?",
+      "options": {
+        "A": "Start amlodipine alone, because CCBs are first-line in dogs",
+        "B": "Start a RAAS inhibitor first (ACVIM usually an ACEI in hypertensive dogs; IRIS 2026 leads with an ARB for canine proteinuria); avoid CCB monotherapy because afferent dilatation can raise glomerular hydrostatic pressure",
+        "C": "Telmisartan 2 mg/kg once daily is the IRIS first-line dog dose",
+        "D": "Combination ACEI + ARB should be started empirically in every Stage 4 dog",
+        "E": "Treatment can wait until SBP exceeds 220 mmHg"
+      },
+      "answer": "B",
+      "explanation": "The dog-specific trap is CCB monotherapy. ACVIM 2018 usually starts an ACEI for hypertension; the 2026 dog treatment PDF leads with an ARB for proteinuria — cite the indication in front of you. C is the feline telmisartan dose. D needs individual risk:benefit, especially in Stages 3–4."
+    },
+    {
+      "id": "W08-Q18",
+      "week": "W08",
+      "stem": "After antihypertensive therapy is started in a stable CKD cat, SBP is 150 mmHg and creatinine has risen by 0.3 mg/dL (≈27 µmol/L); SDMA has risen by 1 µg/dL. The cat is bright, eating and well perfused. IRIS 2026 guidance is that this creatinine change is:",
+      "options": {
+        "A": "Always an indication to stop all antihypertensives immediately",
+        "B": "Within the “acceptable small rise” window (\\<0.5 mg/dL / \\<45 µmol/L, and/or SDMA \\<2 µg/dL), provided the cat is otherwise well",
+        "C": "Proof of acute tubular necrosis",
+        "D": "Irrelevant, because creatinine is not used once BP is treated",
+        "E": "An indication to add a second RAAS inhibitor today"
+      },
+      "answer": "B",
+      "explanation": "IRIS explicitly allows a small persistent rise of that magnitude after BP is lowered. A marked rise suggests an adverse drug effect — this is not that. SBP 150 mmHg is already below the IRIS goal of \\<160 mmHg."
+    },
+    {
+      "id": "W08-Q19",
+      "week": "W08",
+      "stem": "In which of the following dogs is renal biopsy most consistent with the IRIS 2026 dog treatment PDF?",
+      "options": {
+        "A": "IRIS Stage 4 uraemic dog, “to complete the work-up”",
+        "B": "A stable Stage 2 dog with persistent UPC 3.5, in whom an experienced operator can obtain an adequate sample and an experienced pathologist can interpret light microscopy ± EM/IF, and the result will change the decision to immunosuppress",
+        "C": "Any cat with UPC 0.3, as a first-line test",
+        "D": "A dehydrated, febrile dog with pyuria, before culture",
+        "E": "A dog whose UPC will not change management either way"
+      },
+      "answer": "B",
+      "explanation": "IRIS: consider biopsy in Stages 1–3, not Stage 4; persistent severe proteinuria (UPC >2.0) in an appropriate patient is a listed reason; only proceed if operator, pathologist and therapeutic impact line up. A, D and E fail that test."
+    },
+    {
+      "id": "W08-Q20",
+      "week": "W08",
+      "stem": "A previously stable CKD dog presents febrile, inappetent and loin-painful. Creatinine has risen from 2.0 mg/dL (≈177 µmol/L) to 3.6 mg/dL (≈318 µmol/L); there is pyuria and a possible white-cell cast. Which plan is most appropriate?",
+      "options": {
+        "A": "Treat as sporadic cystitis with amoxicillin for 3–5 days and no culture",
+        "B": "Culture a cystocentesis sample, image, start a drug with Enterobacteriaceae efficacy using serum breakpoints, and treat as pyelonephritis for ISCAID’s 10–14 days, then reculture 1–2 weeks after stopping",
+        "C": "Interpret pelvic dilatation on ultrasound, if present, as definitive proof of infection and skip culture",
+        "D": "Start immunosuppression for rapidly progressive glomerulonephritis",
+        "E": "Assign the new creatinine as a final CKD stage tonight and withhold antimicrobials"
+      },
+      "answer": "B",
+      "explanation": "This is the pyelonephritis cluster (systemic signs, CKD flare, inflammatory sediment, a supportive cast). Duration is 10–14 days, not 3–5 (A). Pyelectasia is non-specific (C). Do not stage on the flare (E)."
+    },
+    {
+      "id": "W08-Q21",
+      "week": "W08",
+      "stem": "A dog has moderately radiopaque urocystoliths, alkaline urine, a Staphylococcus UTI and no obstruction. The ACVIM 2016 plan is:",
+      "options": {
+        "A": "Default cystotomy today, because infection-induced stones cannot dissolve",
+        "B": "Medically dissolve (struvite picture) unless foods/medications cannot be given, the stone cannot be bathed in urine, or infection is uncontrollable; persistent elimination of UTI is primary prevention",
+        "C": "Start allopurinol 15 mg/kg PO q12h without a diet change",
+        "D": "Acidify the urine and ignore the infection",
+        "E": "Watchful waiting only, even if dysuria develops"
+      },
+      "answer": "B",
+      "explanation": "Recommendation 1.1 plus 3.2: dissolve infection-induced struvite when you can bathe the stone and control infection; prevention is cultural clearance of the urease-producing UTI, not diet alone. C is a urate-dissolution drug used without purine restriction — the wrong stone and a xanthine risk."
+    },
+    {
+      "id": "W08-Q22",
+      "week": "W08",
+      "stem": "An asymptomatic dog has a single large, irregular urocystolith that is clearly too big to enter the urethra. ACVIM 2016 recommends:",
+      "options": {
+        "A": "Immediate cystotomy, because all bladder stones must be removed",
+        "B": "Watchful waiting, client education about obstruction signs, and periodic imaging, with removal if signs appear or growth would close off minimally invasive options",
+        "C": "Shock-wave lithotripsy as first-line in every dog",
+        "D": "Dissolution with tiopronin, regardless of mineral type",
+        "E": "Urethrostomy as the first procedure"
+      },
+      "answer": "B",
+      "explanation": "Rec 1.3: nonclinical stones unlikely to obstruct do not require removal. This is the counterpart of the smooth, lumen-sized stone that should be dealt with as a planned procedure (Rec 1.4). E is discouraged as first-line."
+    },
+    {
+      "id": "W08-Q23",
+      "week": "W08",
+      "stem": "A stable CKD cat has a small, non-obstructive nephrolith that is not associated with recurrent infection, pain, or progressive parenchymal compression. The ACVIM 2016 recommendation is:",
+      "options": {
+        "A": "Treat only problematic nephroliths — this one can be monitored; cited work found nephroliths in cats with CKD did not significantly affect CKD progression",
+        "B": "Attempt dissolution first, because most feline nephroliths are struvite",
+        "C": "Immediate nephrotomy",
+        "D": "24–72 h of medical expulsion therapy, then surgery if the stone is still there",
+        "E": "Start allopurinol at 5–7 mg/kg q12–24h"
+      },
+      "answer": "A",
+      "explanation": "Rec 2.1: only problematic nephroliths need treatment. B is backwards — >90% of feline upper-tract stones are calcium oxalate (dissolution is reserved for suspected struvite, and not for obstructed feline ureters). D and C overtreat a non-problematic stone."
+    },
+    {
+      "id": "W08-Q24",
+      "week": "W08",
+      "stem": "A cat has hydronephrosis and hydroureter ending at a ureterolith. The renal pelvis measures 4 mm. Creatinine is 4.2 mg/dL (≈371 µmol/L) and is rising. The most accurate ACVIM 2016 statement is:",
+      "options": {
+        "A": "A pelvis \\<5–7 mm excludes obstruction, so discharge and recheck in a month",
+        "B": "Hydronephrosis and hydroureter proximal to a lesion are sufficient to diagnose obstruction regardless of pelvic diameter; do not attempt dissolution (most feline ureteroliths are calcium oxalate); decompress (SUB or stent) as first-line when a trained operator is available",
+        "C": "Medical expulsion succeeds in most cats and should be continued for 2 weeks even if the cat is oliguric",
+        "D": "Antegrade contrast pyelography is mandatory before any diagnosis of obstruction",
+        "E": "Differential GFR should be used to withhold decompression if one kidney is “smaller”"
+      },
+      "answer": "B",
+      "explanation": "Recs 2.5–2.8. A “small” pelvis does not rule obstruction out (A). Medical expulsion is rarely effective (8–13% in the cited feline work) and must not continue in an oliguric, hyperkalaemic, or progressively azotaemic patient (C). Differential GFR should not be used to withhold decompression (E)."
+    },
+    {
+      "id": "W08-Q25",
+      "week": "W08",
+      "stem": "A dog has had calcium oxalate urocystoliths retrieved and analysed. Which discharge prevention plan matches ACVIM 2016?",
+      "options": {
+        "A": "High-moisture foods, strive for USG ≤1.020, avoid urine acidification, and investigate hypercalcaemia; do not use a high-sodium dry food (>375 mg/100 kcal) as the preferred long-term substitute for a wet diet",
+        "B": "Switch to an acidifying, low-magnesium struvite-prevention diet as first-line CaOx prevention",
+        "C": "Start allopurinol 15 mg/kg PO q12h without a dietary change",
+        "D": "Start tiopronin 15 mg/kg PO q12h, which is a CaOx prevention drug",
+        "E": "No moisture advice is needed once the stone has been removed"
+      },
+      "answer": "A",
+      "explanation": "Recs 3.3–3.3a: moisture (USG ≤1.020 in dogs, \\<1.030 in cats), avoid acidification, investigate intrinsic calcium disorders, and do not substitute a high-sodium dry food for a high-moisture diet (any natriuresis-driven water effect appears short-lived). B is sterile-struvite prevention and can promote CaOx. C is a urate-dissolution dose used without purine restriction (xanthine risk) and is the wrong stone. D is a cystine thiol drug."
+    },
+    {
+      "id": "W08-Q26",
+      "week": "W08",
+      "stem": "A 4-year-old indoor cat has a second episode of periuria, pollakiuria and haematuria. He is bright and afebrile, imaging shows no uroliths, and a cystocentesis culture is negative. The most appropriate iCatCare 2025 plan is:",
+      "options": {
+        "A": "Two weeks of a fluoroquinolone, because recurrence implies a complicated UTI",
+        "B": "FIC — a diagnosis of exclusion. MEMO plus analgesia; antibiotics are not treatment for sterile FIC; signs often settle in 2–7 days, but recurrence is common",
+        "C": "Call the diagnosis “FLUTD” and treat empirically with cefovecin",
+        "D": "Prednisolone plus a glycosaminoglycan, which the guideline found clearly beneficial",
+        "E": "An indwelling urethral catheter for 24–36 h, even though the cat is not obstructed"
+      },
+      "answer": "B",
+      "explanation": "FIC is the most common cause of feline LUTS. MEMO is the standard of practice. The guideline reports no significant benefit from prednisolone, pentosan or GAGs (D). “FLUTD” is deliberately avoided as a diagnosis (C)."
+    },
+    {
+      "id": "W08-Q27",
+      "week": "W08",
+      "stem": "A blocked 5 kg cat has HR 120 bpm and a rectal temperature of 35.0 °C. Which first-hour statement best matches iCatCare 2025?",
+      "options": {
+        "A": "Place the catheter first, then consider fluids if the creatinine is still high",
+        "B": "Start IV fluids before the catheter (0.9% NaCl or a balanced isotonic with 4–5 mmol/L potassium); this HR and temperature combination is strongly correlated with K >8 mmol/L (8 mEq/L); use a tailored bolus (example 10 mL/kg over 10 minutes) rather than an outdated high “shock rate”; calcium gluconate is first-line cardioprotection — quote Figure 18 (0.5 mL/kg IV over 10–20 min) and Table 2 (5 mg/kg elemental calcium, approx. 0.5–1.5 mL/kg) separately",
+        "C": "Give an NSAID immediately, because analgesia always starts with meloxicam in UO",
+        "D": "Collapse the insulin and calcium doses from Figure 18 and Table 2 into one memorised number",
+        "E": "Mandatory decompressive cystocentesis before any other step"
+      },
+      "answer": "B",
+      "explanation": "Fluids first; the HR \\<140 bpm plus temperature \\<35.5 °C cue is in the guideline; NSAIDs are generally not recommended in the initial UO period (C); cystocentesis is a Box 9 balance, not a mandate (E); do not invent a single hyperK dose (D). The body-text example bolus is 10 mL/kg over 10 minutes; Figure 18 also shows 10–15 mL/kg — quote both."
+    },
+    {
+      "id": "W08-Q28",
+      "week": "W08",
+      "stem": "An 8-month-old female dog has been incontinent since birth. PVRV is 0.4 mL/kg, measured 8 minutes after voiding. The first priority is:",
+      "options": {
+        "A": "Start phenylpropanolamine 2 mg/kg PO q8–12h and review in 3 days",
+        "B": "Investigate ectopic ureter first (cystoscopy preferred); a PVRV of 0.4 mL/kg sits in the normal storage band (0.2–1.0 mL/kg) and does not make this FOO",
+        "C": "Diagnose FOO, because any incontinence in a young dog is a voiding disorder",
+        "D": "Start testosterone cypionate as first-line in females",
+        "E": "Skip culture, because congenital incontinence is never accompanied by UTI"
+      },
+      "answer": "B",
+      "explanation": "Congenital incontinence → investigate EU before the acquired USMI pathway. PVRV 0.2–1.0 mL/kg is the normal storage band (measure within 10 min). A starts PPA too soon; the PPA assessment window, when used for USMI, is a minimum of 28 days in any case. Culture is still recommended (E)."
+    },
+    {
+      "id": "W08-Q29",
+      "week": "W08",
+      "stem": "An 8-year-old spayed female has recumbent leakage, PVRV 0.5 mL/kg, a negative culture, and a confirmed SBP of 170 mmHg. The ACVIM 2024-aligned plan is:",
+      "options": {
+        "A": "PPA is mandatory first-line despite the hypertension, with no need to measure BP again",
+        "B": "The picture fits USMI; estrogen may be preferred first-line when hypertension is documented; if PPA is still used, measure BP more often; PPA (Table 2: 2 mg/kg PO q8–12h) is assessed for a minimum of 28 days when it is chosen",
+        "C": "Start an alpha-antagonist for FOO",
+        "D": "Urethral bulking as the first step, before any medical trial",
+        "E": "DES 5 mg/kg PO q8h, which is the Table 2 dose"
+      },
+      "answer": "B",
+      "explanation": "USMI with a normal residual; hypertension is a stated reason to prefer an estrogen, or to monitor BP more often if an alpha-agonist is still used. Always measure BP before and during PPA (A is wrong). C treats the wrong fork. E invents a DES dose (Table 2 is 0.1–1 mg/dog PO q24h for 3–5 days, then weekly)."
+    },
+    {
+      "id": "W08-Q30",
+      "week": "W08",
+      "stem": "An intact male dog has pollakiuria and a positive cystocentesis culture. A second, otherwise well, neutered dog has a first simple cystitis episode. Which pairing matches ISCAID 2019 (and the duration documents you must not mix up)?",
+      "options": {
+        "A": "Treat both with amoxicillin 11–15 mg/kg PO q8–12h for 3–5 days and stop",
+        "B": "Investigate the intact dog as prostatitis (prostate-penetrating drug — enrofloxacin at the higher end of 5–20 mg/kg q24h in dogs, or TMS 15–30 mg/kg PO q12h of total product; typically 4 weeks acute / 4–6 weeks chronic; not ciprofloxacin; avoid penicillins in chronic disease). Treat the neutered dog as sporadic cystitis (amoxicillin or TMS, 3–5 days; not a first-line fluoroquinolone). Keep ISCAID’s 3–5 day sporadic duration separate from the incontinence panel’s 5-day course and from iCatCare’s 3–5 / 7–14 day feline wording",
+        "C": "Use ciprofloxacin rather than enrofloxacin for prostatitis, because bioavailability is more predictable in dogs",
+        "D": "Castration alone shortens the recommended prostatitis course to 3–5 days",
+        "E": "A 3rd-generation cephalosporin is first-line for both dogs"
+      },
+      "answer": "B",
+      "explanation": "The intact-male rule is explicit in ISCAID. C reverses the enrofloxacin-over-ciprofloxacin advice. D: castration is recommended if not breeding, but it does not by itself change drug choice or the recommended duration. A under-treats prostatitis; E is not first-line sporadic therapy."
+    }
+  ],
+  "W09": [
+    {
+      "id": "W09-Q1",
+      "week": "W09",
+      "stem": "A 10-year-old dog has a 10-day history of PU/PD, polyphagia and weight loss. Fasted clinic BG is 256 mg/dL (14.2 mmol/L) and there is 3+ glucosuria. No other cause for the signs is apparent. According to AAHA 2026 (dogs) / ALIVE, the most appropriate interpretation is:",
+      "options": {
+        "A": "Do not diagnose DM until fructosamine is back, because stress hyperglycaemia is usually marked in dogs",
+        "B": "This meets the diagnostic criteria for DM; start insulin on the day of diagnosis",
+        "C": "Trial a diabetic diet alone for 4 weeks, because some dogs remiss with diet",
+        "D": "Start bexagliflozin 15 mg PO once daily, because oral SGLT2 inhibitors are first-line in dogs",
+        "E": "Diagnose DM only if BG is ≥270 mg/dL (15 mmol/L), the feline ALIVE cut-off"
+      },
+      "answer": "B",
+      "explanation": "AAHA 2026 dogs: glucosuria plus concurrent hyperglycaemia establishes the diagnosis. ALIVE wording quoted there: BG ≥200 mg/dL (11.1 mmol/L) with glucosuria and classic signs (or a hyperglycaemic crisis). All diabetic dogs are insulin-deficient and should start insulin the day of diagnosis. Stress hyperglycaemia in dogs is described as mild and short (about 4–6 hr). SGLT2 inhibitors are not a dog pathway in that guideline. Do not import the feline ALIVE ≥15 mmol/L (≥270 mg/dL) rule."
+    },
+    {
+      "id": "W09-Q2",
+      "week": "W09",
+      "stem": "A stressed cat has a single clinic BG of 310 mg/dL (17.2 mmol/L) and 2+ glucosuria on a cystocentesis sample collected in hospital. The owner has not noticed PU/PD. The most ALIVE/iCatCare-aligned next step is:",
+      "options": {
+        "A": "Diagnose DM immediately, because BG is >270 mg/dL (15 mmol/L)",
+        "B": "Start insulin 1–2 U SC tonight to prevent DKA",
+        "C": "Seek evidence of sustained hyperglycaemia (fructosamine/HbA1c, or home BG/glucosuria at least 2 days after the stressful visit) before diagnosing",
+        "D": "Start velagliflozin today, because a high clinic BG is enough to licence the drug",
+        "E": "Ignore the result, because feline stress hyperglycaemia never exceeds 250 mg/dL (13.9 mmol/L)"
+      },
+      "answer": "C",
+      "explanation": "iCatCare 2025: stress hyperglycaemia in cats can be of any magnitude. ALIVE Box 6 requires supporting glycated protein or repeat home naturally voided glucosuria ≥2 days after stress, not a lone hospital sample. AAHA 2026 cats likewise requires evidence of sustained hyperglycaemia. Do not start insulin or an SGLT2 inhibitor on this result alone."
+    },
+    {
+      "id": "W09-Q3",
+      "week": "W09",
+      "stem": "Which statement about renal glucose thresholds is most consistent with the 2026 AAHA guidelines?",
+      "options": {
+        "A": "Dogs and cats share a threshold of 200 mg/dL (11.1 mmol/L)",
+        "B": "The average canine threshold is about 160–200 mg/dL (8.9–11.1 mmol/L); AAHA 2026 cats cites a higher feline threshold of about 250–300 mg/dL (13.9–16.7 mmol/L) in the preclinical period",
+        "C": "Cats spill glucose at 126 mg/dL (7 mmol/L)",
+        "D": "Thresholds are irrelevant because glucosuria only occurs in DKA",
+        "E": "The feline threshold is lower than the canine threshold, which is why cats are harder to diagnose"
+      },
+      "answer": "B",
+      "explanation": "Directly from AAHA 2026 dogs (average canine threshold 160–200 mg/dL) and AAHA 2026 cats (preclinical BG may stay below the threshold for glucosuria, given as \\~250–300 mg/dL). 126 mg/dL (7 mmol/L) is an ALIVE diagnostic branch point in cats, not the renal threshold."
+    },
+    {
+      "id": "W09-Q4",
+      "week": "W09",
+      "stem": "A bitch is diagnosed with DM about 6 weeks after oestrus. She is otherwise well, ketonuric but not acidotic, and the uterus is ultrasonographically normal. The most appropriate additional plan, beyond starting insulin, is:",
+      "options": {
+        "A": "Wait for the next season; diestrus IR always self-resolves without surgery",
+        "B": "Start trilostane, because this is occult hypercortisolism until proven otherwise",
+        "C": "Prompt ovariectomy (or OHE), then monitor closely for falling insulin requirement and hypoglycaemia, because remission can follow",
+        "D": "Withhold insulin and use only a high-fibre diet until after whelping is excluded",
+        "E": "Add an SGLT2 inhibitor; these are licensed for diestrus diabetes in dogs"
+      },
+      "answer": "C",
+      "explanation": "AAHA 2026 dogs: every cycle induces a luteal phase with mammary GH and profound IR (diestrus / gestational diabetes). All affected dogs should be treated with insulin; prompt ovariectomy can allow remission, often within weeks, so hypoglycaemia must be watched for. Screen for pyometra if unwell or ketonuric (this bitch’s uterus is normal). SGLT2 inhibitors are not a canine option in that guideline."
+    },
+    {
+      "id": "W09-Q5",
+      "week": "W09",
+      "stem": "iCatCare 2025’s highlighted statement on hypersomatotropism (HST) in diabetic cats is best summarised as:",
+      "options": {
+        "A": "HST is rare (\\<1%) and only worth testing if the cat has a broad face",
+        "B": "HST is thought to occur in about 1 in 3 to 1 in 5 diabetic cats and is the leading cause of clinically relevant insulin-resistant feline DM; most cats lack a classic phenotype",
+        "C": "HST accounts for 75–80% of feline DM",
+        "D": "IGF-1 is most accurate on the day of diagnosis, before any treatment",
+        "E": "Cats with HST usually remiss once a diabetic diet is started"
+      },
+      "answer": "B",
+      "explanation": "Quoted from iCatCare 2025 (the same guideline also gives \\~20–25% of feline DM as secondary to HST, and 75–80% as type 2–like). About 75% of HST cats have no phenotypic change in the section that states this. IGF-1 is more reliable after 6–8 weeks of treatment. AAHA 2026 cats: remission is not expected without definitive treatment of HST. iCatCare 2025 notes that some HST cats may enter temporary remission early in the disease process."
+    },
+    {
+      "id": "W09-Q6",
+      "week": "W09",
+      "stem": "A diabetic cat has been on insulin for 7 weeks. Serum IGF-1 is 820 ng/mL. The best interpretation is:",
+      "options": {
+        "A": "HST is excluded, because the cut-off is 700 ng/mL",
+        "B": "HST is confirmed, because any IGF-1 >400 ng/mL is diagnostic",
+        "C": "This is in the 700–1000 ng/mL grey zone; reassess (e.g. in about 2 months) rather than over-calling or dismissing HST",
+        "D": "The sample is uninterpretable because IGF-1 can only be measured before insulin is started",
+        "E": "Start cabergoline immediately, without further discussion of imaging or definitive options"
+      },
+      "answer": "C",
+      "explanation": "iCatCare 2025: 1000 ng/mL had 95% PPV and 900 ng/mL 94%; 700–1000 ng/mL is a grey zone that should prompt reassessment (e.g. \\~2 months later). Measurement after 6–8 weeks of treatment is the more reliable window — this sample is appropriately timed, just not decisive."
+    },
+    {
+      "id": "W09-Q7",
+      "week": "W09",
+      "stem": "Which cat is the most appropriate licensed candidate for a US-labelled SGLT2 inhibitor (bexagliflozin or velagliflozin), assuming Hong Kong registration is also acceptable?",
+      "options": {
+        "A": "Newly diagnosed, bright, eating, euhydrated, no ketonuria, BHB 1.1 mmol/L (11.5 mg/dL), never insulin-treated",
+        "B": "Newly diagnosed but vomiting, dehydrated and lethargic",
+        "C": "A cat on PZI for 4 months whose owner now wants “the oral drug instead”",
+        "D": "A cat with ketonuria, even if it is still eating",
+        "E": "A cat with blood BHB 4.2 mmol/L, because “the task force sometimes starts anyway, so the label does not matter”"
+      },
+      "answer": "A",
+      "explanation": "US labels (and AAHA 2026 cats): newly diagnosed, otherwise healthy, not previously insulin-treated, eating and hydrated, no ketonuria. B, C and D are label/guideline contraindications or poor-selection features. E is an off-label exception some task-force members describe, not the licensed default, and BHB 4.2 mmol/L is above the bexagliflozin “do not start if >3.6 mmol/L” insert statement quoted by AAHA."
+    },
+    {
+      "id": "W09-Q8",
+      "week": "W09",
+      "stem": "The licensed US starting dose of velagliflozin (Senvelgo oral solution) in cats is:",
+      "options": {
+        "A": "15 mg per cat PO once daily, with or without food, as for bexagliflozin",
+        "B": "1 mg/kg (0.45 mg/lb) PO once daily, into the mouth or with a small amount of wet food, not mixed into food, regardless of blood glucose",
+        "C": "1 mg/kg SC every 12 hours",
+        "D": "0.25–0.5 U/kg SC every 12 hours",
+        "E": "15 mg/kg PO once daily"
+      },
+      "answer": "B",
+      "explanation": "Senvelgo PI: 1 mg/kg (0.45 mg/lb) PO once daily, regardless of BG; mouth or small amount of wet food; do not mix into food; round down to the nearest pound on the supplied syringe. Bexagliflozin is a 15 mg tablet once daily in cats ≥3.0 kg — do not interchange the two dosing schemes. C and D are insulin doses."
+    },
+    {
+      "id": "W09-Q9",
+      "week": "W09",
+      "stem": "The licensed US starting dose of bexagliflozin (Bexacat) in cats is:",
+      "options": {
+        "A": "1 mg/kg PO once daily",
+        "B": "One 15 mg tablet PO once daily in cats weighing ≥3.0 kg (6.6 lb), at about the same time each day, with or without food, regardless of blood glucose",
+        "C": "15 mg/kg PO every 12 hours with a meal",
+        "D": "One 15 mg tablet only if the clinic BG is \\<250 mg/dL (13.9 mmol/L)",
+        "E": "0.5 U/kg PO once daily"
+      },
+      "answer": "B",
+      "explanation": "DailyMed / Bexacat label. The drug is given regardless of blood glucose. Weight floor is 3.0 kg (6.6 lb). Do not use the velagliflozin mg/kg scheme on the tablet, and do not wait for a particular clinic BG before the first dose in a properly selected cat."
+    },
+    {
+      "id": "W09-Q10",
+      "week": "W09",
+      "stem": "A well cat starts bexagliflozin. On day 3, blood BHB is 2.8 mmol/L (29 mg/dL). The cat is still eating and bright. Using AAHA 2026 cats Table 6.1 as written, the most appropriate action is:",
+      "options": {
+        "A": "Continue without change; BHB is irrelevant on SGLT2 inhibitors",
+        "B": "Switch to insulin (table threshold: BHB >2.4 mmol/L \\[25 mg/dL\\])",
+        "C": "Double the bexagliflozin dose",
+        "D": "Add glargine 1 U SC and continue the SGLT2 inhibitor",
+        "E": "Diagnose remission and stop all therapy"
+      },
+      "answer": "B",
+      "explanation": "Table 6.1, days 2–3: blood BHB >2.4 mmol/L (25 mg/dL) → switch to insulin. The task force text discusses some off-label flexibility in selected well cats, but the table’s written action is to switch, and combining with insulin is not a primary-care default. Always also follow the product label and the cat’s clinical status."
+    },
+    {
+      "id": "W09-Q11",
+      "week": "W09",
+      "stem": "Compared with each other, the US labels’ “poor control, consider stopping” checkpoints for SGLT2 inhibitors are best described as:",
+      "options": {
+        "A": "Identical: both use 8 weeks and average BG ≥250 mg/dL (13.9 mmol/L)",
+        "B": "Senvelgo: assess at 1 and 4 weeks, and consider stopping at 4 weeks if poor control (including average curve BG >300 mg/dL \\[16.7 mmol/L\\] or fructosamine >450 µmol/L); Bexacat: assess at 2, 4 and 8 weeks, and consider stopping at 8 weeks if poor control (including average 8-hour curve BG ≥250 mg/dL \\[13.9 mmol/L\\])",
+        "C": "Both leave all timing to the clinician; labels have no review windows",
+        "D": "Bexacat is reviewed at 4 weeks using the Senvelgo numbers",
+        "E": "Either drug is automatically stopped if a single BG is >200 mg/dL (11.1 mmol/L)"
+      },
+      "answer": "B",
+      "explanation": "These review windows and cut-offs are taken from the respective US package inserts. They are not the same. Do not blend them, and do not confuse them with AAHA Table 6.1 (which uses yet another set of early BHB rules)."
+    },
+    {
+      "id": "W09-Q12",
+      "week": "W09",
+      "stem": "A cat on velagliflozin becomes anorexic and dehydrated. Clinic BG is 140 mg/dL (7.8 mmol/L). The most important next step is:",
+      "options": {
+        "A": "Reassure the owner, because euglycaemia means the drug is working and DKA is impossible",
+        "B": "Stop the SGLT2 inhibitor immediately and assess for ketoacidosis (prefer blood BHB) regardless of the glucose, remembering eDKA",
+        "C": "Increase the velagliflozin dose",
+        "D": "Give 50% dextrose only, without considering insulin, because the BG is already “low-normal”",
+        "E": "Diagnose remission, because BG is \\<150 mg/dL (8.3 mmol/L)"
+      },
+      "answer": "B",
+      "explanation": "Labels and AAHA 2026 cats: sudden hyporexia, lethargy, dehydration or weight loss → stop the SGLT2 inhibitor and assess for DKA/eDKA regardless of BG. eDKA is ketoacidosis with a relatively normal glucose (iCatCare 2025: \\<14 mmol/L, \\<250 mg/dL). These cats still need insulin (with dextrose support) if eDKA is confirmed. Remission is not diagnosed during an acute illness on the drug."
+    },
+    {
+      "id": "W09-Q13",
+      "week": "W09",
+      "stem": "A 16 kg (ideal weight) newly diagnosed diabetic dog will start porcine lente (Vetsulin). The AAHA 2026 starting dose range, route and frequency are:",
+      "options": {
+        "A": "0.25–0.5 U/kg SC every 12 hr, calculated on ideal body weight and rounded down to the nearest whole unit (4–8 U SC q12h)",
+        "B": "1–2 U per dog SC once daily",
+        "C": "2 U/kg SC every 24 hr",
+        "D": "0.5 U/kg IV every 6 hr, regardless of meals",
+        "E": "0.25–0.5 U/kg PO every 12 hr"
+      },
+      "answer": "A",
+      "explanation": "AAHA 2026 dogs: Vetsulin or NPH 0.25–0.5 U/kg every 12 hr, ideal body weight, round down to the nearest whole U. 16 × 0.25 = 4 U; 16 × 0.5 = 8 U. Give after a full meal (bolus insulin). Not oral, not IV for routine starting therapy."
+    },
+    {
+      "id": "W09-Q14",
+      "week": "W09",
+      "stem": "A diabetic dog on twice-daily NPH eats less than 50% of its morning meal. AAHA 2026 dogs recommends:",
+      "options": {
+        "A": "Give the full insulin dose and force-feed the remainder",
+        "B": "Skip insulin entirely for 24 hours",
+        "C": "Give one-half of the usual insulin dose and do not offer more food until the next scheduled meal",
+        "D": "Switch immediately to degludec at twice the NPH dose",
+        "E": "Give a regular-insulin CRI at home"
+      },
+      "answer": "C",
+      "explanation": "Section 4: always give a bolus insulin after a full meal; if \\<50% is eaten, give half the usual dose and no extra food until the next scheduled meal. A 2-hour window either side of the usual time is otherwise acceptable."
+    },
+    {
+      "id": "W09-Q15",
+      "week": "W09",
+      "stem": "Which statement about basal insulin in dogs is most consistent with AAHA 2026?",
+      "options": {
+        "A": "Degludec and glargine U-300 must always be given with meals, like NPH",
+        "B": "Both may be considered first-choice options; Table 4.1 starting dose is 0.5 U/kg SC every 24 hr (US extra-label), they need not be timed with feeding, some dogs need q12h, and a CGM is recommended when starting",
+        "C": "Glargine U-300 is simply three times the unit-dose of glargine U-100",
+        "D": "Basal insulin is veterinary-licensed first-line therapy in all regions, so no extra-label discussion is needed",
+        "E": "Once-daily basal insulin should never be used if the dog has inconsistent appetite"
+      },
+      "answer": "B",
+      "explanation": "Section 4 and Table 4.1. They are not veterinary FDA-approved in that table (extra-label in the US; check local registration). They are useful when appetite is unpredictable, because they need not be paired with meals and are less likely to cause hypoglycaemia if a meal is missed. U-300 is a different, less potent formulation than U-100, not “3× U-100.”"
+    },
+    {
+      "id": "W09-Q16",
+      "week": "W09",
+      "stem": "The usual AAHA 2026 cats starting insulin plan for glargine U-100 or PZI is:",
+      "options": {
+        "A": "0.25–0.5 U/kg SC every 12 hr, as in dogs",
+        "B": "1 unit per cat SC every 12 hr (table range 1–2 U/cat q12h)",
+        "C": "2 U/kg SC once daily",
+        "D": "NPH 0.5 U/kg SC every 8 hr, because NPH is first-choice in cats",
+        "E": "1–2 U per cat IV every 12 hr at home"
+      },
+      "answer": "B",
+      "explanation": "Takeaway: typically 1 U/cat every 12 hr; Table 7.1 lists 1–2 U/cat q12h for glargine U-100 and PZI (and lente). Do not import the canine U/kg starting range. NPH is not an acceptable choice in cats (duration \\<8 hr). Home IV insulin is inappropriate."
+    },
+    {
+      "id": "W09-Q17",
+      "week": "W09",
+      "stem": "After the 2026 AAHA cats corrigendum, the listed nadir and duration for insulin glargine U-100 in cats are:",
+      "options": {
+        "A": "Nadir 2–8 hr and duration 8–14 hr (those are lente figures)",
+        "B": "Nadir 5–6 hr and duration 11–12 hr",
+        "C": "Peakless, duration 14.5 ± 2.3 hr (those are glargine U-300 figures)",
+        "D": "Nadir 0.5–8.5 hr and duration 4–10 hr (canine NPH figures)",
+        "E": "The corrigendum left the older-edition numbers unchanged"
+      },
+      "answer": "B",
+      "explanation": "The published corrigendum and the corrected Table 7.1: nadir 5–6 hr, duration 11–12 hr. Older-edition numbers had been carried over in error. Know this trap."
+    },
+    {
+      "id": "W09-Q18",
+      "week": "W09",
+      "stem": "Why is NPH not considered an acceptable first-choice insulin in cats in AAHA 2026?",
+      "options": {
+        "A": "It is too long-acting and always causes hypoglycaemia",
+        "B": "It has a very short duration of effect in cats (\\<8 hr)",
+        "C": "It is U-40 only, and U-40 syringes are unavailable",
+        "D": "It is licensed only for SGLT2-treated cats",
+        "E": "It cannot be given subcutaneously"
+      },
+      "answer": "B",
+      "explanation": "Directly from AAHA 2026 cats Section 7. Lente is licensed in cats but is also not routinely first-choice because of a shorter duration than glargine U-100 or PZI."
+    },
+    {
+      "id": "W09-Q19",
+      "week": "W09",
+      "stem": "A clinic draws up 3 U of U-40 PZI in a U-100 syringe. The actual amount of insulin delivered is closest to:",
+      "options": {
+        "A": "3 U, because “a unit is a unit”",
+        "B": "A substantial underdose (U-100 syringe markings deliver 0.4× the intended U-40 dose)",
+        "C": "A 2.5-fold overdose",
+        "D": "No insulin, because the needle will clog",
+        "E": "7.5 U"
+      },
+      "answer": "B",
+      "explanation": "U-40 insulin has 40 U/mL; a U-100 syringe is calibrated so that the “1 U” mark is 0.01 mL (100 U/mL). 0.01 mL of U-40 insulin is 0.4 U. “3 U” on a U-100 syringe is 0.03 mL = 1.2 U of U-40 insulin. The reverse error (U-100 insulin in a U-40 syringe) overdoses. Match the syringe or pen to the bottle."
+    },
+    {
+      "id": "W09-Q20",
+      "week": "W09",
+      "stem": "Which statement about glargine U-300 in cats is most accurate (AAHA 2026 Table 7.1)?",
+      "options": {
+        "A": "It is interchangeable unit-for-unit with glargine U-100",
+        "B": "It is peakless, duration about 14.5 ± 2.3 hr; starting dose 0.5 U/kg SC q12–24h or 2 U/cat SC q24h; it is not a standard first choice and is extra-label in the US",
+        "C": "Starting dose is 1–2 U/cat q12h, same as U-100",
+        "D": "It is veterinary-licensed first-line therapy in cats",
+        "E": "It must always be given after a full meal or hypoglycaemia is inevitable"
+      },
+      "answer": "B",
+      "explanation": "Table 7.1 (corrected PDF). U-300 is more concentrated and less potent than U-100 — not a 3× conversion. Meal pairing is not required. Degludec in cats is listed at 1 U/cat q12h, which is a different row — do not mix the two basal products."
+    },
+    {
+      "id": "W09-Q21",
+      "week": "W09",
+      "stem": "In a dog receiving intermediate-acting insulin, AAHA 2026 says you should not:",
+      "options": {
+        "A": "Review clinical signs and body weight when judging control",
+        "B": "Increase the insulin dose within the first 24 hours just because the BG is still very high",
+        "C": "Perform a glucose curve every 5–14 days, or use a CGM, until a suitable dose is found",
+        "D": "Recheck a stable, well-controlled dog every 3–6 months",
+        "E": "Confirm unexpected CGM hypoglycaemia with a portable meter before changing the dose in an asymptomatic dog"
+      },
+      "answer": "B",
+      "explanation": "Figure 5.1 / Section 5: do not increase the dose in the first 24 hours, no matter how high the BG. Newly started intermediate insulin often needs 3–5 days before the response is consistent. The other options are guideline-consistent."
+    },
+    {
+      "id": "W09-Q22",
+      "week": "W09",
+      "stem": "AAHA 2026’s definition of good clinical control in a diabetic dog is:",
+      "options": {
+        "A": "Every BG reading \\<150 mg/dL (8.3 mmol/L), even if the dog is still PU/PD",
+        "B": "No PU, PD or polyphagia, and body weight stable or increasing; occasional brief BG >300 mg/dL (16.7 mmol/L) can occur in well-controlled dogs and does not by itself require extra work-up",
+        "C": "Fructosamine must be below the reference interval",
+        "D": "A 24-hour hospital curve with no value >180 mg/dL (10.0 mmol/L)",
+        "E": "Absence of glucosuria at all times"
+      },
+      "answer": "B",
+      "explanation": "The primary goal is control of clinical signs; tight glycaemic control is rarely possible with twice-daily intermediate insulin. Interpret all monitoring in the light of signs and weight."
+    },
+    {
+      "id": "W09-Q23",
+      "week": "W09",
+      "stem": "Which monitoring statement is an AAHA 2026 cats takeaway?",
+      "options": {
+        "A": "In-hospital blood glucose curves are the gold standard and should be done in every cat",
+        "B": "In-hospital blood glucose curves are not recommended for cats",
+        "C": "CGMs are contraindicated in cats",
+        "D": "Fructosamine is unaffected by hyperthyroidism",
+        "E": "Urine glucose dipsticks cannot be used at home"
+      },
+      "answer": "B",
+      "explanation": "Explicit takeaway. Prefer clinical signs, weight, and home/CGM data when a glucose profile is needed. Fructosamine may be lower in hyperthyroidism, PLE or protein-losing nephropathy."
+    },
+    {
+      "id": "W09-Q24",
+      "week": "W09",
+      "stem": "The AAHA 2026 cats “ideal diet for most diabetic cats” is closest to:",
+      "options": {
+        "A": "High protein (>40–45% ME, >10 g/100 kcal) and reduced carbohydrate (\\<12–15% ME, \\<3 g/100 kcal), with canned food preferred; the task force recommends \\~12% ME carbohydrate",
+        "B": "High carbohydrate (>50% ME) to prevent ketosis",
+        "C": "Protein restriction to \\<20% ME in every diabetic cat, regardless of kidney status",
+        "D": "Dry food only, because canned food is too variable",
+        "E": "A 24-hour fast each week to encourage remission"
+      },
+      "answer": "A",
+      "explanation": "Section 8. Canned (or mixed) is preferred. Meal feeding is helpful but not essential; grazing is acceptable. For obese cats (BCS >7/9), a moderate-carbohydrate (15–25% ME) weight-loss diet may be considered. Comorbidities (e.g. advanced proteinuric CKD) can override the “diabetic diet.” On an SGLT2 inhibitor, keep the usual diet for the first 2 weeks before transitioning."
+    },
+    {
+      "id": "W09-Q25",
+      "week": "W09",
+      "stem": "AAHA 2026 cats defines diabetic remission as:",
+      "options": {
+        "A": "One normal clinic BG after starting insulin",
+        "B": "Euglycaemia maintained for >4 weeks without exogenous insulin or oral hypoglycaemic agents",
+        "C": "Any fructosamine in the lower half of the reference interval",
+        "D": "Absence of glucosuria for 24 hours while still on an SGLT2 inhibitor",
+        "E": "IGF-1 \\<700 ng/mL"
+      },
+      "answer": "B",
+      "explanation": "Section 9. iCatCare 2025’s wording is slightly narrower (zero exogenous insulin for at least 4 weeks with no clinical signs) — know the documents are not word-identical. Remission is not a cure; relapse is common. An SGLT2 inhibitor itself causes glucosuria, so the drug must be withheld to test for remission (AAHA: reasonable after at least 90 days)."
+    },
+    {
+      "id": "W09-Q26",
+      "week": "W09",
+      "stem": "A cat on glargine has had no glucosuria for 3 days and the owner reports a quieter appetite. The greatest immediate risk is:",
+      "options": {
+        "A": "Somogyi rebound from inevitable hyperglycaemia",
+        "B": "Unrecognised remission (or over-insulinisation) leading to insulin-induced hypoglycaemia",
+        "C": "SGLT2-associated eDKA",
+        "D": "Diestrus-associated insulin resistance",
+        "E": "Spontaneous hyperthyroidism"
+      },
+      "answer": "B",
+      "explanation": "AAHA 2026 cats: unrecognised remission is a life-threatening hypoglycaemia risk. Zero glucosuria for >48 hr suggests excellent control or sustained hypoglycaemia — reduce/stop insulin and monitor; do not continue the last dose “just in case.” This cat is on insulin, not an SGLT2 inhibitor."
+    },
+    {
+      "id": "W09-Q27",
+      "week": "W09",
+      "stem": "A cat with historic DKA 3 months ago is now well controlled on insulin. The owner asks whether remission is still possible. The best evidence-based reply is:",
+      "options": {
+        "A": "Remission is impossible after DKA",
+        "B": "Remission can still occur; a 2024 study cited by AAHA 2026 reported similar remission rates in cats with historic DKA (9.8%) and in those with neuropathy (8.5%) at diagnosis — lower than the \\~30% average the task force quotes, but not zero",
+        "C": "Remission occurs in 100% of canned-diet cats, including after DKA",
+        "D": "Only SGLT2 inhibitors can induce remission after DKA",
+        "E": "Remission after DKA only happens in dogs"
+      },
+      "answer": "B",
+      "explanation": "AAHA 2026 cats Section 9. Historic DKA or neuropathy does not make remission impossible, and those published rates are lower than the overall US average the task force uses (\\~30%). Dogs rarely remiss except in special circumstances (e.g. diestrus diabetes after OVH)."
+    },
+    {
+      "id": "W09-Q28",
+      "week": "W09",
+      "stem": "A sick diabetic cat has a high anion-gap metabolic acidosis and blood BHB of 4.0 mmol/L. BG is 180 mg/dL (10.0 mmol/L) and the cat had been on velagliflozin. The most accurate label for this crisis, and a key treatment implication, is:",
+      "options": {
+        "A": "Simple hypoglycaemia; give a meal and restart velagliflozin tonight",
+        "B": "eDKA: still give insulin (after potassium is adequate), start dextrose so BG is >150 mg/dL (8.3 mmol/L) before/while insulin is used, and do not restart the SGLT2 inhibitor afterwards",
+        "C": "This cannot be ketoacidosis because BG is \\<250 mg/dL (13.9 mmol/L)",
+        "D": "Hyperosmolar syndrome, which never has ketones",
+        "E": "Pancreatitis only; insulin is contraindicated"
+      },
+      "answer": "B",
+      "explanation": "AAHA 2026 cats: insulin is required even in eDKA; treatments are nearly identical to DKA except that eDKA needs immediate dextrose until BG is >150 mg/dL so insulin can be started safely. Potassium generally >3.0–3.5 mEq/L (mmol/L) before insulin. Do not restart the SGLT2 inhibitor after eDKA."
+    },
+    {
+      "id": "W09-Q29",
+      "week": "W09",
+      "stem": "For a cat with DKA, AAHA 2026 cats lists a regular-insulin starting approach of:",
+      "options": {
+        "A": "1 U/kg SC once, then discharge",
+        "B": "0.1 U/kg IM, then every 1–2 hr with adjustments from serial BG",
+        "C": "2 U/kg IV bolus hourly, without glucose monitoring",
+        "D": "NPH 0.5 U/kg SC every 12 hr as the sole DKA insulin",
+        "E": "No insulin until the BG is \\<100 mg/dL (5.6 mmol/L)"
+      },
+      "answer": "B",
+      "explanation": "Section 12. An alternative glargine U-100 protocol is also listed (1 U IV, then 0.5–1 U IM every 2–3 hr until BG is 150–250 mg/dL \\[8.3–13.9 mmol/L\\], then 1–2 U SC q12h). Either way, add dextrose 2.5–5% to keep BG in that band once it falls, and do not withhold insulin just because you are correcting dehydration."
+    },
+    {
+      "id": "W09-Q30",
+      "week": "W09",
+      "stem": "Which pairing is an exam trap (the statement is false)?",
+      "options": {
+        "A": "Dogs: start insulin on the day of diagnosis; cats: a selected well, newly diagnosed, non-ketotic cat may be a candidate for an SGLT2 inhibitor",
+        "B": "Traditional oral agents (glipizide, metformin) are not recommended in cats (AAHA 2026 cats)",
+        "C": "Glargine U-300 is simply three times glargine U-100 and can be converted unit-for-unit in dogs or cats",
+        "D": "U-40 and U-100 products need matching syringes or pens",
+        "E": "In-hospital glucose curves are not recommended for cats in AAHA 2026"
+      },
+      "answer": "C",
+      "explanation": "is the false statement — that is the trap. U-300 is a different, less potent formulation with its own starting doses (dogs: 0.5 U/kg SC q24h in Table 4.1; cats: 0.5 U/kg q12–24h or 2 U/cat q24h). A, B, D and E are consistent with the 2026 AAHA documents."
+    }
+  ],
+  "W10": [
+    {
+      "id": "W10-Q1",
+      "week": "W10",
+      "stem": "According to the 2012 ACVIM consensus (Behrend et al. 2013), endocrine testing for spontaneous canine hyperadrenocorticism should be performed:",
+      "options": {
+        "A": "Whenever ALP is increased, even if the dog is asymptomatic, so that early disease is not missed",
+        "B": "Only when clinical signs consistent with HAC are present",
+        "C": "Only after an adrenal mass is found on ultrasound",
+        "D": "In every diabetic dog at the time of diabetes diagnosis",
+        "E": "Whenever a single basal cortisol is above the laboratory reference range"
+      },
+      "answer": "B",
+      "explanation": "ACVIM: the possibility of HAC is based on history and physical examination; endocrine tests should be performed only when clinical signs consistent with HAC are present. A single basal cortisol has no diagnostic value. Imaging alone cannot diagnose HAC, and an isolated ALP rise in a well dog is not an indication to test."
+    },
+    {
+      "id": "W10-Q2",
+      "week": "W10",
+      "stem": "The 2023 AAHA endocrinopathy guidelines describe high clinical suspicion for canine Cushing’s syndrome as:",
+      "options": {
+        "A": "Any single biochemical abnormality, because specificity of the LDDST is close to 100%",
+        "B": "An increased ALP plus a stress leukogram, even with no clinical signs, because biochemical changes are sufficient",
+        "C": "The presence of two or more clinical or biochemical abnormalities suggesting CS, with attempts to stabilise known comorbidities before testing when possible",
+        "D": "A positive UCCR collected in hospital during a stressful visit",
+        "E": "A pituitary mass on CT, which is diagnostic without hormone tests"
+      },
+      "answer": "C",
+      "explanation": "AAHA: test only when suspicion is high, described as two or more clinical or biochemical abnormalities suggesting CS, and stabilise comorbidities (e.g. uncontrolled diabetes) first when possible. All tests can false-positive with stress or nonadrenal illness. Imaging cannot replace hormone tests (ACVIM)."
+    },
+    {
+      "id": "W10-Q3",
+      "week": "W10",
+      "stem": "Which statement about naturally occurring canine Cushing’s syndrome is most consistent with the 2023 AAHA guidelines?",
+      "options": {
+        "A": "About 85% of cases are ACTH-independent adrenal tumours",
+        "B": "About 85% are ACTH-dependent, and the vast majority of those are pituitary-dependent hypercortisolism (PDH)",
+        "C": "PDH and ADH occur in roughly equal proportions",
+        "D": "Iatrogenic HAC is the most common form and is diagnosed with an LDDST",
+        "E": "Ectopic ACTH secretion accounts for most ACTH-dependent cases"
+      },
+      "answer": "B",
+      "explanation": "AAHA 2023: naturally occurring CS is ACTH-dependent in 85% (vast majority PDH) and ACTH-independent in 15% (most ADH). Iatrogenic disease is a separate pathway; the ACTHST, not the LDDST, is the gold standard for iatrogenic HAC (ACVIM)."
+    },
+    {
+      "id": "W10-Q4",
+      "week": "W10",
+      "stem": "The 2012 ACVIM panel considers which test the screening test of choice for spontaneous canine HAC, unless iatrogenic HAC is suspected?",
+      "options": {
+        "A": "A single basal cortisol",
+        "B": "The ACTH stimulation test",
+        "C": "The low-dose dexamethasone suppression test (LDDST)",
+        "D": "A hospital-collected UCCR",
+        "E": "Adrenal ultrasound alone"
+      },
+      "answer": "C",
+      "explanation": "ACVIM: LDDST is the screening test of choice unless iatrogenic HAC is suspected. A single basal cortisol has no diagnostic value. ACTHST is inferior for spontaneous HAC (especially adrenal tumours). UCCR is sensitive but poorly specific and should be collected at home. Imaging alone cannot diagnose HAC."
+    },
+    {
+      "id": "W10-Q5",
+      "week": "W10",
+      "stem": "For a canine LDDST, which technical point is correctly stated from the opened 2023 AAHA and/or 2012 ACVIM sources?",
+      "options": {
+        "A": "Use dexamethasone 0.1 mg/kg IV, the same dose used in cats",
+        "B": "If dexamethasone sodium phosphate is used, AAHA advises calculating the dose using a concentration of 3 mg/mL, not the 4 mg/mL listed on many bottles",
+        "C": "Only a baseline and an 8-hour sample are required; a 4-hour sample has no role",
+        "D": "The dog must be fasted for 24 hours before and during the test, as feeding is proven to invalidate results",
+        "E": "Compounded dexamethasone gel IM is the ACVIM-preferred route"
+      },
+      "answer": "B",
+      "explanation": "AAHA: 0.01 mg/kg IV, and if DSP is used calculate with 3 mg/mL not 4 mg/mL on the bottle. ACVIM: 0.01–0.015 mg/kg IV of the parent compound, not the salt; samples at 0, 4 and 8 hours; the 4-hour sample matters for differentiation and for the inverse pattern. The feline LDDST dose is 0.1 mg/kg — do not import it to the dog (or vice versa). ACVIM says avoid feeding during the test; it does not state a 24-hour pre-fast as a proven requirement."
+    },
+    {
+      "id": "W10-Q6",
+      "week": "W10",
+      "stem": "The 2023 AAHA page gives an 8-hour LDDST cortisol of >1.4 mcg/dL as an example consistent with canine CS. Which comment is most accurate?",
+      "options": {
+        "A": "This cut-off is universal and should be used even if the laboratory quotes a different value",
+        "B": "AAHA presents 1.4 mcg/dL (converted ≈ 38.6 nmol/L, using the Vetoryl label pair 1.45 µg/dL = 40 nmol/L) as an example only; laboratory-specific diagnostic cut-offs should be used. ACVIM does not recommend a specific numerical cut-off",
+        "C": "The only valid cut-off is 22 mcg/dL (converted ≈ 607 nmol/L)",
+        "D": "Any 8-hour cortisol above the assay detection limit confirms ADH",
+        "E": "If the 8-hour result is 1.2 mcg/dL (converted ≈ 33 nmol/L), HAC is definitely excluded forever"
+      },
+      "answer": "B",
+      "explanation": "AAHA explicitly says to refer to the laboratory’s cut-offs and that the printed values are examples only. ACVIM: the Panel does not recommend specific cut-offs; assays are not interchangeable. 22 mcg/dL is an AAHA example threshold for a 1-hour post-ACTH cortisol, not for the LDDST. An 8-hour value of 1.0–1.39 mcg/dL with high suspicion may prompt an ACTHST or a repeat LDDST in 2–3 months, not lifelong exclusion."
+    },
+    {
+      "id": "W10-Q7",
+      "week": "W10",
+      "stem": "A dog with clinical HAC has an LDDST that does not show partial suppression at 4 or 8 hours. The most accurate interpretation is:",
+      "options": {
+        "A": "This confirms an adrenal tumour; book adrenalectomy",
+        "B": "This confirms PDH, because only pituitary tumours fail to suppress",
+        "C": "Failure to suppress does not confirm ADH; a substantial minority of PDH dogs are dexamethasone-resistant. Differentiate with endogenous ACTH and/or abdominal ultrasound",
+        "D": "The LDDST is invalid and must be repeated with 0.1 mg/kg dexamethasone as a screening test",
+        "E": "HAC is excluded because a diagnostic LDDST always suppresses in PDH"
+      },
+      "answer": "C",
+      "explanation": "AAHA: up to 35% of PDH dogs do not fulfil partial-suppression criteria; failure to suppress does not confirm ADH. ACVIM: about 25% of PDH dogs fail to suppress; if no suppression, measure cACTH or perform abdominal ultrasound. Do not take a dog to adrenalectomy without imaging confirmation of an adrenal tumour. HDDST (0.1 mg/kg) is a differentiating, not screening, test and only helps a further \\~12% of PDH cases."
+    },
+    {
+      "id": "W10-Q8",
+      "week": "W10",
+      "stem": "Which statement about the ACTH stimulation test in canine HAC is most consistent with the opened ACVIM and AAHA sources?",
+      "options": {
+        "A": "It is the screening test of choice for spontaneous HAC because sensitivity for adrenal tumours exceeds 95%",
+        "B": "It is the gold standard for diagnosing iatrogenic HAC, but is a weaker screening test for spontaneous HAC — sensitivity for adrenal tumours is only about 57–63% (ACVIM), with AAHA citing false negatives in up to 41% of ADH",
+        "C": "A 1 µg/kg cosyntropin dose is reliable for diagnosing Cushing’s syndrome",
+        "D": "Compounded ACTH gel is preferred by the ACVIM panel",
+        "E": "A flat, low pre- and post-ACTH cortisol always means spontaneous ADH and never iatrogenic HAC"
+      },
+      "answer": "B",
+      "explanation": "ACVIM: ACTHST is the gold standard for iatrogenic HAC and is of less use for spontaneous HAC; AT sensitivity 57–63%, PDH 80–83%; synthetic ACTH 5 µg/kg, compounded ACTH discouraged. AAHA: false negatives in up to 41% of ADH; a 1 µg/kg dose is acceptable for monitoring trilostane/mitotane and for most dogs suspected of HA, but is not reliable for diagnosing Cushing’s. A flat low trace is consistent with iatrogenic CS (or sometimes ADH) — hunt for exogenous glucocorticoid first."
+    },
+    {
+      "id": "W10-Q9",
+      "week": "W10",
+      "stem": "The most appropriate use of a urine cortisol:creatinine ratio (UCCR) in a dog, based on 2023 AAHA and 2012 ACVIM, is:",
+      "options": {
+        "A": "To confirm HAC when collected from a stressed, polyuric hospitalised dog",
+        "B": "As a highly specific stand-alone confirmation of HAC, because false positives are rare",
+        "C": "To help exclude HAC when clinical suspicion is low (e.g. an asymptomatic ALP elevation), using a home-collected sample; a low value almost always rules the disease out",
+        "D": "To distinguish PDH from ADH as the first and only test",
+        "E": "To replace the ACTHST in the diagnosis of iatrogenic HAC"
+      },
+      "answer": "C",
+      "explanation": "UCCR is highly sensitive but poorly specific. AAHA: most appropriately used to exclude HAC when suspicion is low; collect in a non-stressed home environment; a low value almost always rules the disease out. ACVIM: collect at home at least 2 days after a clinic visit. Hospital/stress samples generate false positives. It is not a differentiating test of first choice and is not the test for iatrogenic HAC."
+    },
+    {
+      "id": "W10-Q10",
+      "week": "W10",
+      "stem": "Regarding “occult” (sometimes called atypical) canine HAC and adrenal sex-hormone panels, the 2012 ACVIM consensus states that:",
+      "options": {
+        "A": "Sex-hormone panels are highly specific and should be run whenever ALP is increased",
+        "B": "The Panel does not believe that sex hormones cause occult HAC, and the specificity of adrenal sex-hormone panel testing is low",
+        "C": "A diagnosis of standard HAC can be based on a single high basal sex-hormone concentration",
+        "D": "Occult HAC is the preferred first diagnosis in every pot-bellied older dog with a normal LDDST, UCCR and ACTHST, and treatment with trilostane should start without further thought",
+        "E": "Finding an adrenal mass proves HAC even if clinical signs are absent and sex-hormone testing is used to confirm it"
+      },
+      "answer": "B",
+      "explanation": "ACVIM: the Panel does not believe sex hormones cause occult HAC; panel specificity is low; if the clinical picture does not fit testing for classic HAC, it does not fit testing for occult HAC. Finding an AT does not mean HAC is present."
+    },
+    {
+      "id": "W10-Q11",
+      "week": "W10",
+      "stem": "Preferred therapy for confirmed adrenal-dependent hypercortisolism (ADH) in a surgical candidate, according to 2023 AAHA, is:",
+      "options": {
+        "A": "Lifelong mitotane as first-line, because adrenalectomy is contraindicated",
+        "B": "Adrenalectomy",
+        "C": "Radiation of the pituitary, because most ADH is actually PDH",
+        "D": "A sex-hormone panel, then observation only",
+        "E": "Starting trilostane at 6.7 mg/kg twice daily in every case, without discussing surgery"
+      },
+      "answer": "B",
+      "explanation": "AAHA: adrenalectomy is the preferred therapy for ADH. Clients may decline because of cost, complications or comorbidities, in which case medical management (trilostane is FDA-approved for ADH as well as PDH) may be used. ACVIM: no dog should undergo adrenalectomy without imaging confirmation of an adrenal tumour (and contralateral atrophy)."
+    },
+    {
+      "id": "W10-Q12",
+      "week": "W10",
+      "stem": "The FDA-approved US label starting dose of Vetoryl (trilostane) for dogs with HAC is:",
+      "options": {
+        "A": "0.1 mg/kg PO once daily on an empty stomach",
+        "B": "1–3 mg/lb (2.2–6.7 mg/kg) PO once a day, starting at the lowest possible dose based on body weight and capsule sizes, given with food",
+        "C": "10 mg/kg PO three times daily, capsules opened and sprinkled on food",
+        "D": "2.2 mg/kg SC once, then every 25 days",
+        "E": "1 mg/kg IV once, then an ACTHST at 60 minutes"
+      },
+      "answer": "B",
+      "explanation": "Vetoryl US label (opened 6 Dec 2026): 1–3 mg/lb (2.2–6.7 mg/kg) once a day, lowest possible starting dose, with food. Do not empty or divide capsules. 2.2 mg/kg SC q25 days is a DOCP starting plan, not trilostane. AAHA notes that many clinicians use lower/BID starting doses (about 1 mg/kg q12h) — that is a guideline-task-force practice, not the labelled start."
+    },
+    {
+      "id": "W10-Q13",
+      "week": "W10",
+      "stem": "A dog starts labelled once-daily Vetoryl. At the 10–14 day evaluation the post-ACTH cortisol (4–6 hours post-dose, as on the label) is 1.0 µg/dL (28 nmol/L). The dog is quiet and eating slightly less. The most label-consistent action is:",
+      "options": {
+        "A": "Increase the dose, because the cortisol is not yet in the 40–250 nmol/L band",
+        "B": "Stop treatment and re-start at a decreased dose; a post-ACTH cortisol \\<1.45 µg/dL (\\<40 nmol/L) is the label threshold to stop",
+        "C": "Continue the same dose for 3 months without review",
+        "D": "Add spironolactone to protect potassium",
+        "E": "Switch immediately to mitotane the same day, without a wash-out"
+      },
+      "answer": "B",
+      "explanation": "Vetoryl label table: post-ACTH \\9.1 µg/dL (>250 nmol/L) before starting Vetoryl."
+    },
+    {
+      "id": "W10-Q14",
+      "week": "W10",
+      "stem": "Regarding monitoring of trilostane in dogs, which statement best reflects 2023 AAHA?",
+      "options": {
+        "A": "There is one universally agreed protocol, and ACTH-stimulated cortisol correlates tightly with clinical signs",
+        "B": "Clinical signs are the primary indicator of control; there is no universal consensus on one monitoring protocol; the first 2-week recheck is mainly to ensure cortisol is not becoming too low, and the authors do not usually increase the dose at that visit",
+        "C": "Dose increases should be made at day 14 whenever PU/PD has not fully resolved, regardless of cortisol",
+        "D": "Owners should continue trilostane even if the dog is unwell, to avoid loss of control",
+        "E": "Pre-pill cortisol measurement is contraindicated"
+      },
+      "answer": "B",
+      "explanation": "AAHA: no universal consensus; ACTH-stimulated cortisol correlates poorly with signs; ACTHST is used in monitoring mainly to rule out over-suppression; clinical signs are primary; recheck at 2 weeks, 1 month, then every 3–6 months; first 2-week visit is a safety check — authors usually do not increase then, but may decrease. Owners should not give trilostane if the dog is not feeling well. Pre-pill cortisol is an accepted option they describe."
+    },
+    {
+      "id": "W10-Q15",
+      "week": "W10",
+      "stem": "Which statement about Vetoryl handling and contraindications is correct from the US label?",
+      "options": {
+        "A": "Capsules may be opened and divided for accurate dosing; there is no handler pregnancy warning",
+        "B": "It is labelled for use in dogs with primary hepatic disease, because trilostane is hepatoprotective",
+        "C": "Do not empty or divide capsules; do not handle capsules if pregnant or trying to conceive; contraindicated in primary hepatic disease, renal insufficiency, and pregnant dogs",
+        "D": "It is licensed for cats at the same mg/kg dose as dogs",
+        "E": "ACE inhibitors and spironolactone are recommended add-on therapy in every trilostane-treated dog"
+      },
+      "answer": "C",
+      "explanation": "Label: do not empty or divide capsules; teratogenic — do not handle if pregnant or trying to conceive; contraindicated in primary hepatic disease, renal insufficiency, and pregnant dogs. The US indication is dogs, not cats (feline use is extra-label). Caution with ACE inhibitors; do not use with potassium-sparing diuretics."
+    },
+    {
+      "id": "W10-Q16",
+      "week": "W10",
+      "stem": "Recent figures cited in the 2023 AAHA hypoadrenocorticism overview state that “atypical” HA (normal electrolytes) occurs in:",
+      "options": {
+        "A": "Fewer than 1% of cases, so a normal Na and K effectively excludes HA",
+        "B": "Up to 25–30% of patients with HA",
+        "C": "90% of cases, so electrolyte measurement is unnecessary",
+        "D": "Only cats, never dogs",
+        "E": "Only after trilostane overdose, never as a spontaneous presentation"
+      },
+      "answer": "B",
+      "explanation": "AAHA: recent studies suggest up to 25–30% of HA patients have normal electrolytes (“atypical” HA). A Na:K ratio \\<27 is suggestive but electrolytes are in range in nearly one in four cases, and many other disorders change the ratio. Do not exclude HA because Na and K are normal if the clinical picture fits."
+    },
+    {
+      "id": "W10-Q17",
+      "week": "W10",
+      "stem": "Which clinicopathologic finding, according to 2023 AAHA, makes cortisol deficiency extremely unlikely?",
+      "options": {
+        "A": "A stress leukogram with neutrophilia",
+        "B": "Hypocholesterolaemia",
+        "C": "Hypoalbuminaemia",
+        "D": "Lymphopenia",
+        "E": "A Na:K ratio of 24"
+      },
+      "answer": "D",
+      "explanation": "AAHA: the presence of a lymphopenia makes cortisol deficiency extremely unlikely. Hypoalbuminaemia and/or hypocholesterolaemia are common in atypical HA. A low Na:K ratio is suggestive of typical HA (or of several mimics) but is not a lymphocyte comment."
+    },
+    {
+      "id": "W10-Q18",
+      "week": "W10",
+      "stem": "A resting (baseline) serum cortisol is obtained in a dog that has not received a cross-reacting exogenous glucocorticoid. Which interpretation matches 2023 AAHA?",
+      "options": {
+        "A": "A result of 3.0 mcg/dL (converted ≈ 83 nmol/L) rules out hypoadrenocorticism with nearly 100% confidence",
+        "B": "A result of 1.2 mcg/dL (converted ≈ 33 nmol/L) is diagnostic of hypoadrenocorticism; an ACTHST is unnecessary",
+        "C": "A result of 3.0 mcg/dL is diagnostic of HAC",
+        "D": "Resting cortisol has no role in any adrenal work-up",
+        "E": "A result below 2 mcg/dL (converted ≈ 55 nmol/L) confirms HA if the Na:K ratio is also \\<27"
+      },
+      "answer": "A",
+      "explanation": "AAHA: resting cortisol >2 mcg/dL rules out HA with nearly 100% confidence if no cross-reacting glucocorticoid (e.g. prednisone) has been given. Most dogs with a resting cortisol \\<2 mcg/dL do not have HA — the finding is not diagnostic; confirm with an ACTHST (post-ACTH \\<2 mcg/dL or below the laboratory-specific cut-off). A single basal cortisol has no diagnostic value for HAC (ACVIM)."
+    },
+    {
+      "id": "W10-Q19",
+      "week": "W10",
+      "stem": "For an ACTH stimulation test used to diagnose suspected canine hypoadrenocorticism, 2023 AAHA describes which technique?",
+      "options": {
+        "A": "Dexamethasone 0.01 mg/kg IV, with samples at 4 and 8 hours",
+        "B": "Cosyntropin 5 µg/kg IM or IV, up to 250 µg per dog, with a second serum sample 1 hour later; a 1 µg/kg dose has been shown equivalent for most dogs suspected of HA",
+        "C": "Compounded ACTH gel only, with a single 24-hour sample",
+        "D": "No baseline sample is needed if electrolytes are abnormal",
+        "E": "UCCR collected in hospital, repeated twice on the same afternoon"
+      },
+      "answer": "B",
+      "explanation": "AAHA ACTH Stimulation Technique: baseline cortisol, then cosyntropin 5 µg/kg IM or IV up to 250 µg/dog, second sample at 1 hour. A 1 µg/kg dose has been shown equivalent for most dogs suspected of HA. (A 1 µg/kg dose is not reliable for diagnosing Cushing’s.) ACVIM also prefers synthetic ACTH 5 µg/kg with 0- and 60-minute samples, IV preferred, and discourages compounded ACTH."
+    },
+    {
+      "id": "W10-Q20",
+      "week": "W10",
+      "stem": "A dog presents in hypovolaemic shock with severe hyperkalaemia and hyponatraemia. You suspect an Addisonian crisis. Which statement is most consistent with 2023 AAHA Group 3 and the Zycortal US label?",
+      "options": {
+        "A": "Give Zycortal first, then start fluids once the injection has had time to work (Tmax is about 10 days)",
+        "B": "IV fluids are the cornerstone of immediate stabilisation; if a steroid is needed before an ACTHST, dexamethasone 0.1 mg/kg IV is the AAHA-stated choice because it does not interfere with the cortisol assay; rehydrate before starting Zycortal",
+        "C": "Prednisolone must be given before the ACTHST, because dexamethasone always invalidates the cortisol assay",
+        "D": "Mineralocorticoids should be started before the diagnosis is confirmed, regardless of haemodynamic status",
+        "E": "Packed cell volume can be ignored during rehydration because anaemia is not a described issue"
+      },
+      "answer": "B",
+      "explanation": "AAHA Group 3: IV fluids are the cornerstone; treat hyperkalaemia, hypoglycaemia and acidosis as needed; dexamethasone 0.1 mg/kg IV if a steroid is required before testing, because it does not interfere with the cortisol assay; start mineralocorticoids once the patient is stable, the diagnosis is confirmed, and sodium is >130 mEq/L (mmol/L) — the webpage prints “mEq/dL”, flagged as a unit typo. Daily PCV is recommended; severe anaemia can appear after rehydration. Zycortal label: rehydrate with IV saline before starting the product."
+    },
+    {
+      "id": "W10-Q21",
+      "week": "W10",
+      "stem": "For long-term glucocorticoid replacement in a clinically stable dog with hypoadrenocorticism, 2023 AAHA states that:",
+      "options": {
+        "A": "Most dogs need 2 mg/kg/day of prednisolone indefinitely",
+        "B": "Many dogs require \\<0.1 mg/kg/day of prednisone or prednisolone, and 0.25 mg/kg/day should be enough to manage all clinically stable dogs long term; the daily dose should be doubled or tripled before known stressful events",
+        "C": "Glucocorticoids are unnecessary if DOCP is used, even when cortisol is deficient",
+        "D": "The Zycortal labelled initial prednisone dose of 0.2–0.4 mg/kg/day must be continued lifelong without taper",
+        "E": "Glucocorticoid dose is titrated using weekly ACTH stimulation tests, not clinical signs"
+      },
+      "answer": "B",
+      "explanation": "AAHA therapy: many dogs need \\<0.1 mg/kg/day; 0.25 mg/kg/day should be enough for all clinically stable dogs long term; double or triple before known stress; adjust up for Addisonian signs and down for glucocorticoid side effects. Zycortal’s 0.2–0.4 mg/kg/day is an initial concurrent dose on the label — it is higher than the AAHA long-term target and should be tapered to the lowest effective dose. DOCP replaces mineralocorticoid only."
+    },
+    {
+      "id": "W10-Q22",
+      "week": "W10",
+      "stem": "The US label initial dose of Zycortal (desoxycorticosterone pivalate) in dogs is:",
+      "options": {
+        "A": "2.2 mg/kg (1 mg/lb) by subcutaneous injection, with a planned day-10 electrolyte check and a second dose at about day 25 — not a second injection on day 10",
+        "B": "2.2 mg/kg IV once, repeated daily until the Na:K ratio exceeds 40",
+        "C": "0.1 mg/kg IM once weekly",
+        "D": "5 mg/kg SC on day 1 and day 2, then stop",
+        "E": "1–3 mg/lb PO once daily with food"
+      },
+      "answer": "A",
+      "explanation": "Zycortal label: shake, SC only, initial 2.2 mg/kg (1 mg/lb). Re-evaluate and measure the Na+/K+ ratio at about day 10 (Tmax) but do not administer dose 2 on day 10; give the second dose at about day 25 and then adjust dose or interval. 1–3 mg/lb PO with food is the Vetoryl start, not DOCP."
+    },
+    {
+      "id": "W10-Q23",
+      "week": "W10",
+      "stem": "Compared with the Zycortal labelled initial dose, the 2023 AAHA guidelines on DOCP starting doses state that:",
+      "options": {
+        "A": "The labelled 2.2 mg/kg is mandatory in every dog and lower doses are ineffective",
+        "B": "Research has demonstrated efficacy with lower doses, and starting doses of 1.1–1.5 mg/kg may be appropriate in most cases — an extra-label lower start relative to the 2.2 mg/kg label",
+        "C": "DOCP should be started at 0.2 mg/kg/day orally",
+        "D": "Electrolyte checks are unnecessary if the labelled dose is used",
+        "E": "IM administration is contraindicated in all DOCP products, and AAHA forbids mentioning IM"
+      },
+      "answer": "B",
+      "explanation": "AAHA: labelled dose 2.2 mg/kg IM or SC, but research supports lower doses; 1.1–1.5 mg/kg may be appropriate in most cases. That is extra-label relative to the Zycortal 2.2 mg/kg start — know both numbers and check the product’s labelled route (Zycortal is SC). Electrolytes are checked at 10–14 days and at 25 days."
+    },
+    {
+      "id": "W10-Q24",
+      "week": "W10",
+      "stem": "For a feline LDDST used to diagnose hyperadrenocorticism, 2023 AAHA states that cats must receive:",
+      "options": {
+        "A": "The same dexamethasone dose as dogs (0.01 mg/kg IV), because the interpretative criteria are identical",
+        "B": "Dexamethasone 0.1 mg/kg IV, a higher dose than the usual canine 0.01 mg/kg; lack of suppression at 4 or 8 hours supports HAC",
+        "C": "Dexamethasone 1.0 mg/kg IM once, with a single 24-hour cortisol",
+        "D": "No dexamethasone; a single basal cortisol is diagnostic in cats",
+        "E": "Trilostane 1 mg/kg as a diagnostic trial instead of any hormone test"
+      },
+      "answer": "B",
+      "explanation": "AAHA feline HAC: dexamethasone dosing for cats is greater than the effective canine dose; cats must be dosed at 0.1 mg/kg IV. Interpretative criteria are similar to dogs: lack of suppression at 4 or 8 hours supports HAC. A single basal cortisol is not a diagnostic test for HAC."
+    },
+    {
+      "id": "W10-Q25",
+      "week": "W10",
+      "stem": "Which statement about diagnosing feline HAC is most consistent with 2023 AAHA?",
+      "options": {
+        "A": "The ACTH stimulation test is the screening test of choice in cats because of excellent sensitivity",
+        "B": "An ACTH stimulation test is not recommended as a diagnostic tool in cats because of its poor sensitivity for feline HAC; a negative home UCCR (at least two morning samples) likely rules HAC out, and a positive UCCR should be followed by an LDDST",
+        "C": "ALP is almost always markedly increased, as in dogs, because cats have a prominent steroid-induced ALP isoenzyme",
+        "D": "Most difficult-to-regulate diabetic cats can be assumed to have HAC until proven otherwise",
+        "E": "Iatrogenic Cushing’s is more common in cats than in dogs"
+      },
+      "answer": "B",
+      "explanation": "AAHA: ACTHST is not recommended to diagnose feline HAC (poor sensitivity). UCCR: at least two morning home samples; negative likely rules out; positive is followed by LDDST. ALP is usually normal (cats lack the steroid-induced isoenzyme). Most difficult diabetic cats do not have HAC. Iatrogenic CS is much less frequent in cats than in dogs."
+    },
+    {
+      "id": "W10-Q26",
+      "week": "W10",
+      "stem": "Medical treatment of feline HAC with trilostane, as described in 2023 AAHA, is best summarised as:",
+      "options": {
+        "A": "Use the Vetoryl dog label unchanged (2.2–6.7 mg/kg once daily); feline use is on-label",
+        "B": "About 1 mg/kg two to three times daily with food; this is extra-label in cats; the goal is control of clinical signs, with laboratory monitoring at 7–14 days and then every 3–4 months",
+        "C": "Mitotane is the only recommended treatment; trilostane is contraindicated in cats",
+        "D": "A single 5 mg capsule once weekly is the AAHA-stated dose for all cats",
+        "E": "No bloodwork is needed after starting treatment, because hypocortisolism does not occur in cats"
+      },
+      "answer": "B",
+      "explanation": "AAHA: about 1 mg/kg two to three times daily with food; reformulation may be needed below 5 mg/dose. Vetoryl is labelled for dogs — feline use is extra-label. Goal is clinical-sign control; CBC/chemistry/UA at 7–14 days and every 3–4 months; if cortisol is monitored, it is to avoid hypocortisolism. Final dose decisions rest on clinical assessment."
+    },
+    {
+      "id": "W10-Q27",
+      "week": "W10",
+      "stem": "A dog on phenobarbital has PU/PD, panting and increased ALP. Which ACVIM-aligned approach to possible concurrent HAC is best?",
+      "options": {
+        "A": "Diagnose HAC on the ALP rise alone and start trilostane the same day",
+        "B": "Recognise that phenobarbital can mimic HAC clinically and biochemically; if abnormalities persist after switching anticonvulsant, an LDDST may then be performed; if phenobarbital cannot be stopped, interpret the LDDST cautiously and consider further testing",
+        "C": "The LDDST is unaffected in all phenobarbital-treated dogs, so a positive result is definitive",
+        "D": "An ACTHST cannot be used later for any purpose because phenobarbital always flattens the trace",
+        "E": "UCCR collected in hospital during a seizure admission is the most specific confirmatory test"
+      },
+      "answer": "B",
+      "explanation": "ACVIM LDDST conclusions: confirmation of HAC in phenobarbital-treated dogs is challenging. If clinical and laboratory abnormalities persist after switching anticonvulsant, an LDDST may be performed. If discontinuation is impossible, interpret LDDST results cautiously and consider further testing. Phenobarbital does not appear to affect ACTHST results (ACVIM ACTHST conclusions), but that does not make ACTHST a first-choice screen for spontaneous HAC."
+    },
+    {
+      "id": "W10-Q28",
+      "week": "W10",
+      "stem": "Which statement about diagnostic imaging in canine HAC is most consistent with the 2012 ACVIM consensus?",
+      "options": {
+        "A": "Normal-sized adrenal glands on ultrasound rule out HAC",
+        "B": "HAC can be diagnosed on ultrasound, CT or MRI alone, without hormone tests",
+        "C": "Diagnosis cannot be made with imaging alone and must rely on hormone tests; ultrasonographically normal-sized adrenal glands do not rule out HAC; no dog should undergo adrenalectomy without imaging confirmation of an adrenal tumour (and contralateral atrophy)",
+        "D": "Bilateral adrenomegaly on ultrasound is pathognomonic and replaces the LDDST",
+        "E": "Pituitary imaging is contraindicated in PDH"
+      },
+      "answer": "C",
+      "explanation": "ACVIM: diagnosis of HAC cannot be performed solely with imaging and must rely on hormone tests; normal adrenal glands on imaging do not rule out HAC; no dog should undergo adrenalectomy without imaging confirmation of an AT and contralateral atrophy. Pituitary imaging is recommended in all cases of PDH and considered essential in some."
+    },
+    {
+      "id": "W10-Q29",
+      "week": "W10",
+      "stem": "A 5-year-old Standard Poodle has episodic vomiting after boarding. Electrolytes are normal. Lymphocyte count is mid-normal (no lymphopenia). The most AAHA-aligned next endocrine step, if hypoadrenocorticism is in the differential, is:",
+      "options": {
+        "A": "Start DOCP today without testing, because the breed makes the diagnosis",
+        "B": "Perform a resting cortisol; if it is >2 mcg/dL (converted ≈ 55 nmol/L), look elsewhere; if it is \\<2 mcg/dL, confirm or refute with an ACTHST. Normal electrolytes do not exclude HA",
+        "C": "Diagnose HAC and start trilostane, because vomiting after stress is a classic Cushing’s sign",
+        "D": "Run an LDDST first, because it is the screening test of choice for all adrenal disease",
+        "E": "A sex-hormone panel, because “atypical Addison’s” is caused by adrenal sex hormones"
+      },
+      "answer": "B",
+      "explanation": "This is an AAHA Group 4-type (atypical) presentation. Resting cortisol is a reasonable first filter; >2 mcg/dL essentially excludes HA; \\<2 mcg/dL requires an ACTHST. Up to 25–30% of HA dogs have normal electrolytes. Breed raises prior probability but does not replace testing. LDDST is a HAC screening test, not an Addison test. Sex-hormone panels are an occult-HAC issue, not an Addison diagnostic."
+    },
+    {
+      "id": "W10-Q30",
+      "week": "W10",
+      "stem": "Which pair correctly matches the test to the job, using the opened ACVIM/AAHA sources?",
+      "options": {
+        "A": "LDDST at 0.01 mg/kg — first-line screen for spontaneous canine HAC; ACTHST — gold standard for iatrogenic HAC and the confirmatory test for canine hypoadrenocorticism; UCCR (home) — a rule-out when suspicion for HAC is low",
+        "B": "ACTHST — first-line screen for spontaneous canine and feline HAC; LDDST — confirmatory test for Addison’s",
+        "C": "Single basal cortisol — diagnoses both HAC and HA when high",
+        "D": "HDDST — screening test of choice in cats and dogs",
+        "E": "Adrenal sex-hormone panel — highly specific first test for any increased ALP"
+      },
+      "answer": "A",
+      "explanation": "That pairing is the membership-level map: LDDST first for spontaneous canine HAC (unless iatrogenic disease is the question); ACTHST for iatrogenic HAC and for diagnosing HA; home UCCR to exclude HAC when suspicion is low. ACTHST is not recommended to diagnose feline HAC. HDDST is a differentiating test, not a screening test. A single basal cortisol cannot diagnose HAC and only rules out HA if it is >2 mcg/dL."
+    }
+  ],
+  "W11": [
+    {
+      "id": "W11-Q1",
+      "week": "W11",
+      "stem": "The most common pathogenesis of acquired primary hypothyroidism in adult dogs is:",
+      "options": {
+        "A": "Pituitary failure to secrete TSH",
+        "B": "Thyroid carcinoma",
+        "C": "Lymphocytic thyroiditis or idiopathic thyroid atrophy",
+        "D": "Iodine deficiency",
+        "E": "Congenital dyshormonogenesis"
+      },
+      "answer": "C",
+      "explanation": "AAHA 2023: primary failure from immune-mediated destruction (thyroiditis) or idiopathic atrophy, which may be end-stage thyroiditis. Secondary and congenital forms are rare."
+    },
+    {
+      "id": "W11-Q2",
+      "week": "W11",
+      "stem": "Which clinicopathologic combination is most typical of canine hypothyroidism?",
+      "options": {
+        "A": "Hypercalcaemia with low phosphate",
+        "B": "Hypernatraemia with hyperkalaemia",
+        "C": "Marked regenerative anaemia with thrombocytopenia",
+        "D": "Hypoglycaemia with ketonuria",
+        "E": "Fasting hypercholesterolaemia with mild non-regenerative anaemia"
+      },
+      "answer": "E",
+      "explanation": "AAHA: fasting hypercholesterolaemia, hypertriglyceridaemia and mild non-regenerative anaemia are the most common abnormalities; they are non-specific."
+    },
+    {
+      "id": "W11-Q3",
+      "week": "W11",
+      "stem": "A dog has clinical signs compatible with hypothyroidism. Which TT4 result generally excludes hypothyroidism?",
+      "options": {
+        "A": "TT4 in the lower quarter of the reference range",
+        "B": "TT4 in the upper half of the reference range",
+        "C": "TT4 measured after levothyroxine",
+        "D": "TT4 just below the reference range",
+        "E": "Any TT4 with normal TSH"
+      },
+      "answer": "B",
+      "explanation": "AAHA: hypothyroid dogs are expected to have TT4 below the reference range; a result in the upper half of the reference range generally excludes the condition."
+    },
+    {
+      "id": "W11-Q4",
+      "week": "W11",
+      "stem": "In a dog with compatible signs and low or low-normal TT4, which further testing does AAHA recommend?",
+      "options": {
+        "A": "Urine cortisol:creatinine ratio",
+        "B": "Thyroid scintigraphy as first line",
+        "C": "Free T4 (equilibrium dialysis preferred) and TSH",
+        "D": "Serum IGF-1",
+        "E": "ACTH stimulation test"
+      },
+      "answer": "C",
+      "explanation": "AAHA: if suspicion is high and TT4 is below or at the lower end of the reference interval, evaluate fT4 and TSH."
+    },
+    {
+      "id": "W11-Q5",
+      "week": "W11",
+      "stem": "Approximately what proportion of dogs with overt hypothyroidism have a TSH concentration within the reference range?",
+      "options": {
+        "A": "60–70%",
+        "B": "Less than 5%",
+        "C": "20–40%",
+        "D": "Almost all",
+        "E": "About 10%"
+      },
+      "answer": "C",
+      "explanation": "AAHA: 20–40% of dogs with overt hypothyroidism have TSH within the reference range, so a normal TSH does not exclude the diagnosis."
+    },
+    {
+      "id": "W11-Q6",
+      "week": "W11",
+      "stem": "According to AAHA, which statement about diagnosing canine hypothyroidism is correct?",
+      "options": {
+        "A": "An isolated low TT4 is sufficient for diagnosis",
+        "B": "A normal TT4 always confirms hypothyroidism if TSH is high",
+        "C": "Two of the three hormone results (TT4, fT4, TSH) abnormal, with compatible clinical or biochemical findings, supports the diagnosis",
+        "D": "Diagnosis requires thyroid biopsy",
+        "E": "TSH alone is the most sensitive screening test"
+      },
+      "answer": "C",
+      "explanation": "AAHA: having two of the three hormone concentrations indicative of hypothyroidism supports the diagnosis in a patient with compatible abnormalities; an isolated low TT4 should not be the only criterion."
+    },
+    {
+      "id": "W11-Q7",
+      "week": "W11",
+      "stem": "A healthy 5-year-old Greyhound has a TT4 below the standard laboratory reference range on a wellness panel. The best interpretation is:",
+      "options": {
+        "A": "Start levothyroxine at once",
+        "B": "This indicates thyroid carcinoma",
+        "C": "Hypothyroidism is confirmed",
+        "D": "Repeat TT4 after ACTH",
+        "E": "Sighthounds commonly have TT4 below standard ranges; use breed-specific ranges, especially without clinical signs"
+      },
+      "answer": "E",
+      "explanation": "AAHA: clinically normal greyhounds, salukis, deerhounds, Alaskan sled dogs and Shar Peis are routinely reported with TT4 below established ranges; breed-specific ranges are recommended."
+    },
+    {
+      "id": "W11-Q8",
+      "week": "W11",
+      "stem": "Which drugs are reported by AAHA to lower TT4 and/or fT4 in dogs?",
+      "options": {
+        "A": "Amoxicillin and metronidazole",
+        "B": "Phenobarbital, glucocorticoids, sulfonamides, clomipramine and toceranib",
+        "C": "Furosemide and pimobendan",
+        "D": "Maropitant and omeprazole",
+        "E": "Insulin and trilostane"
+      },
+      "answer": "B",
+      "explanation": "AAHA lists these drugs; changes are reversible in most cases once the medication is discontinued."
+    },
+    {
+      "id": "W11-Q9",
+      "week": "W11",
+      "stem": "Circulating T4 autoantibodies in a dog with thyroiditis most characteristically cause:",
+      "options": {
+        "A": "Falsely high TT4",
+        "B": "No effect on any assay",
+        "C": "Falsely high cortisol",
+        "D": "Low TSH with high fT4",
+        "E": "Falsely low TT4"
+      },
+      "answer": "A",
+      "explanation": "AAHA: T4 autoantibodies can cross-react with the TT4 assay, causing an artificially high result; fT4 by equilibrium dialysis is useful."
+    },
+    {
+      "id": "W11-Q10",
+      "week": "W11",
+      "stem": "A dog is systemically ill with pneumonia. TT4 is low. The best approach to thyroid testing is:",
+      "options": {
+        "A": "Measure IGF-1",
+        "B": "Start levothyroxine trial for 2 weeks",
+        "C": "Diagnose hypothyroidism and treat",
+        "D": "Perform thyroidectomy",
+        "E": "Delay further thyroid testing until the illness has resolved, because non-thyroidal illness lowers TT4"
+      },
+      "answer": "E",
+      "explanation": "AAHA: euthyroid sick syndrome decreases TT4 preferentially; severe illness can also lower fT4. Ideally test after recovery."
+    },
+    {
+      "id": "W11-Q11",
+      "week": "W11",
+      "stem": "According to the Thyro-Tabs Canine US label, the initial total daily levothyroxine dose for dogs is:",
+      "options": {
+        "A": "0.022 mg/kg PO, once daily or divided every 12 h",
+        "B": "0.022 mg/kg SC once weekly",
+        "C": "2.2 mg/kg PO once daily",
+        "D": "0.5 mg/kg PO every 12 h",
+        "E": "0.2 mg/kg PO once daily"
+      },
+      "answer": "A",
+      "explanation": "Label: 0.1 mg/10 lb (0.022 mg/kg) body weight as a single dose every 24 h or divided every 12 h. AAHA instead suggests 0.02 mg/kg twice daily."
+    },
+    {
+      "id": "W11-Q12",
+      "week": "W11",
+      "stem": "When monitoring a hypothyroid dog on levothyroxine, AAHA recommends sampling TT4:",
+      "options": {
+        "A": "At any time, unrelated to dosing",
+        "B": "24 h after the last dose",
+        "C": "Only if clinical signs worsen",
+        "D": "4–6 h after medication (post-pill)",
+        "E": "Immediately before the morning dose only"
+      },
+      "answer": "D",
+      "explanation": "AAHA: sample 4–6 h post-pill to check the peak; start monitoring 4 weeks after starting or adjusting, then every 6–12 months once controlled. The pre-pill trough is used when considering once-daily dosing."
+    },
+    {
+      "id": "W11-Q13",
+      "week": "W11",
+      "stem": "A dog stable on twice-daily levothyroxine is being considered for once-daily dosing. AAHA says a pre-pill (trough) TT4 above which value suggests once-daily dosing is likely adequate?",
+      "options": {
+        "A": "6.0 µg/dL (≈77.2 nmol/L)",
+        "B": "1.0 µg/dL (≈12.9 nmol/L)",
+        "C": "4.0 µg/dL (≈51.5 nmol/L)",
+        "D": "1.5 µg/dL (≈19.3 nmol/L)",
+        "E": "0.5 µg/dL (≈6.4 nmol/L)"
+      },
+      "answer": "D",
+      "explanation": "AAHA: a trough TT4 >1.5 µg/dL suggests the dose is likely adequate for once-daily administration; below this, continue twice daily or increase the once-daily dose by at least 50%."
+    },
+    {
+      "id": "W11-Q14",
+      "week": "W11",
+      "stem": "The most common underlying lesion in feline hyperthyroidism is:",
+      "options": {
+        "A": "Iodine excess",
+        "B": "Thyroid carcinoma",
+        "C": "Lymphocytic thyroiditis",
+        "D": "Pituitary TSH-secreting tumour",
+        "E": "Benign adenomatous hyperplasia of one or both thyroid lobes"
+      },
+      "answer": "E",
+      "explanation": "AAHA: excess hormone is most often caused by benign adenomatous hyperplasia; carcinoma is present in fewer than 3% of cats at initial diagnosis."
+    },
+    {
+      "id": "W11-Q15",
+      "week": "W11",
+      "stem": "A cat has signs of hyperthyroidism but TT4 is within the reference range. The AAFP/AAHA next step is:",
+      "options": {
+        "A": "Repeat TT4 and fT4 2–4 weeks after the initial screening",
+        "B": "Treat with methimazole immediately",
+        "C": "Rule out hyperthyroidism permanently",
+        "D": "Start an iodine-restricted diet trial",
+        "E": "Measure IGF-1"
+      },
+      "answer": "A",
+      "explanation": "Group 2: repeat T4 and fT4 in 2–4 weeks. A T4 in the upper half of the reference interval with elevated fT4 supports hyperthyroidism."
+    },
+    {
+      "id": "W11-Q16",
+      "week": "W11",
+      "stem": "Which statement about free T4 in cats is correct?",
+      "options": {
+        "A": "fT4 replaces the need for clinical assessment",
+        "B": "fT4 is high in all sick cats",
+        "C": "fT4 is only useful in dogs",
+        "D": "Concurrent non-thyroidal illness can lower T4, and fT4 can help confirm hyperthyroidism in these cats",
+        "E": "fT4 is lowered by hyperthyroidism"
+      },
+      "answer": "D",
+      "explanation": "AAHA: concurrent disease may make serum T4 lower than expected in a cat suspected to be hyperthyroid; fT4 is helpful to confirm the diagnosis."
+    },
+    {
+      "id": "W11-Q17",
+      "week": "W11",
+      "stem": "Before 131I treatment in a cat with early or subclinical hyperthyroidism, a measurable TSH (≥0.03 ng/mL, = 0.03 µg/L) suggests:",
+      "options": {
+        "A": "Concurrent hyperadrenocorticism",
+        "B": "Higher risk of iatrogenic hypothyroidism after 131I",
+        "C": "Renal failure",
+        "D": "The cat is not hyperthyroid",
+        "E": "Thyroid carcinoma"
+      },
+      "answer": "B",
+      "explanation": "AAHA: cats with detectable TSH are at much higher risk of 131I-induced hypothyroidism; consider postponing until TSH is unmeasurable. TSH is not sensitive for diagnosing hyperthyroidism."
+    },
+    {
+      "id": "W11-Q18",
+      "week": "W11",
+      "stem": "Which is described by AAHA as the treatment of choice for feline hyperthyroidism?",
+      "options": {
+        "A": "Methimazole",
+        "B": "Radioactive iodine (131I)",
+        "C": "Thyroidectomy",
+        "D": "Iodine-deficient diet",
+        "E": "Levothyroxine"
+      },
+      "answer": "B",
+      "explanation": "AAHA: 131I is the treatment of choice and cures more than 95% of cases."
+    },
+    {
+      "id": "W11-Q19",
+      "week": "W11",
+      "stem": "A hyperthyroid cat has normal creatinine and SDMA before treatment. Which statement is correct?",
+      "options": {
+        "A": "Renal function will definitely remain normal after treatment",
+        "B": "SDMA always rises before treatment",
+        "C": "Kidney values need no monitoring after treatment",
+        "D": "Normal pre-treatment renal values and SDMA do not predict renal function after the hyperthyroidism is corrected",
+        "E": "Methimazole protects the kidneys permanently"
+      },
+      "answer": "D",
+      "explanation": "AAHA: cats with normal renal and SDMA values may develop abnormalities after hyperthyroidism is corrected, and a normal SDMA cannot be used to predict post-treatment renal function."
+    },
+    {
+      "id": "W11-Q20",
+      "week": "W11",
+      "stem": "According to the Felimazole US label, the starting methimazole dose in cats is:",
+      "options": {
+        "A": "2.5 mg SC once weekly",
+        "B": "1.25 mg PO every 48 h",
+        "C": "2.5 mg PO every 12 h",
+        "D": "5 mg/kg PO every 12 h",
+        "E": "10 mg PO once daily"
+      },
+      "answer": "C",
+      "explanation": "Label: start 2.5 mg every 12 h; titrate after 3 weeks in 2.5 mg increments; maximum 20 mg/day divided, not exceeding 10 mg as a single administration. AAHA suggests a lower first-week dose of 1.25–2.5 mg every 24 h."
+    },
+    {
+      "id": "W11-Q21",
+      "week": "W11",
+      "stem": "Which adverse effect profile is associated with methimazole in cats?",
+      "options": {
+        "A": "Miosis and bradycardia",
+        "B": "Hypercalcaemia and polyuria",
+        "C": "Haematuria and crystalluria only",
+        "D": "Vomiting, facial pruritus/excoriation, hepatopathy and blood dyscrasias",
+        "E": "Insulin resistance and weight gain"
+      },
+      "answer": "D",
+      "explanation": "AAHA and the Felimazole label: GI signs, facial excoriation, hepatopathy, immune-mediated anaemia, thrombocytopenia and agranulocytosis; GI effects may be mitigated by transdermal administration."
+    },
+    {
+      "id": "W11-Q22",
+      "week": "W11",
+      "stem": "A dog’s biochemistry shows high total calcium. The most appropriate next step to assess calcium status is:",
+      "options": {
+        "A": "Start furosemide",
+        "B": "Measure TT4",
+        "C": "Calculate corrected calcium from albumin",
+        "D": "Measure fructosamine",
+        "E": "Measure ionized calcium"
+      },
+      "answer": "E",
+      "explanation": "Merck: ionized calcium is the most accurate measure of calcium status; total and adjusted total calcium are not reliable. TVP: corrected calcium formulas are unhelpful."
+    },
+    {
+      "id": "W11-Q23",
+      "week": "W11",
+      "stem": "Which tube should NOT be used for an ionized calcium sample because it chelates calcium?",
+      "options": {
+        "A": "EDTA (purple-top) tube",
+        "B": "Serum separator tube handled anaerobically",
+        "C": "Plain serum tube kept on ice",
+        "D": "None — all tubes are equivalent",
+        "E": "Red-top plain tube"
+      },
+      "answer": "A",
+      "explanation": "TVP: EDTA, citrate and oxalate tubes chelate free calcium and significantly lower iCa; red-top is preferred."
+    },
+    {
+      "id": "W11-Q24",
+      "week": "W11",
+      "stem": "A dog has confirmed ionized hypercalcaemia. PTH is within the reference range but in the upper half. This pattern indicates:",
+      "options": {
+        "A": "Appropriate PTH suppression",
+        "B": "Vitamin D toxicosis",
+        "C": "Humoral hypercalcaemia of malignancy",
+        "D": "Laboratory error",
+        "E": "Parathyroid-dependent hypercalcaemia (primary hyperparathyroidism)"
+      },
+      "answer": "E",
+      "explanation": "Merck/TVP: hypercalcaemia should suppress PTH; high iCa with high or inappropriately normal PTH indicates PHPT."
+    },
+    {
+      "id": "W11-Q25",
+      "week": "W11",
+      "stem": "The most common cause of persistent pathologic hypercalcaemia in dogs is:",
+      "options": {
+        "A": "Nutritional secondary hyperparathyroidism",
+        "B": "Primary hyperparathyroidism",
+        "C": "Idiopathic hypercalcaemia",
+        "D": "Malignancy-associated hypercalcaemia",
+        "E": "Eclampsia"
+      },
+      "answer": "D",
+      "explanation": "TVP and MSD: malignancy is the most common cause of persistent pathologic hypercalcaemia in dogs (e.g. lymphoma, anal sac adenocarcinoma)."
+    },
+    {
+      "id": "W11-Q26",
+      "week": "W11",
+      "stem": "The most common form of hypercalcaemia in cats is:",
+      "options": {
+        "A": "Idiopathic hypercalcaemia",
+        "B": "Primary hyperparathyroidism",
+        "C": "Pituitary dwarfism",
+        "D": "Hypoparathyroidism",
+        "E": "Eclampsia"
+      },
+      "answer": "A",
+      "explanation": "Merck: the most common form of hypercalcaemia in cats is idiopathic, usually mild to moderate."
+    },
+    {
+      "id": "W11-Q27",
+      "week": "W11",
+      "stem": "A dog with severe symptomatic hypercalcaemia is dehydrated. Which statement about initial treatment is correct?",
+      "options": {
+        "A": "Give furosemide before fluids to promote calciuresis",
+        "B": "Withhold fluids to avoid worsening calcium",
+        "C": "Restore volume first, preferably with 0.9% NaCl; give furosemide only after rehydration",
+        "D": "Give calcium gluconate",
+        "E": "Start levothyroxine"
+      },
+      "answer": "C",
+      "explanation": "TVP: 0.9% NaCl is preferred; furosemide should not be given until fluid volume is restored, as earlier use reduces calcium clearance."
+    },
+    {
+      "id": "W11-Q28",
+      "week": "W11",
+      "stem": "A dog develops tetany 3 days after bilateral thyroidectomy for thyroid carcinoma. The most likely mechanism is:",
+      "options": {
+        "A": "Hypervitaminosis D",
+        "B": "Iatrogenic hypoparathyroidism",
+        "C": "Hyperadrenocorticism",
+        "D": "Hyperthyroidism",
+        "E": "Primary hyperparathyroidism"
+      },
+      "answer": "B",
+      "explanation": "Merck lists iatrogenic hypoparathyroidism after thyroidectomy among causes of hypocalcaemia; parathyroid tissue can be damaged during thyroid surgery."
+    },
+    {
+      "id": "W11-Q29",
+      "week": "W11",
+      "stem": "According to the 2025 iCatCare diabetes consensus, screening for hypersomatotropism in cats is best done by:",
+      "options": {
+        "A": "Basal serum GH",
+        "B": "Serum IGF-1",
+        "C": "Urine cortisol:creatinine ratio",
+        "D": "Fructosamine",
+        "E": "TT4"
+      },
+      "answer": "B",
+      "explanation": "iCatCare: screening is best conducted by serum IGF-1; with a validated assay ≥1000 ng/mL (µg/L) has ≥95% positive predictive value; 700–1000 ng/mL (µg/L) is a grey zone."
+    },
+    {
+      "id": "W11-Q30",
+      "week": "W11",
+      "stem": "Which statement about pituitary disease is correct?",
+      "options": {
+        "A": "Canine acromegaly is usually caused by progestin-induced GH secretion from mammary tissue",
+        "B": "Pituitary dwarfism is caused by excess GH",
+        "C": "Canine acromegaly is usually caused by a pituitary GH-secreting tumour",
+        "D": "Most cats with HST have obvious acromegalic features",
+        "E": "Normal pituitary imaging excludes feline HST"
+      },
+      "answer": "A",
+      "explanation": "MSD: in dogs, acromegaly is commonly caused by progestin-induced mammary GH secretion. iCatCare: 75% of HST cats have no distinguishing physical changes; normal imaging does not exclude HST. Pituitary dwarfism is GH deficiency (LHX3)."
     }
   ]
 }

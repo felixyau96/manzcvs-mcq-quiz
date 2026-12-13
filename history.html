@@ -7,50 +7,43 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <h1>Attempt history</h1>
-      <nav>
-        <a href="index.html">Home</a>
-        <a href="history.html">History</a>
-      </nav>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="index.html#overview"><span class="brand-mark">M</span><span>MANZCVS Study<span class="brand-sub">History</span></span></a>
+        <nav class="tabs">
+          <a class="tab" href="index.html#overview">Overview</a>
+          <a class="tab" href="index.html#quizzes">Quizzes</a>
+          <a class="tab" href="history.html" aria-selected="true">History</a>
+        </nav>
+      </div>
     </header>
-    <div class="card">
-      <p class="muted">Times shown in Asia/Hong_Kong. History is stored in this browser only (localStorage) — clearing site data removes it.</p>
-      <div id="hist"><p class="empty">Loading…</p></div>
-    </div>
+    <main class="main">
+      <div class="card">
+        <h2 style="margin-top:0">Attempt history</h2>
+        <p class="muted">Times shown in Asia/Hong_Kong. History is stored in this browser only (localStorage).</p>
+        <div id="hist"><p class="empty">Loading…</p></div>
+      </div>
+    </main>
   </div>
-  <script src="app.js?v=20261101a"></script>
+  <script src="app.js?v=20261213a"></script>
   <script>
     function load() {
-      const attempts = ManzQuiz.loadAttempts()
-        .slice()
-        .sort((a, b) => String(b.finishedAtHKT || '').localeCompare(String(a.finishedAtHKT || '')));
+      const attempts = ManzQuiz.loadAttempts().slice().sort((a, b) => String(b.finishedAtHKT || '').localeCompare(String(a.finishedAtHKT || '')));
       const el = document.getElementById('hist');
       if (!attempts.length) {
-        el.innerHTML = '<p class="empty">No attempts yet. <a href="index.html">Start a quiz</a>.</p>';
+        el.innerHTML = '<p class="empty">No attempts yet. <a href="index.html#quizzes">Start a quiz</a>.</p>';
         return;
       }
       const rows = attempts.map(a => {
         const wrong = (a.wrongIds || []).join(', ') || '—';
-        return `<tr>
-          <td>${ManzQuiz.escapeHtml(a.finishedAtHKT || '')}</td>
-          <td>${ManzQuiz.escapeHtml(ManzQuiz.weekLabel(a.week))}</td>
-          <td><strong>${a.score}/${a.total}</strong></td>
-          <td class="muted" style="max-width:220px;word-break:break-word">${ManzQuiz.escapeHtml(wrong)}</td>
-          <td><a href="quiz.html?week=${encodeURIComponent(a.week)}">Redo</a></td>
-        </tr>`;
+        return '<tr><td>' + ManzQuiz.escapeHtml(a.finishedAtHKT || '') + '</td><td>' + ManzQuiz.escapeHtml(ManzQuiz.weekLabel(a.week)) +
+          '</td><td><strong>' + a.score + '/' + a.total + '</strong></td><td class="muted" style="max-width:220px;word-break:break-word">' + ManzQuiz.escapeHtml(wrong) +
+          '</td><td><a class="btn secondary" style="padding:.35rem .7rem;font-size:.8rem;display:inline-block" href="index.html#quiz/' + encodeURIComponent(a.week) + '">Redo</a></td></tr>';
       }).join('');
-      el.innerHTML = `<table class="hist">
-        <thead><tr><th>Date (HKT)</th><th>Week</th><th>Score</th><th>Wrong IDs</th><th></th></tr></thead>
-        <tbody>${rows}</tbody>
-      </table>`;
+      el.innerHTML = '<div style="overflow-x:auto"><table class="hist-table"><thead><tr><th>Finished</th><th>Week</th><th>Score</th><th>Missed</th><th></th></tr></thead><tbody>' + rows + '</tbody></table></div>';
     }
-    try {
-      load();
-    } catch (err) {
-      document.getElementById('hist').innerHTML = `<p class="empty">Failed: ${ManzQuiz.escapeHtml(String(err))}</p>`;
-    }
+    load();
   </script>
 </body>
 </html>

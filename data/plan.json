@@ -1,0 +1,787 @@
+{
+  "overview": {
+    "hoursPerWeek": "4-6",
+    "sitting": "2028 MANZCVS Small Animal Medicine",
+    "phase1": "Oct 2026-Oct 2027 · 13 four-week blocks",
+    "phase2": "Oct 2027-Jan 2028 · Paper 1 depth (provisional)",
+    "phase3": "Jan-May 2028 · exam technique (provisional)",
+    "weakTopics": [],
+    "note": "Phase 2-3 dates are provisional until ANZCVS publishes 2028 exam dates. Verify on anzcvs.org.au."
+  },
+  "weeks": [
+    {
+      "id": "W01",
+      "topic": "B1 wk1/4 · Fluids, electrolytes, acid–base & clinical pathology",
+      "start": "2026-10-05",
+      "end": "2026-10-11",
+      "done": false,
+      "hasMaterial": true,
+      "block": "B1"
+    },
+    {
+      "id": "W02",
+      "topic": "B1 wk2/4 · Fluids, electrolytes, acid–base & clinical pathology",
+      "start": "2026-10-12",
+      "end": "2026-10-18",
+      "done": false,
+      "hasMaterial": true,
+      "block": "B1"
+    },
+    {
+      "id": "W03",
+      "topic": "B1 wk3/4 · Fluids, electrolytes, acid–base & clinical pathology",
+      "start": "2026-10-19",
+      "end": "2026-10-25",
+      "done": false,
+      "hasMaterial": true,
+      "block": "B1"
+    },
+    {
+      "id": "W04",
+      "topic": "B1 wk4/4 · REVIEW · Fluids, electrolytes, acid–base & clinical pathology",
+      "start": "2026-10-26",
+      "end": "2026-11-01",
+      "done": false,
+      "hasMaterial": true,
+      "block": "B1"
+    },
+    {
+      "id": "W05",
+      "topic": "B2 wk1/4 · Renal & urinary",
+      "start": "2026-11-02",
+      "end": "2026-11-08",
+      "done": false,
+      "hasMaterial": true,
+      "block": "B2"
+    },
+    {
+      "id": "W06",
+      "topic": "B2 wk2/4 · Renal & urinary",
+      "start": "2026-11-09",
+      "end": "2026-11-15",
+      "done": false,
+      "hasMaterial": true,
+      "block": "B2"
+    },
+    {
+      "id": "W07",
+      "topic": "B2 wk3/4 · Renal & urinary",
+      "start": "2026-11-16",
+      "end": "2026-11-22",
+      "done": false,
+      "hasMaterial": true,
+      "block": "B2"
+    },
+    {
+      "id": "W08",
+      "topic": "B2 wk4/4 · REVIEW · Renal & urinary",
+      "start": "2026-11-23",
+      "end": "2026-11-29",
+      "done": false,
+      "hasMaterial": true,
+      "block": "B2"
+    },
+    {
+      "id": "W09",
+      "topic": "B3 wk1/4 · Endocrine",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "done": false,
+      "hasMaterial": true,
+      "block": "B3"
+    },
+    {
+      "id": "W10",
+      "topic": "B3 wk2/4 · Endocrine",
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "done": false,
+      "hasMaterial": true,
+      "block": "B3"
+    },
+    {
+      "id": "W11",
+      "topic": "B3 wk3/4 · Endocrine",
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "done": false,
+      "hasMaterial": true,
+      "block": "B3"
+    },
+    {
+      "id": "W12",
+      "topic": "B3 wk4/4 · REVIEW · Endocrine",
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B3"
+    },
+    {
+      "id": "W13",
+      "topic": "B4 wk1/4 · GI & pancreas",
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B4"
+    },
+    {
+      "id": "W14",
+      "topic": "B4 wk2/4 · GI & pancreas",
+      "start": "2027-01-04",
+      "end": "2027-01-10",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B4"
+    },
+    {
+      "id": "W15",
+      "topic": "B4 wk3/4 · GI & pancreas",
+      "start": "2027-01-11",
+      "end": "2027-01-17",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B4"
+    },
+    {
+      "id": "W16",
+      "topic": "B4 wk4/4 · REVIEW · GI & pancreas",
+      "start": "2027-01-18",
+      "end": "2027-01-24",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B4"
+    },
+    {
+      "id": "W17",
+      "topic": "B5 wk1/4 · Liver & biliary",
+      "start": "2027-01-25",
+      "end": "2027-01-31",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B5"
+    },
+    {
+      "id": "W18",
+      "topic": "B5 wk2/4 · Liver & biliary",
+      "start": "2027-02-01",
+      "end": "2027-02-07",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B5"
+    },
+    {
+      "id": "W19",
+      "topic": "B5 wk3/4 · Liver & biliary",
+      "start": "2027-02-08",
+      "end": "2027-02-14",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B5"
+    },
+    {
+      "id": "W20",
+      "topic": "B5 wk4/4 · REVIEW · Liver & biliary",
+      "start": "2027-02-15",
+      "end": "2027-02-21",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B5"
+    },
+    {
+      "id": "W21",
+      "topic": "B6 wk1/4 · Haematology, haemostasis & transfusion",
+      "start": "2027-02-22",
+      "end": "2027-02-28",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B6"
+    },
+    {
+      "id": "W22",
+      "topic": "B6 wk2/4 · Haematology, haemostasis & transfusion",
+      "start": "2027-03-01",
+      "end": "2027-03-07",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B6"
+    },
+    {
+      "id": "W23",
+      "topic": "B6 wk3/4 · Haematology, haemostasis & transfusion",
+      "start": "2027-03-08",
+      "end": "2027-03-14",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B6"
+    },
+    {
+      "id": "W24",
+      "topic": "B6 wk4/4 · REVIEW · Haematology, haemostasis & transfusion",
+      "start": "2027-03-15",
+      "end": "2027-03-21",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B6"
+    },
+    {
+      "id": "W25",
+      "topic": "B7 wk1/4 · Immune-mediated disease",
+      "start": "2027-03-22",
+      "end": "2027-03-28",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B7"
+    },
+    {
+      "id": "W26",
+      "topic": "B7 wk2/4 · Immune-mediated disease",
+      "start": "2027-03-29",
+      "end": "2027-04-04",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B7"
+    },
+    {
+      "id": "W27",
+      "topic": "B7 wk3/4 · Immune-mediated disease",
+      "start": "2027-04-05",
+      "end": "2027-04-11",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B7"
+    },
+    {
+      "id": "W28",
+      "topic": "B7 wk4/4 · REVIEW · Immune-mediated disease",
+      "start": "2027-04-12",
+      "end": "2027-04-18",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B7"
+    },
+    {
+      "id": "W29",
+      "topic": "B8 wk1/4 · Cardiovascular (incl. ECG, blood pressure)",
+      "start": "2027-04-19",
+      "end": "2027-04-25",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B8"
+    },
+    {
+      "id": "W30",
+      "topic": "B8 wk2/4 · Cardiovascular (incl. ECG, blood pressure)",
+      "start": "2027-04-26",
+      "end": "2027-05-02",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B8"
+    },
+    {
+      "id": "W31",
+      "topic": "B8 wk3/4 · Cardiovascular (incl. ECG, blood pressure)",
+      "start": "2027-05-03",
+      "end": "2027-05-09",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B8"
+    },
+    {
+      "id": "W32",
+      "topic": "B8 wk4/4 · REVIEW · Cardiovascular (incl. ECG, blood pressure)",
+      "start": "2027-05-10",
+      "end": "2027-05-16",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B8"
+    },
+    {
+      "id": "W33",
+      "topic": "B9 wk1/4 · Respiratory (incl. airway washes, thoracocentesis)",
+      "start": "2027-05-17",
+      "end": "2027-05-23",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B9"
+    },
+    {
+      "id": "W34",
+      "topic": "B9 wk2/4 · Respiratory (incl. airway washes, thoracocentesis)",
+      "start": "2027-05-24",
+      "end": "2027-05-30",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B9"
+    },
+    {
+      "id": "W35",
+      "topic": "B9 wk3/4 · Respiratory (incl. airway washes, thoracocentesis)",
+      "start": "2027-05-31",
+      "end": "2027-06-06",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B9"
+    },
+    {
+      "id": "W36",
+      "topic": "B9 wk4/4 · REVIEW · Respiratory (incl. airway washes, thoracocentesis)",
+      "start": "2027-06-07",
+      "end": "2027-06-13",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B9"
+    },
+    {
+      "id": "W37",
+      "topic": "B10 wk1/4 · Infectious disease, zoonoses, vaccines & exotic diseases significant to AU/NZ",
+      "start": "2027-06-14",
+      "end": "2027-06-20",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B10"
+    },
+    {
+      "id": "W38",
+      "topic": "B10 wk2/4 · Infectious disease, zoonoses, vaccines & exotic diseases significant to AU/NZ",
+      "start": "2027-06-21",
+      "end": "2027-06-27",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B10"
+    },
+    {
+      "id": "W39",
+      "topic": "B10 wk3/4 · Infectious disease, zoonoses, vaccines & exotic diseases significant to AU/NZ",
+      "start": "2027-06-28",
+      "end": "2027-07-04",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B10"
+    },
+    {
+      "id": "W40",
+      "topic": "B10 wk4/4 · REVIEW · Infectious disease, zoonoses, vaccines & exotic diseases significant to AU/NZ",
+      "start": "2027-07-05",
+      "end": "2027-07-11",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B10"
+    },
+    {
+      "id": "W41",
+      "topic": "B11 wk1/4 · Neurology (incl. CSF)",
+      "start": "2027-07-12",
+      "end": "2027-07-18",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B11"
+    },
+    {
+      "id": "W42",
+      "topic": "B11 wk2/4 · Neurology (incl. CSF)",
+      "start": "2027-07-19",
+      "end": "2027-07-25",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B11"
+    },
+    {
+      "id": "W43",
+      "topic": "B11 wk3/4 · Neurology (incl. CSF)",
+      "start": "2027-07-26",
+      "end": "2027-08-01",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B11"
+    },
+    {
+      "id": "W44",
+      "topic": "B11 wk4/4 · REVIEW · Neurology (incl. CSF)",
+      "start": "2027-08-02",
+      "end": "2027-08-08",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B11"
+    },
+    {
+      "id": "W45",
+      "topic": "B12 wk1/4 · Nutrition, feeding tubes & joint disease",
+      "start": "2027-08-09",
+      "end": "2027-08-15",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B12"
+    },
+    {
+      "id": "W46",
+      "topic": "B12 wk2/4 · Nutrition, feeding tubes & joint disease",
+      "start": "2027-08-16",
+      "end": "2027-08-22",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B12"
+    },
+    {
+      "id": "W47",
+      "topic": "B12 wk3/4 · Nutrition, feeding tubes & joint disease",
+      "start": "2027-08-23",
+      "end": "2027-08-29",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B12"
+    },
+    {
+      "id": "W48",
+      "topic": "B12 wk4/4 · REVIEW · Nutrition, feeding tubes & joint disease",
+      "start": "2027-08-30",
+      "end": "2027-09-05",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B12"
+    },
+    {
+      "id": "W49",
+      "topic": "B13 wk1/4 · Oncology & reproduction (basic level)",
+      "start": "2027-09-06",
+      "end": "2027-09-12",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B13"
+    },
+    {
+      "id": "W50",
+      "topic": "B13 wk2/4 · Oncology & reproduction (basic level)",
+      "start": "2027-09-13",
+      "end": "2027-09-19",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B13"
+    },
+    {
+      "id": "W51",
+      "topic": "B13 wk3/4 · Oncology & reproduction (basic level)",
+      "start": "2027-09-20",
+      "end": "2027-09-26",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B13"
+    },
+    {
+      "id": "W52",
+      "topic": "B13 wk4/4 · REVIEW · Oncology & reproduction (basic level)",
+      "start": "2027-09-27",
+      "end": "2027-10-03",
+      "done": false,
+      "hasMaterial": false,
+      "block": "B13"
+    },
+    {
+      "id": "W53",
+      "topic": "P2 · Full mock exam + lodge 2028 application (expected deadline ~31 Oct 2027 — confirm on anzcvs.org.au)",
+      "start": "2027-10-04",
+      "end": "2027-10-10",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W54",
+      "topic": "P2 · Second pass · Fluids, electrolytes, acid–base & clinical pathology",
+      "start": "2027-10-11",
+      "end": "2027-10-17",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W55",
+      "topic": "P2 · Second pass · Renal & urinary",
+      "start": "2027-10-18",
+      "end": "2027-10-24",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W56",
+      "topic": "P2 · Second pass · Endocrine",
+      "start": "2027-10-25",
+      "end": "2027-10-31",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W57",
+      "topic": "P2 · Second pass · GI & pancreas",
+      "start": "2027-11-01",
+      "end": "2027-11-07",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W58",
+      "topic": "P2 · Second pass · Liver & biliary",
+      "start": "2027-11-08",
+      "end": "2027-11-14",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W59",
+      "topic": "P2 · Second pass · Haematology, haemostasis & transfusion",
+      "start": "2027-11-15",
+      "end": "2027-11-21",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W60",
+      "topic": "P2 · Catch-up / review",
+      "start": "2027-11-22",
+      "end": "2027-11-28",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W61",
+      "topic": "P2 · Second pass · Immune-mediated disease",
+      "start": "2027-11-29",
+      "end": "2027-12-05",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W62",
+      "topic": "P2 · Second pass · Cardiovascular (incl. ECG, blood pressure)",
+      "start": "2027-12-06",
+      "end": "2027-12-12",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W63",
+      "topic": "P2 · Second pass · Respiratory (incl. airway washes, thoracocentesis)",
+      "start": "2027-12-13",
+      "end": "2027-12-19",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W64",
+      "topic": "P2 · Second pass · Infectious disease, zoonoses, vaccines & exotic diseases significant to AU/NZ",
+      "start": "2027-12-20",
+      "end": "2027-12-26",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W65",
+      "topic": "P2 · Catch-up / review",
+      "start": "2027-12-27",
+      "end": "2028-01-02",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W66",
+      "topic": "P2 · Second pass · Neurology (incl. CSF)",
+      "start": "2028-01-03",
+      "end": "2028-01-09",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W67",
+      "topic": "P2 · Second pass · Nutrition, feeding tubes & joint disease",
+      "start": "2028-01-10",
+      "end": "2028-01-16",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W68",
+      "topic": "P2 · Second pass · Oncology & reproduction (basic level)",
+      "start": "2028-01-17",
+      "end": "2028-01-23",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W69",
+      "topic": "P2 · Catch-up / review",
+      "start": "2028-01-24",
+      "end": "2028-01-30",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W70",
+      "topic": "P3 · Timed full past paper #1 + mock oral #1",
+      "start": "2028-01-31",
+      "end": "2028-02-06",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W71",
+      "topic": "P3 · Weak-topic review",
+      "start": "2028-02-07",
+      "end": "2028-02-13",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W72",
+      "topic": "P3 · Weak-topic review + mock oral #2",
+      "start": "2028-02-14",
+      "end": "2028-02-20",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W73",
+      "topic": "P3 · Timed full past paper #2",
+      "start": "2028-02-21",
+      "end": "2028-02-27",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W74",
+      "topic": "P3 · Weak-topic review + mock oral #3",
+      "start": "2028-02-28",
+      "end": "2028-03-05",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W75",
+      "topic": "P3 · Weak-topic review",
+      "start": "2028-03-06",
+      "end": "2028-03-12",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W76",
+      "topic": "P3 · Full mock exam #1 (March) + mock oral #4",
+      "start": "2028-03-13",
+      "end": "2028-03-19",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W77",
+      "topic": "P3 · Weak-topic review (mock #1 debrief)",
+      "start": "2028-03-20",
+      "end": "2028-03-26",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W78",
+      "topic": "P3 · Weak-topic review + mock oral #5",
+      "start": "2028-03-27",
+      "end": "2028-04-02",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W79",
+      "topic": "P3 · Timed full past paper #3",
+      "start": "2028-04-03",
+      "end": "2028-04-09",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W80",
+      "topic": "P3 · Weak-topic review + mock oral #6",
+      "start": "2028-04-10",
+      "end": "2028-04-16",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W81",
+      "topic": "P3 · Weak-topic review",
+      "start": "2028-04-17",
+      "end": "2028-04-23",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W82",
+      "topic": "P3 · Timed full past paper #4 + mock oral #7",
+      "start": "2028-04-24",
+      "end": "2028-04-30",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W83",
+      "topic": "P3 · Full mock exam #2 (early May)",
+      "start": "2028-05-01",
+      "end": "2028-05-07",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W84",
+      "topic": "P3 · Weak-topic review (mock #2 debrief) + mock oral #8",
+      "start": "2028-05-08",
+      "end": "2028-05-14",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W85",
+      "topic": "P3 · Light final review",
+      "start": "2028-05-15",
+      "end": "2028-05-21",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    },
+    {
+      "id": "W86",
+      "topic": "P3 · Light final review",
+      "start": "2028-05-22",
+      "end": "2028-05-28",
+      "done": false,
+      "hasMaterial": false,
+      "block": ""
+    }
+  ]
+}

@@ -3,45 +3,36 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>MANZCVS Quiz · Felix</title>
+  <title>MANZCVS Study · Small Animal Medicine</title>
+  <meta name="description" content="Membership-level study notes, diagrams, practice questions and MCQ quizzes for MANZCVS Small Animal Medicine." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <h1>MANZCVS MCQ Quiz</h1>
-      <nav>
-        <a href="index.html">Home</a>
-        <a href="history.html">History</a>
-      </nav>
-    </header>
-    <div class="card">
-      <h2>Choose a week</h2>
-      <p class="muted">30 single-best-answer questions (A–E). Questions and options shuffle each attempt. Instant feedback after every answer. Scores stay in this browser only (localStorage).</p>
-      <div class="week-grid" id="weeks">
-        <p class="muted">Loading…</p>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="#overview">
+          <span class="brand-mark">M</span>
+          <span>MANZCVS Study<span class="brand-sub">Small Animal Medicine · 2028</span></span>
+        </a>
+        <nav class="tabs" aria-label="Primary">
+          <button type="button" class="tab" data-route="overview" aria-selected="true">Overview</button>
+          <button type="button" class="tab" data-route="plan">Study plan</button>
+          <button type="button" class="tab" data-route="weeks">Weeks</button>
+          <button type="button" class="tab" data-route="quizzes">Quizzes</button>
+          <button type="button" class="tab" data-route="history">History</button>
+        </nav>
       </div>
-    </div>
+    </header>
+    <main class="main">
+      <section id="panel-overview" class="panel active"></section>
+      <section id="panel-plan" class="panel"></section>
+      <section id="panel-weeks" class="panel"></section>
+      <section id="panel-quizzes" class="panel"></section>
+      <section id="panel-history" class="panel"></section>
+      <section id="panel-quiz" class="panel"></section>
+    </main>
   </div>
-  <script src="app.js?v=20261101a"></script>
-  <script>
-    async function load() {
-      const bank = await ManzQuiz.loadBank();
-      const el = document.getElementById('weeks');
-      el.innerHTML = '';
-      for (const w of ManzQuiz.weekCounts(bank)) {
-        const btn = document.createElement('button');
-        btn.className = 'week-btn';
-        btn.type = 'button';
-        const label = (w && w.title) || ManzQuiz.weekLabel(w.id) || w.id;
-        btn.innerHTML = `<strong>${ManzQuiz.escapeHtml(label)}</strong><span class="muted">${ManzQuiz.escapeHtml(w.id)} · ${w.count} questions</span>`;
-        btn.onclick = () => { location.href = 'quiz.html?week=' + encodeURIComponent(w.id); };
-        el.appendChild(btn);
-      }
-    }
-    load().catch(err => {
-      document.getElementById('weeks').innerHTML = `<p class="muted">Failed to load: ${ManzQuiz.escapeHtml(String(err))}</p>`;
-    });
-  </script>
+  <script src="app.js?v=20261213a"></script>
 </body>
 </html>
