@@ -35,20 +35,20 @@
 
   // One theme hue per study block; shades used inside the block (CSS .theme-B*)
   const BLOCK_THEMES = {
-    B1:  { name: "Fluids, electrolytes, acid–base & clinical pathology", hue: "blue" },
-    B2:  { name: "Renal & urinary", hue: "teal" },
-    B3:  { name: "Endocrine", hue: "violet" },
-    B4:  { name: "GI & pancreas", hue: "amber" },
-    B5:  { name: "Liver & biliary", hue: "green" },
-    B6:  { name: "Haematology, haemostasis & transfusion", hue: "rose" },
-    B7:  { name: "Immune-mediated disease", hue: "indigo" },
-    B8:  { name: "Cardiovascular", hue: "crimson" },
-    B9:  { name: "Respiratory", hue: "sky" },
-    B10: { name: "Infectious disease & vaccines", hue: "lime" },
-    B11: { name: "Neurology", hue: "purple" },
-    B12: { name: "Nutrition, feeding tubes & joint disease", hue: "sand" },
-    B13: { name: "Oncology & reproduction", hue: "fuchsia" },
-    Other: { name: "Light final review", hue: "slate" }
+    B1:  { name: "Fluids, electrolytes, acid–base & clinical pathology", hue: "465 C gold" },
+    B2:  { name: "Renal & urinary", hue: "Copen Blue" },
+    B3:  { name: "Endocrine", hue: "Baked Clay" },
+    B4:  { name: "GI & pancreas", hue: "Sycamore" },
+    B5:  { name: "Liver & biliary", hue: "Purple Rose" },
+    B6:  { name: "Haematology, haemostasis & transfusion", hue: "Spectra Yellow" },
+    B7:  { name: "Immune-mediated disease", hue: "7520 C peach" },
+    B8:  { name: "Cardiovascular", hue: "7530 C taupe" },
+    B9:  { name: "Respiratory", hue: "Slate Gray" },
+    B10: { name: "Infectious disease & vaccines", hue: "Black Iris" },
+    B11: { name: "Neurology", hue: "465 C gold" },
+    B12: { name: "Nutrition, feeding tubes & joint disease", hue: "Copen Blue" },
+    B13: { name: "Oncology & reproduction", hue: "Baked Clay" },
+    Other: { name: "Light final review", hue: "7530 C taupe" }
   };
   const BLOCK_SHADE_KEYS = ["s1", "s2", "s3", "s4", "s5", "s6"];
 
