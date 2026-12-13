@@ -22,7 +22,62 @@
     const id = String(weekId || "").toUpperCase();
     return WEEK_TITLES[id] || id || "Unknown week";
   }
-  function weekLabel(weekId) { return weekTitle(weekId); }
+  function weekLabel(weekId) { return weekName(weekId); }
+
+  /* ---------- Display clean-up (presentation only; source data unchanged) ---------- */
+  const PLAN_TOPICS = {};
+  function rememberPlanTopics(plan) {
+    ((plan && plan.weeks) || []).forEach((w) => { if (w.id && w.topic) PLAN_TOPICS[w.id] = w.topic; });
+  }
+  function weekNum(weekId) {
+    const m = String(weekId || "").match(/W0*(\d+)/i);
+    return m ? Number(m[1]) : null;
+  }
+  function cleanTopic(topic) {
+    return String(topic || "")
+      .replace(/^B\d+\s+wk\d+\/\d+\s*·\s*/i, "")
+      .replace(/^P\d+\s*·\s*/i, "")
+      .trim();
+  }
+  function planTopic(weekId) {
+    const id = String(weekId || "").toUpperCase();
+    return PLAN_TOPICS[id] || WEEK_TITLES[id] || "";
+  }
+  // "Week 4 - REVIEW · Fluids, electrolytes, acid–base & clinical pathology"
+  function weekName(weekId) {
+    const id = String(weekId || "").toUpperCase();
+    const n = weekNum(id);
+    if (n == null) return id || "Unknown week";
+    const t = cleanTopic(planTopic(id));
+    return "Week " + n + (t && t !== id ? " - " + t : "");
+  }
+  function weekShort(weekId) {
+    const n = weekNum(weekId);
+    return n == null ? String(weekId || "") : "Week " + n;
+  }
+  function blockName(blockId) {
+    const m = String(blockId || "").match(/^B0*(\d+)$/i);
+    return m ? "Block " + Number(m[1]) : String(blockId || "");
+  }
+
+  // Leftover markdown escapes and the one raw LaTeX formula, fixed for display only.
+  function unescapeText(s) {
+    let t = String(s == null ? "" : s);
+    t = t.replace(/\$\\text\{FW deficit\} = \\text\{TBW\} \\times \\left\(\\frac\{\[\\mathrm\{Na\}\]_\{patient\}\}\{\[\\mathrm\{Na\}\]_\{desired\}\} - 1\\right\)\$/g,
+      "FW deficit = TBW × ([Na]patient / [Na]desired − 1)");
+    t = t.replace(/\$\\text\{FW deficit\} = \\text\{TBW\} \\times \\left\(\\frac\{\[\\mathrm\{Na\}\]_\{\\text\{patient\}\}\}\{\[\\mathrm\{Na\}\]_\{\\text\{desired\}\}\} - 1\\right\)\$/g,
+      "FW deficit = TBW × ([Na]patient / [Na]desired − 1)");
+    return t.replace(/\\([[\]<>()_*#])/g, "$1");
+  }
+  function cleanHtml(html) { return unescapeText(html); }
+
+  // Inline week codes in the published notes ("W05") shown as "Week 5".
+  function renameWeekCodesHtml(html) {
+    return String(html || "")
+      .replace(/\bW(\d\d)\s*([–-])\s*W(\d\d)\b/g, (m, a, dash, b) => "Weeks " + Number(a) + dash + Number(b))
+      .replace(/\bW(\d\d)\b(?!-Q\d)/g, (m, d) => "Week " + Number(d));
+  }
+  function displayHtml(html) { return renameWeekCodesHtml(cleanHtml(html)); }
 
   function escapeHtml(s) {
     return String(s).replace(/[&<>"']/g, (c) =>
@@ -94,9 +149,7 @@
     const res = await fetch("data/plan.json", { cache: "no-store" });
     if (!res.ok) throw new Error("Failed to load plan.json");
     _plan = await res.json();
-    (_plan.weeks || []).forEach((w) => {
-      if (w.id && w.topic) WEEK_TITLES[w.id] = w.topic;
-    });
+    rememberPlanTopics(_plan);
     return _plan;
   }
 
@@ -106,7 +159,7 @@
     const res = await fetch("data/weeks/" + id + ".json", { cache: "no-store" });
     if (!res.ok) throw new Error("Failed to load " + id);
     _weekCache[id] = await res.json();
-    if (_weekCache[id].topic) WEEK_TITLES[id] = _weekCache[id].topic;
+    if (_weekCache[id].topic && !PLAN_TOPICS[id]) PLAN_TOPICS[id] = _weekCache[id].topic;
     return _weekCache[id];
   }
 
@@ -254,7 +307,7 @@
     ));
     const cards = el('<div class="grid-cards"></div>');
     [
-      ["Open this week", weekTitle("W11"), "weeks", "W11"],
+      ["Open this week", weekName("W11"), "weeks", "W11"],
       ["Study plan", "All " + (plan.weeks || []).length + " weeks mapped to 2028", "plan", null],
       ["Quiz bank", "Shuffle questions & options · history in this browser", "quizzes", null],
       ["Attempt history", "Scores with Asia/Hong_Kong timestamps", "history", null],
@@ -270,16 +323,15 @@
     const ov = blocks.querySelector("#ov-blocks");
     const byBlock = {};
     WEEKS.forEach((id) => {
-      const t = weekTitle(id);
-      const b = (t.match(/B\d+/) || ["Other"])[0];
+      const pw = (plan.weeks || []).find((w) => w.id === id);
+      const b = (pw && pw.block) || ((planTopic(id).match(/B\d+/) || ["Other"])[0]);
       (byBlock[b] = byBlock[b] || []).push(id);
     });
     Object.keys(byBlock).forEach((b) => {
       const ids = byBlock[b];
       const btn = el(
-        '<button type="button" class="card-link ready"><div class="kicker">' + escapeHtml(b) + '</div><strong>' +
-        ids.join(' · ') + '</strong><div class="muted" style="margin-top:.35rem">' +
-        escapeHtml(weekTitle(ids[0]).replace(/^B\\d+[^·]*·\\s*/, '')) + '</div></button>'
+        '<button type="button" class="card-link ready"><div class="kicker">' + escapeHtml(blockName(b)) + '</div>' +
+        '<ul class="block-weeks">' + ids.map((id) => '<li>' + escapeHtml(weekName(id)) + '</li>').join('') + '</ul></button>'
       );
       btn.onclick = () => setHash({ top: "weeks", week: ids[0], tab: "notes" });
       ov.appendChild(btn);
@@ -304,7 +356,7 @@
       const open = ready
         ? '<button type="button" class="btn secondary" data-week="' + escapeHtml(w.id) + '" style="padding:.35rem .7rem;font-size:.8rem">Open</button>'
         : "—";
-      return "<tr class='" + cls + "'><td>" + escapeHtml(w.id) + "</td><td>" + escapeHtml(w.topic || "") +
+      return "<tr class='" + cls + "'><td class='plan-week'>" + escapeHtml(weekShort(w.id)) + "</td><td>" + escapeHtml(cleanTopic(w.topic || "")) +
         "</td><td>" + escapeHtml((w.start || "") + (w.end ? " → " + w.end : "")) + "</td><td>" + badge + "</td><td>" + open + "</td></tr>";
     }).join("");
     root.innerHTML =
@@ -330,12 +382,13 @@
 
     let navHtml = "";
     Object.keys(byBlock).forEach((b) => {
-      navHtml += '<div class="block-label">' + escapeHtml(b) + "</div>";
+      navHtml += '<div class="block-label">' + escapeHtml(blockName(b)) + "</div>";
       byBlock[b].forEach((w) => {
         navHtml += '<button type="button" data-week="' + escapeHtml(w.id) + '"' +
-          (w.id === weekId ? ' aria-current="true"' : "") + ">" + escapeHtml(w.id) +
-          '<div class="muted" style="font-size:.75rem;font-weight:500">' +
-          escapeHtml((w.topic || "").replace(/^B\d+[^·]*·\s*/, "").slice(0, 42)) +
+          (w.id === weekId ? ' aria-current="true"' : "") + ' title="' + escapeHtml(weekName(w.id)) + '"><span class="nav-week">' + escapeHtml(weekShort(w.id)) + "</span>" +
+          (/REVIEW/i.test(w.topic || "") ? '<span class="nav-review">REVIEW</span>' : "") +
+          '<div class="muted nav-topic">' +
+          escapeHtml(cleanTopic(w.topic || "").replace(/^REVIEW\s*·\s*/i, "")) +
           "</div></button>";
       });
     });
@@ -352,7 +405,7 @@
     const main = root.querySelector("#week-main");
     const tabs = ["notes","diagrams","videos","practice","quiz"];
     const labels = { notes: "Notes", diagrams: "Diagrams", videos: "Videos", practice: "Practice", quiz: "Quiz" };
-    let sub = '<div class="week-header"><h1>' + escapeHtml(weekId) + " · " + escapeHtml(data.topic || weekTitle(weekId)) +
+    let sub = '<div class="week-header"><h1>' + escapeHtml(weekName(weekId)) +
       "</h1><div class='meta'>" + escapeHtml((data.start || "") + (data.end ? " → " + data.end : "")) +
       " · " + (data.mcqCount || 0) + " MCQs</div></div><div class='subtabs'>";
     tabs.forEach((t) => {
@@ -369,16 +422,15 @@
 
     const body = main.querySelector("#week-tab-body");
     if (tab === "notes") {
-      body.innerHTML = '<div class="notes">' +
-        (data.briefHtml ? '<div class="callout callout-info">' + data.briefHtml + "</div>" : "") +
-        (data.notesHtml || '<p class="muted">No notes for this week.</p>') + "</div>";
+      body.innerHTML = "";
+      body.appendChild(buildNotes(weekId, data));
     } else if (tab === "diagrams") {
       if (!(data.diagrams || []).length) {
         body.innerHTML = '<p class="muted">No diagrams for this week.</p>';
       } else {
         body.innerHTML = data.diagrams.map((d) =>
-          '<figure class="figure"><img src="' + escapeHtml(d.src) + '" alt="' + escapeHtml(d.caption || d.name) +
-          '" loading="lazy"/><figcaption>' + escapeHtml(d.caption || d.name) + "</figcaption></figure>"
+          '<figure class="figure"><img src="' + escapeHtml(d.src) + '" alt="' + escapeHtml(displayHtml(d.caption || d.name)) +
+          '" loading="lazy"/><figcaption>' + escapeHtml(displayHtml(d.caption || d.name)) + "</figcaption></figure>"
         ).join("");
       }
     } else if (tab === "videos") {
@@ -387,13 +439,20 @@
       } else {
         body.innerHTML = '<div class="video-list">' + data.videos.map((v) =>
           '<div class="video-card"><div class="video-badge ' + (v.kind === "link" ? "link" : "") + '">' +
-          (v.kind === "link" ? "↗" : "▶") + '</div><div><h3>' + escapeHtml(v.title) +
+          (v.kind === "link" ? "↗" : "▶") + '</div><div><h3>' + escapeHtml(displayHtml(v.title)) +
           '</h3><p><a href="' + escapeHtml(v.url) + '" target="_blank" rel="noopener">' +
           escapeHtml(v.url) + "</a></p></div></div>"
         ).join("") + "</div>";
       }
     } else if (tab === "practice") {
-      body.innerHTML = '<div class="notes">' + (data.practiceHtml || '<p class="muted">No practice questions for this week (W01 has MCQs only).</p>') + "</div>";
+      if (data.practiceHtml) {
+        const pc = el('<div class="notes practice-notes">' + displayHtml(data.practiceHtml) + "</div>");
+        foldInlineAnswers(pc);
+        body.innerHTML = "";
+        body.appendChild(pc);
+      } else {
+        body.innerHTML = '<div class="notes"><p class="muted">No practice questions for ' + escapeHtml(weekShort(weekId)) + (weekId === "W01" ? " (MCQs only)" : "") + ".</p></div>";
+      }
     } else if (tab === "quiz") {
       setHash({ top: "quiz", week: weekId });
     }
@@ -409,8 +468,8 @@
       const review = /REVIEW/i.test(w.title || "");
       const b = el(
         '<button type="button" class="card-link ' + (review ? "review" : "ready") + '">' +
-        '<div class="kicker">' + escapeHtml(w.id) + (review ? " · review" : "") + "</div>" +
-        "<strong>" + escapeHtml(w.title) + '</strong><div class="muted" style="margin-top:.35rem">' +
+        '<div class="kicker">' + escapeHtml(weekShort(w.id)) + (review ? " · review" : "") + "</div>" +
+        "<strong>" + escapeHtml(weekName(w.id)) + '</strong><div class="muted" style="margin-top:.35rem">' +
         w.count + " questions</div></button>"
       );
       b.onclick = () => setHash({ top: "quiz", week: w.id });
@@ -459,14 +518,14 @@
     const pct = (q.index / q.total) * 100;
     const opts = Object.keys(q.options).sort().map((L) =>
       '<button type="button" class="opt" data-choice="' + L + '"><span class="letter">' + L +
-      "</span><span>" + escapeHtml(q.options[L]) + "</span></button>"
+      "</span><span>" + escapeHtml(unescapeText(q.options[L])) + "</span></button>"
     ).join("");
     panel.innerHTML =
       '<div class="progress"><span>Question ' + (q.index + 1) + " of " + q.total +
       "</span><span>" + escapeHtml(weekLabel(quizState.week)) + "</span></div>" +
       '<div class="bar"><span style="width:' + pct + '%"></span></div>' +
       '<div class="qid">' + escapeHtml(q.id) + "</div>" +
-      '<p class="stem">' + escapeHtml(q.stem) + "</p>" +
+      '<p class="stem">' + escapeHtml(unescapeText(q.stem)) + "</p>" +
       '<div class="options" id="opts">' + opts + '</div><div id="fb"></div>' +
       '<div class="actions" id="actions" hidden><button type="button" class="btn" id="nextBtn">Next</button></div>' +
       '<p class="muted" style="margin-top:1rem"><a href="#week/' + quizState.week + '/notes">← Back to notes</a> · <a href="#quizzes">All quizzes</a></p>';
@@ -491,7 +550,7 @@
     const fb = panel.querySelector("#fb");
     fb.innerHTML = '<div class="feedback ' + (result.correct ? "ok" : "bad") + '"><strong>' +
       (result.correct ? "Correct" : "Not quite — answer " + result.correctChoice) +
-      "</strong><div style='margin-top:.35rem'>" + escapeHtml(result.explanation || "") + "</div></div>";
+      "</strong><div style='margin-top:.35rem'>" + escapeHtml(unescapeText(result.explanation || "")) + "</div></div>";
     const actions = panel.querySelector("#actions");
     actions.hidden = false;
     const nextBtn = panel.querySelector("#nextBtn");
@@ -537,8 +596,313 @@
     window.addEventListener("hashchange", () => { renderApp(); });
   }
 
+
+  /* ---------- Interactive notes ---------- */
+  const READ_KEY = "manzcvs-notes-read";
+  const NOTE_COLOURS = ["blue", "teal", "violet", "amber", "rose", "green"];
+
+  function loadRead() {
+    try {
+      const p = JSON.parse(localStorage.getItem(READ_KEY) || "{}");
+      return p && typeof p === "object" && !Array.isArray(p) ? p : {};
+    } catch (_) { return {}; }
+  }
+  function readSet(weekId) {
+    const all = loadRead();
+    return new Set(Array.isArray(all[weekId]) ? all[weekId] : []);
+  }
+  function saveReadSet(weekId, set) {
+    const all = loadRead();
+    all[weekId] = Array.from(set);
+    try { localStorage.setItem(READ_KEY, JSON.stringify(all)); } catch (_) {}
+  }
+
+  function headingText(h) { return (h.textContent || "").replace(/\s+/g, " ").trim(); }
+  function isTrapTitle(t) { return /exam traps/i.test(t); }
+  function isSourcesTitle(t) { return /^sources\b/i.test(t) || /sources (lean|to lean)/i.test(t); }
+  function isHowToTitle(t) { return /^how to use/i.test(t); }
+
+  function chipLabel(title, idx) {
+    const t = title.replace(/\s+/g, " ").trim();
+    if (isTrapTitle(t)) return "Exam traps";
+    if (isSourcesTitle(t)) return "Sources";
+    if (isHowToTitle(t)) return "How to use";
+    const m = t.match(/^(?:Section\s+)?([A-L]|\d{1,2})\s*[.·:—-]\s*/);
+    if (m) return m[1];
+    return String(idx + 1);
+  }
+
+  // Split traps into cards without changing any words.
+  function trapCardsFrom(sectionBody) {
+    const cards = [];
+    const numbered = Array.from(sectionBody.querySelectorAll(":scope > .callout")).find((c) => /<b>\s*\d+\.\s*<\/b>/.test(c.innerHTML));
+    const lists = numbered ? [] : sectionBody.querySelectorAll(":scope > ol, :scope > ul");
+    if (lists.length) {
+      lists.forEach((l) => Array.from(l.children).forEach((li) => { if (li.tagName === "LI") cards.push(li.innerHTML); }));
+      return { cards, source: Array.from(lists) };
+    }
+    const callouts = Array.from(sectionBody.querySelectorAll(":scope > .callout"));
+    for (const c of callouts) {
+      const html = c.innerHTML;
+      if (/<b>\s*\d+\.\s*<\/b>/.test(html)) {
+        html.split(/<br\s*\/?>\s*<br\s*\/?>/i).forEach((part) => {
+          const p = part.replace(/^\s*<b>\s*\d+\.\s*<\/b>\s*/i, "").trim();
+          if (p) cards.push(p);
+        });
+        return { cards, source: [c] };
+      }
+    }
+    return { cards: [], source: [] };
+  }
+
+  function trapCalloutToCards(callout) {
+    // W02/W03 end with a callout "<b>Exam traps:</b> a · b · c"
+    const html = callout.innerHTML;
+    const m = html.match(/^\s*<b>\s*Exam traps:\s*<\/b>\s*/i);
+    if (!m) return null;
+    const rest = html.slice(m[0].length);
+    const parts = rest.split(/\s+·\s+/).map((s) => s.trim()).filter(Boolean);
+    if (parts.length < 2) return null;
+    return parts;
+  }
+
+  function buildTrapGrid(items, numbered) {
+    const grid = document.createElement("div");
+    grid.className = "trap-grid";
+    items.forEach((html, i) => {
+      const card = document.createElement("div");
+      card.className = "trap-card";
+      card.innerHTML = '<span class="trap-num">' + (i + 1) + '</span><div class="trap-text">' + html + "</div>";
+      grid.appendChild(card);
+    });
+    return grid;
+  }
+
+  function buildNotes(weekId, data) {
+    const wrap = document.createElement("div");
+    wrap.className = "notes notes-interactive";
+    const brief = document.createElement("div");
+    if (data.briefHtml) {
+      brief.className = "brief-block";
+      brief.innerHTML = '<div class="callout callout-info">' + displayHtml(data.briefHtml) + "</div>";
+      // briefHtml may already contain its own callout wrapper; avoid nested duplicate styling issues
+      const inner = brief.querySelector(".callout.callout-info > .callout");
+      if (inner && brief.querySelectorAll(".callout.callout-info > *").length === 1) brief.innerHTML = displayHtml(data.briefHtml);
+      const bd = document.createElement("details");
+      bd.className = "brief-details";
+      bd.innerHTML = '<summary><span class="brief-kicker">Week brief</span><span class="brief-hint">foci, reading, workload, units</span></summary>';
+      while (brief.firstChild) bd.appendChild(brief.firstChild);
+      wrap.appendChild(bd);
+    }
+    const src = document.createElement("div");
+    src.innerHTML = displayHtml(data.notesHtml || "");
+    if (!data.notesHtml) {
+      wrap.appendChild(el('<p class="muted">No notes for this week.</p>'));
+      return wrap;
+    }
+
+    const kids = Array.from(src.childNodes);
+    const hasH2 = kids.some((n) => n.nodeType === 1 && n.tagName === "H2");
+    const level = hasH2 ? "H2" : "H3";
+    const intro = [];
+    const sections = [];
+    kids.forEach((n) => {
+      if (n.nodeType === 1 && n.tagName === level) {
+        sections.push({ title: headingText(n), heading: n, nodes: [] });
+      } else if (sections.length) {
+        sections[sections.length - 1].nodes.push(n);
+      } else {
+        intro.push(n);
+      }
+    });
+
+    if (intro.length) {
+      const introBox = document.createElement("div");
+      introBox.className = "notes-intro";
+      intro.forEach((n) => introBox.appendChild(n));
+      // drop a trailing <hr> separator
+      while (introBox.lastElementChild && (introBox.lastElementChild.tagName === "HR" || !(introBox.lastElementChild.textContent || "").trim() && !introBox.lastElementChild.querySelector("img"))) {
+        if (introBox.lastElementChild.tagName !== "HR") break;
+        introBox.removeChild(introBox.lastElementChild);
+      }
+      wrap.appendChild(introBox);
+    }
+
+    if (!sections.length) {
+      wrap.appendChild(src);
+      return wrap;
+    }
+
+    // Toolbar: chips + progress + open/close all
+    const toolbar = document.createElement("div");
+    toolbar.className = "notes-toolbar";
+    const chips = document.createElement("div");
+    chips.className = "section-chips";
+    chips.setAttribute("aria-label", "Note sections");
+    const meta = document.createElement("div");
+    meta.className = "notes-progress";
+    toolbar.appendChild(chips);
+    toolbar.appendChild(meta);
+    wrap.appendChild(toolbar);
+
+    const read = readSet(weekId);
+    const cards = [];
+    let teachingOpened = false;
+    let colourIdx = 0;
+
+    sections.forEach((s, i) => {
+      const trap = isTrapTitle(s.title);
+      const sources = isSourcesTitle(s.title);
+      const howto = isHowToTitle(s.title);
+      const kind = trap ? "traps" : sources ? "sources" : howto ? "howto" : "teach";
+      const det = document.createElement("details");
+      det.className = "note-card kind-" + kind + (kind === "teach" ? " c-" + NOTE_COLOURS[colourIdx++ % NOTE_COLOURS.length] : "");
+      det.id = "sec-" + weekId + "-" + i;
+      det.dataset.sec = String(i);
+      if (kind === "teach" && !teachingOpened) { det.open = true; teachingOpened = true; }
+
+      const sum = document.createElement("summary");
+      const badge = chipLabel(s.title, i);
+      sum.innerHTML = '<span class="sec-badge">' + escapeHtml(kind === "teach" || /^\d+$/.test(badge) || /^[A-L]$/.test(badge) ? badge : (trap ? "!" : sources ? "§" : "i")) + "</span>" +
+        '<span class="sec-title">' + escapeHtml(s.title) + "</span>" +
+        '<span class="sec-chev" aria-hidden="true"></span>';
+      det.appendChild(sum);
+
+      const bodyEl = document.createElement("div");
+      bodyEl.className = "note-card-body";
+      s.nodes.forEach((n) => bodyEl.appendChild(n));
+      // remove leading/trailing hr
+      while (bodyEl.firstElementChild && bodyEl.firstElementChild.tagName === "HR") bodyEl.removeChild(bodyEl.firstElementChild);
+      while (bodyEl.lastElementChild && bodyEl.lastElementChild.tagName === "HR") bodyEl.removeChild(bodyEl.lastElementChild);
+
+      if (trap) {
+        const { cards: items, source } = trapCardsFrom(bodyEl);
+        if (items.length) {
+          const grid = buildTrapGrid(items);
+          source[0].replaceWith(grid);
+          source.slice(1).forEach((x) => x.remove());
+        }
+      }
+      // trailing exam-traps callout inside last teaching section (W02, W03)
+      Array.from(bodyEl.querySelectorAll(".callout")).forEach((c) => {
+        const parts = trapCalloutToCards(c);
+        if (!parts) return;
+        const box = document.createElement("div");
+        box.className = "trap-inline";
+        box.innerHTML = '<div class="trap-inline-title">Exam traps</div>';
+        box.appendChild(buildTrapGrid(parts));
+        c.replaceWith(box);
+      });
+
+      const foot = document.createElement("div");
+      foot.className = "note-card-foot";
+      const key = weekId + ":" + i + ":" + s.title.slice(0, 60);
+      det.dataset.key = key;
+      foot.innerHTML = '<label class="read-toggle"><input type="checkbox"' + (read.has(key) ? " checked" : "") + ' /> <span>Mark section read</span></label>' +
+        (i < sections.length - 1 ? '<button type="button" class="next-sec">Next section ↓</button>' : "");
+      bodyEl.appendChild(foot);
+      det.appendChild(bodyEl);
+      if (read.has(key)) det.classList.add("is-read");
+      wrap.appendChild(det);
+      cards.push(det);
+
+      const chip = document.createElement("button");
+      chip.type = "button";
+      chip.className = "section-chip kind-" + kind;
+      chip.textContent = badge;
+      chip.title = s.title;
+      chip.setAttribute("aria-label", s.title);
+      chip.dataset.target = det.id;
+      chips.appendChild(chip);
+    });
+
+    meta.innerHTML =
+      '<div class="progress-line"><span class="read-count"></span>' +
+      '<span class="notes-actions"><button type="button" class="mini-btn" data-act="open">Open all</button>' +
+      '<button type="button" class="mini-btn" data-act="close">Close all</button></span></div>' +
+      '<div class="bar read-bar"><span></span></div>';
+
+    function refreshProgress() {
+      const r = readSet(weekId);
+      let n = 0;
+      cards.forEach((d, i) => {
+        const done = r.has(d.dataset.key);
+        d.classList.toggle("is-read", done);
+        chips.children[i].classList.toggle("is-read", done);
+        if (done) n++;
+      });
+      meta.querySelector(".read-count").textContent = "Sections read: " + n + " / " + cards.length;
+      meta.querySelector(".read-bar > span").style.width = (cards.length ? (n / cards.length) * 100 : 0) + "%";
+    }
+
+    function stickyOffset() {
+      const tb = document.querySelector(".topbar");
+      return (tb ? tb.getBoundingClientRect().height : 0) + 8;
+    }
+    function scrollToCard(d) {
+      const y = d.getBoundingClientRect().top + window.scrollY - stickyOffset();
+      window.scrollTo({ top: y, behavior: "smooth" });
+    }
+
+    chips.addEventListener("click", (e) => {
+      const b = e.target.closest(".section-chip");
+      if (!b) return;
+      const d = document.getElementById(b.dataset.target);
+      if (!d) return;
+      d.open = true;
+      scrollToCard(d);
+    });
+    meta.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-act]");
+      if (!b) return;
+      cards.forEach((d) => { d.open = b.dataset.act === "open"; });
+    });
+    wrap.addEventListener("change", (e) => {
+      const inp = e.target;
+      if (!(inp instanceof HTMLInputElement) || !inp.closest(".read-toggle")) return;
+      const d = inp.closest(".note-card");
+      const r = readSet(weekId);
+      if (inp.checked) r.add(d.dataset.key); else r.delete(d.dataset.key);
+      saveReadSet(weekId, r);
+      refreshProgress();
+    });
+    wrap.addEventListener("click", (e) => {
+      const b = e.target.closest(".next-sec");
+      if (!b) return;
+      const d = b.closest(".note-card");
+      const idx = cards.indexOf(d);
+      const nx = cards[idx + 1];
+      if (nx) { nx.open = true; scrollToCard(nx); }
+    });
+    refreshProgress();
+    return wrap;
+  }
+
+  // Practice answers written inline ("Answer:") become tap-to-reveal toggles, same words.
+  function foldInlineAnswers(container) {
+    if (container.querySelector("details")) return;
+    const ps = Array.from(container.querySelectorAll("p"));
+    ps.forEach((p) => {
+      const first = p.firstElementChild;
+      if (!first || first.tagName !== "B" || !/^Answer:?$/i.test((first.textContent || "").trim())) return;
+      const det = document.createElement("details");
+      det.className = "reveal";
+      const sum = document.createElement("summary");
+      sum.textContent = "Model answer";
+      const bodyEl = document.createElement("div");
+      bodyEl.className = "reveal-body";
+      const clone = p.cloneNode(true);
+      clone.removeChild(clone.firstElementChild);
+      if (clone.firstChild && clone.firstChild.nodeType === 3) clone.firstChild.nodeValue = clone.firstChild.nodeValue.replace(/^\s+/, "");
+      bodyEl.appendChild(clone);
+      det.appendChild(sum);
+      det.appendChild(bodyEl);
+      p.replaceWith(det);
+    });
+  }
+
   global.ManzQuiz = {
-    STORAGE_KEY, WEEKS, WEEK_TITLES, weekTitle, weekLabel, escapeHtml,
+    STORAGE_KEY, WEEKS, WEEK_TITLES, weekTitle, weekLabel, weekName, weekShort, escapeHtml,
     fisherYates, shuffleOptions, nowHktIso, loadAttempts, saveAttempts, appendAttempt,
     loadBank, loadPlan, loadWeek, weekCounts, createAttempt, publicQuestion, gradeAnswer, finishAttempt,
     renderApp, bindChrome, setHash, parseHash,
